@@ -81,6 +81,10 @@ const FX_ICONS = {
 };
 
 let RAW = [], DATA = [], NOBUY = [];
+// 30.12.2026: місця, лідер і шкала — лише за курсами, перевіреними в останній день збору; старіші видно в таблиці сірим унизу. Відкат: FRESH_ONLY = false
+const FRESH_ONLY = true;
+const dayOf = r => String(r.checked || '').slice(0, 10);
+const isFresh = r => !FRESH_ONLY || dayOf(r) === RAW.map(dayOf).sort().pop();
 let SORT = 'usd';
 // Перемикач: «Продаж» — курс, за яким банк продає валюту клієнту (для клієнта краще нижчий);
 // «Купівля» — курс, за яким банк купує валюту в клієнта (для клієнта краще вищий).
@@ -101,7 +105,7 @@ function applyMode() {
 const PENDING = ['ПУМБ', 'Південний'];  // курси лише зі скрінів застосунку
 
 function position(c) {
-  const D = DATA.filter(r => r[c] != null);
+  const D = DATA.filter(r => r[c] != null && isFresh(r));
   const ours = D.find(r => r.ours === 'так'), comps = D.filter(r => r.ours !== 'так');
   if (!ours || !comps.length) return null;
   const best = comps.reduce((a, b) => (S * b[c] < S * a[c] ? b : a));
@@ -140,7 +144,7 @@ function drawStrip() {
   const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
   el.onclick = ev => { if (!ev.target.closest('circle')) tip.style('display', 'none'); };
   [['usd', 'USD'], ['eur', 'EUR']].forEach(([c, name], i) => {
-    const all = DATA.filter(r => r[c] != null).sort((a, b) => S * (a[c] - b[c]) || (a.ours === 'так' ? -1 : 1));
+    const all = DATA.filter(r => r[c] != null && isFresh(r)).sort((a, b) => S * (a[c] - b[c]) || (a.ours === 'так' ? -1 : 1));
     const oi = all.findIndex(r => r.ours === 'так');
     const shown = all.slice(0, oi < 0 ? 3 : oi + 3);
     if (!shown.length) return;
@@ -178,13 +182,13 @@ function drawStrip() {
 
 function drawRows() {
   const tb = document.getElementById('rows'); tb.innerHTML = '';
-  const pick = S > 0 ? d3.min : d3.max, minU = pick(DATA, r => r.usd), minE = pick(DATA, r => r.eur);
+  const pick = S > 0 ? d3.min : d3.max, FR = DATA.filter(isFresh), minU = pick(FR, r => r.usd), minE = pick(FR, r => r.eur);
   const nv = v => v == null ? Infinity : S * v;
-  DATA.slice().sort((a, b) => { const o = SORT === 'usd' ? 'eur' : 'usd'; return a.ours === 'так' ? -1 : b.ours === 'так' ? 1 : nv(a[SORT]) - nv(b[SORT]) || nv(a[o]) - nv(b[o]); }).forEach(r => {
-    const tr = document.createElement('tr'); tr.className = 'r' + (r.ours === 'так' ? ' ours' : '');
+  DATA.slice().sort((a, b) => { const o = SORT === 'usd' ? 'eur' : 'usd'; return a.ours === 'так' ? -1 : b.ours === 'так' ? 1 : isFresh(b) - isFresh(a) || nv(a[SORT]) - nv(b[SORT]) || nv(a[o]) - nv(b[o]); }).forEach(r => {
+    const tr = document.createElement('tr'); tr.className = 'r' + (r.ours === 'так' ? ' ours' : '') + (isFresh(r) ? '' : ' pend');
     [r.bank, fmt(r.usd), fmt(r.eur), `${fmt(r.usd_best)} / ${fmt(r.eur_best)}`, changed(r.changed)].forEach((v, i) => {
       const td = document.createElement('td'); td.textContent = v;
-      if ((i === 1 && r.usd != null && r.usd === minU) || (i === 2 && r.eur != null && r.eur === minE)) td.className = 'best';
+      if (isFresh(r) && ((i === 1 && r.usd != null && r.usd === minU) || (i === 2 && r.eur != null && r.eur === minE))) td.className = 'best';
       tr.appendChild(td);
     });
     const hr = document.createElement('tr'); hr.className = 'rh'; hr.hidden = true;
