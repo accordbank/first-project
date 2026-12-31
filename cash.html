@@ -79,8 +79,7 @@ tbody tr.go{cursor:pointer}tbody tr.go:hover td{background:var(--bg)}
 
   <nav class="tabs" role="tablist">
     <button type="button" role="tab" data-tab="city" aria-selected="true">Моє місто</button>
-    <button type="button" role="tab" data-tab="all" aria-selected="false">Усі міста</button>
-    <button type="button" role="tab" data-tab="ua" aria-selected="false">По Україні</button>
+    <button type="button" role="tab" data-tab="ua" aria-selected="false">Україна і всі міста</button>
   </nav>
 
   <!-- МІСТО -->
@@ -100,16 +99,15 @@ tbody tr.go{cursor:pointer}tbody tr.go:hover td{background:var(--bg)}
     <div class="card"><div class="thead"><h2>Обмінники та агрегатори</h2></div><div id="exch"></div></div>
   </section>
 
-  <!-- УСІ МІСТА -->
-  <section id="tab-all" class="card" hidden>
-    <div class="thead"><h2 id="all-title">Усі міста</h2><input type="search" id="q" placeholder="Пошук міста чи області"></div>
-    <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
-    <p class="note">Натисніть на місто, щоб відкрити деталі. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
-  </section>
-
   <!-- УКРАЇНА -->
   <section id="tab-ua" hidden class="fx" style="padding:0;gap:16px">
     <div class="card"><div class="thead"><h2>Середні курси по Україні</h2></div><div class="kpis" id="ua-kpis"></div><div class="verdict" id="ua-verdict" style="margin-top:12px"></div></div>
+  <div class="card">
+    <div class="thead"><h2 id="all-title">По містах</h2><input type="search" id="q" placeholder="Пошук міста чи області"></div>
+    <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
+    <p class="note">Натисніть на місто, щоб відкрити деталі. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
+  </div>
+
     <div class="card"><div class="thead"><h2>Як рахується</h2></div><div id="ua-how" class="note" style="font-size:13px;margin:0"></div></div>
   </section>
 </div>
@@ -269,7 +267,7 @@ function renderAll(){
     const av = a[k], bv = b[k]; if (av == null) return 1; if (bv == null) return -1; return (av - bv) * d; });
   $('all-head').innerHTML = '<tr>' + COLS.map(c => `<th class="s ${k === c.k ? 'on' : ''}" data-k="${c.k}">${c.t}${k === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>';
   $('all').innerHTML = rows.map(r => `<tr class="go" data-c="${esc(r.name)}"><td class="l">${esc(r.name)}<div class="mut" style="font-size:12px">${esc(r.oblast || '')}</div></td><td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td><td class="${r.diff == null ? '' : r.diff > 0.004 ? 'pos' : r.diff < -0.004 ? 'neg' : 'mut'}">${r.diff == null ? '—' : sgn(r.diff)}</td><td>${fmt(r.exch)}</td><td>${fmt(r.minfin)}</td><td>${fmt(r.kurs)}</td></tr>`).join('');
-  $('all-title').textContent = `Усі міста: ${S.cur}, ${modeWord()}`;
+  $('all-title').textContent = `По містах: ${S.cur}, ${modeWord()}`;
 }
 
 function renderUA(){
@@ -287,9 +285,9 @@ function renderUA(){
 }
 
 function render(){
-  ['city','all','ua'].forEach(t => $('tab-' + t).hidden = S.tab !== t);
+  ['city','ua'].forEach(t => $('tab-' + t).hidden = S.tab !== t);
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === S.tab));
-  if (S.tab === 'city') renderCity(); else if (S.tab === 'all') renderAll(); else renderUA();
+  if (S.tab === 'city') renderCity(); else { renderUA(); renderAll(); }
 }
 
 function init(){
