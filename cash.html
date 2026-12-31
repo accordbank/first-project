@@ -102,7 +102,7 @@ tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:ho
 
   <!-- УКРАЇНА -->
   <section id="tab-ua" hidden class="fx" style="padding:0;gap:16px">
-    <div class="card"><div class="thead"><h2>Середні курси по Україні</h2></div><div class="kpis" id="ua-kpis"></div><div class="verdict" id="ua-verdict" style="margin-top:12px"></div></div>
+    <div class="card"><div class="thead"><h2>Середні курси по Україні</h2></div><div class="kpis" id="ua-kpis"></div><div class="verdict" id="ua-verdict" style="margin-top:10px"></div></div>
   <div class="card">
     <div class="thead"><h2 id="all-title">По областях</h2></div>
     <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
@@ -346,9 +346,8 @@ function renderUA(){
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR}, cur);
     h += kpi('Комерційний, kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
-  if (D.nbu && D.nbu[cur]) h += `<div class="kpi"><span class="t">НБУ, офіційний</span><span class="v">${fmt3(D.nbu[cur])}</span></div>`;
   $('ua-kpis').innerHTML = h;
-  $('ua-verdict').innerHTML = '';
+  $('ua-verdict').innerHTML = D.nbu ? `<span class="mut" style="font-size:13px">Довідково, офіційний курс НБУ: USD ${(+D.nbu.USD).toFixed(4).replace(".", ",")} · EUR ${(+D.nbu.EUR).toFixed(4).replace(".", ",")}</span>` : '';
   const how = Object.entries(u.banks_how || {}).map(([b, t]) => `${esc(b)}: ${esc(t)}`).join('; ');
   $('ua-how').innerHTML = `<p style="margin:0 0 6px">Середнє банків рахується лише з курсів каси на сайтах банків, без Акордбанку. Банки з курсами по містах дають у середнє по Україні курс Києва.</p>${how ? `<p style="margin:0">${how}.</p>` : ''}`;
 }
