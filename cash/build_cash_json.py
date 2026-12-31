@@ -147,6 +147,12 @@ for name, c in (cash.get("cities") or {}).items():
             "n": (md.get("minfin_usd") or {}).get("count_buy"),
             "USD_NEW": pair(md.get("usd_new")),
         }
+        # пастка Мінфіну: без заявок у місті сторінка міста показує середнє по Україні
+        # (та сама кількість заявок, що й по Україні) — тоді своїх заявок у місті немає
+        nu = (mn.get("usd") or {}).get("count_buy")
+        if minfin["own_offers"] and nu and minfin["n"] is not None and minfin["n"] >= nu:
+            minfin["own_offers"] = False
+            minfin["USD_NEW"] = None
         # заявок у місті немає: інформаційно показуємо середнє Мінфіну по Україні
         if not minfin["own_offers"]:
             minfin["USD"] = minfin["USD"] or pair(mn.get("usd"))
