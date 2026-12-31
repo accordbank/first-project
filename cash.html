@@ -105,7 +105,7 @@ tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:ho
   <div class="card">
     <div class="thead"><h2 id="all-title">По областях</h2></div>
     <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
-    <p class="note">Натисніть на область, щоб розгорнути міста, а на місто, щоб відкрити його сторінку. Знайти місто можна й через пошук угорі. Для USD у колонках обмінників, Мінфіну й kurs.com.ua головний — синій долар; сірим показано білий / загальний, де синього немає. Діапазон: для області від найдешевшого до найдорожчого міста (середнє банків), для міста від найвигіднішого до найгіршого банку; синя крапка — Акордбанк, вигідніше для клієнта праворуч. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
+    <p class="note">Натисніть на область, щоб розгорнути міста, а на місто, щоб відкрити його сторінку. Знайти місто можна й через пошук угорі. Для USD у колонках обмінників, Мінфіну й kurs.com.ua: якщо є синій долар, рахуємо по ньому, якщо поділу немає — по тому курсу, що є. Позначка <span style="color:var(--us)">с</span> означає, що пораховано за синім (для області — хоча б в одному місті; наведіть, щоб побачити скільки). Діапазон: для області від найдешевшого до найдорожчого міста (середнє банків), для міста від найвигіднішого до найгіршого банку; синя крапка — Акордбанк, вигідніше для клієнта праворуч. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
   </div>
 
     <div class="card"><div class="thead"><h2>Як рахується</h2></div><div id="ua-how" class="note" style="font-size:13px;margin:0"></div></div>
@@ -158,7 +158,7 @@ function main(o, cur){
   return {p:o.USD || o.USD_OLD || null, k:o.split === false || o.USD ? 'білий / загальний' : 'білий'};
 }
 function second(m){ return m.other ? `<span class="s2">${m.ok}: ${fmt(m.other[0])} / ${fmt(m.other[1])}</span>` : ''; }
-function tag(m){ return m.k ? ` <span class="lvl" style="${m.k === 'синій' ? 'color:var(--us);border-color:var(--us)' : ''}">${m.k}</span>` : ''; }
+function tag(m){ return m.k === 'синій' ? ` <span class="lvl" style="color:var(--us);border-color:var(--us)">за синім $</span>` : ''; }
 
 function renderCity(){
   const c = D.cities.find(x => x.name === S.city) || D.cities[0]; S.city = c.name;
@@ -283,14 +283,17 @@ function allRow(c){
   const mf = val(mfb.p), ku = val(kum.p);
   const bv = c.banks.map(x => ({v:val(x[cur]), n:x.name})).filter(x => x.v != null);
   const lo = bv.length ? bv.reduce((m, x) => x.v < m.v ? x : m) : null, hi = bv.length ? bv.reduce((m, x) => x.v > m.v ? x : m) : null;
-  return {name:c.name, oblast:c.oblast, accord:a, banks:b, diff:gain(a, b), exch:val(exm.p), minfin:mf, kurs:ku, exK:exm.k, mfK:mfb.k, kuK:kum.k,
+  return {name:c.name, oblast:c.oblast, accord:a, banks:b, diff:gain(a, b), exch:val(exm.p), minfin:mf, kurs:ku, exB:exm.k === 'синій', mfB:mfb.k === 'синій', kuB:kum.k === 'синій', exT:exm.k === 'синій' ? 'пораховано за синім доларом' : '', mfT:mfb.k === 'синій' ? 'пораховано за синім доларом' : '', kuT:kum.k === 'синій' ? 'пораховано за синім доларом' : '',
     lo:lo && lo.v, hi:hi && hi.v, loN:lo && lo.n, hiN:hi && hi.n};
 }
 function oblRow(name, cs){
   const a = cs[0].accord, banks = mean(cs.map(c => c.banks));
   const wb = cs.filter(c => c.banks != null);
   const lo = wb.length ? wb.reduce((m, c) => c.banks < m.banks ? c : m) : null, hi = wb.length ? wb.reduce((m, c) => c.banks > m.banks ? c : m) : null;
+  const bl = (vk, bk) => { const w = cs.filter(c => c[vk] != null), b = w.filter(c => c[bk]).length; return {B:b > 0, T:b ? `за синім доларом: ${b} з ${w.length} міст, решта за загальним курсом` : ''}; };
+  const eB = bl('exch', 'exB'), mB = bl('minfin', 'mfB'), kB = bl('kurs', 'kuB');
   return {name, n:cs.length, accord:a, banks, diff:gain(a, banks), exch:mean(cs.map(c => c.exch)), minfin:mean(cs.map(c => c.minfin)), kurs:mean(cs.map(c => c.kurs)),
+    exB:eB.B, exT:eB.T, mfB:mB.B, mfT:mB.T, kuB:kB.B, kuT:kB.T,
     lo:lo && lo.banks, hi:hi && hi.banks, loN:lo && lo.name, hiN:hi && hi.name, cities:cs};
 }
 function bar(r, sc){
@@ -302,10 +305,11 @@ function bar(r, sc){
   const tip = `Найвигідніше: ${fmt(best[0])} (${best[1]}); найгірше: ${fmt(worst[0])} (${worst[1]})`;
   return `<td title="${esc(tip)}">${svg}<div class="mut" style="font-size:11px;text-align:right">${fmt(Math.min(r.lo, r.hi))}–${fmt(Math.max(r.lo, r.hi))}</div>${best[1] !== worst[1] ? `<div class="mut" style="font-size:11px;text-align:right;max-width:170px;overflow:hidden;text-overflow:ellipsis">${esc(best[1])} … ${esc(worst[1])}</div>` : ''}</td>`;
 }
-const wk = k => (S.cur === 'USD' && k && k !== 'синій') ? ' class="mut" title="синього немає, показано білий / загальний"' : '';
+const BL = '<sup style="color:var(--us);font-size:10px;margin-left:2px">с</sup>';
+const wv = (v, k) => fmt(v) + (S.cur === 'USD' && v != null && k ? BL : '');
 function cells(r, sc){
   const dc = r.diff == null ? '' : r.diff > 0.004 ? 'pos' : r.diff < -0.004 ? 'neg' : 'mut';
-  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td class="${dc}">${r.diff == null ? '—' : sgn(r.diff)}</td><td${wk(r.exK)}>${fmt(r.exch)}</td><td${wk(r.mfK)}>${fmt(r.minfin)}</td><td${wk(r.kuK)}>${fmt(r.kurs)}</td>`;
+  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td class="${dc}">${r.diff == null ? '—' : sgn(r.diff)}</td><td title="${esc(r.exT || '')}">${wv(r.exch, r.exB)}</td><td title="${esc(r.mfT || '')}">${wv(r.minfin, r.mfB)}</td><td title="${esc(r.kuT || '')}">${wv(r.kurs, r.kuB)}</td>`;
 }
 function renderAll(){
   const q = S.q.trim().toLowerCase();
