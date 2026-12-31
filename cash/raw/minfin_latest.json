@@ -1,23 +1,23 @@
 {
- "time": "2026-12-31T16:17:23+02:00",
+ "time": "2026-12-31T16:35:55+02:00",
  "national": {
   "usd": {
    "buy": 45.45,
-   "sell": 45.75,
+   "sell": 45.74,
    "count_buy": 242,
    "count_sell": 228,
    "time": "2026-12-31T14:00:00+00:00"
   },
   "eur": {
-   "buy": 48.5,
-   "sell": 48.82,
+   "buy": 48.49,
+   "sell": 48.81,
    "count_buy": 233,
    "count_sell": 223,
    "time": "2026-12-31T14:00:00+00:00"
   }
  },
  "finance_ua": {
-  "time": "31.12.2026 16:03",
+  "time": "31.12.2026 16:15",
   "url": "https://finance.ua/ua/currency",
   "USD": {
    "buy": 45.02,
@@ -205,7 +205,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 45.87,
+     "n": 7,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Луцьк": {
@@ -271,7 +279,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Ковель": {
@@ -280,7 +296,7 @@
    "usd": {
     "minfin": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
@@ -304,8 +320,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -316,14 +332,14 @@
    "dashboard": {
     "minfin_usd": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -339,7 +355,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Підгайці": {
@@ -449,7 +473,15 @@
      "sell": null,
      "n": 1
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 45.8,
+     "n": 3,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Кривий Ріг": {
@@ -458,7 +490,7 @@
    "usd": {
     "minfin": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
@@ -482,8 +514,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -494,14 +526,14 @@
    "dashboard": {
     "minfin_usd": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -517,7 +549,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Кам'янське": {
@@ -526,7 +566,7 @@
    "usd": {
     "minfin": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
@@ -550,8 +590,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -562,14 +602,14 @@
    "dashboard": {
     "minfin_usd": {
      "buy": 45.45,
-     "sell": 45.75,
+     "sell": 45.74,
      "count_buy": 242,
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -585,7 +625,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Нікополь": {
@@ -599,7 +647,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -617,8 +666,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -635,13 +684,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -652,7 +701,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Павлоград": {
@@ -666,7 +723,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -684,8 +742,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -702,13 +760,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -719,7 +777,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Жовті Води": {
@@ -777,7 +843,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -795,8 +862,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -813,13 +880,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -830,7 +897,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Бердичів": {
@@ -888,7 +963,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -906,8 +982,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -924,13 +1000,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -941,7 +1017,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Коростень": {
@@ -955,7 +1039,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -973,8 +1058,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -991,13 +1076,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1008,7 +1093,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Ужгород": {
@@ -1074,7 +1167,15 @@
      "sell": null,
      "n": 1
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "n": 3,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Мукачеве": {
@@ -1088,7 +1189,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1106,8 +1208,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1124,13 +1226,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1141,7 +1243,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Іршава": {
@@ -1155,7 +1265,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1173,8 +1284,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1191,13 +1302,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1208,7 +1319,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Свалява": {
@@ -1222,7 +1341,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1240,8 +1360,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1258,13 +1378,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1275,7 +1395,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Тячів": {
@@ -1289,7 +1417,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1307,8 +1436,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1325,13 +1454,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1342,7 +1471,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Хуст": {
@@ -1356,7 +1493,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1374,8 +1512,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1392,13 +1530,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1409,7 +1547,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Запоріжжя": {
@@ -1475,7 +1621,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.7,
+     "sell": 46.0,
+     "n": 9,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Івано-Франківськ": {
@@ -1541,7 +1695,15 @@
      "sell": null,
      "n": 1
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 3,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Калуш": {
@@ -1555,7 +1717,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1573,8 +1736,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1591,13 +1754,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1608,7 +1771,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Коломия": {
@@ -1622,7 +1793,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1640,8 +1812,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1658,13 +1830,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1675,7 +1847,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Біла Церква": {
@@ -1741,7 +1921,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Софіївська Борщагівка": {
@@ -1755,7 +1943,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1773,8 +1962,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1791,13 +1980,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1808,7 +1997,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Бориспіль": {
@@ -1822,7 +2019,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1840,8 +2038,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1858,13 +2056,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1875,7 +2073,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Бровари": {
@@ -1889,7 +2095,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -1907,8 +2114,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -1925,13 +2132,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -1942,7 +2149,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Буча": {
@@ -2000,7 +2215,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2018,8 +2234,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2036,13 +2252,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2053,7 +2269,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Київ": {
@@ -2086,7 +2310,7 @@
    "eur": {
     "minfin": {
      "buy": 48.4,
-     "sell": 48.76,
+     "sell": 48.77,
      "count_buy": 110,
      "count_sell": 110,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2103,7 +2327,7 @@
     },
     "minfin_eur": {
      "buy": 48.4,
-     "sell": 48.76,
+     "sell": 48.77,
      "count_buy": 110,
      "count_sell": 110,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2119,7 +2343,14 @@
      "sell": null,
      "n": 2
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 45.65,
+     "n": 103,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Кропивницький": {
@@ -2185,7 +2416,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.52,
+     "sell": 45.94,
+     "n": 2,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Олександрія": {
@@ -2281,7 +2520,7 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lvov/",
    "usd": {
     "minfin": {
-     "buy": 45.55,
+     "buy": 45.54,
      "sell": 45.7,
      "count_buy": 47,
      "count_sell": 39,
@@ -2289,8 +2528,8 @@
     },
     "own_offers": true,
     "own_new_usd": {
-     "n_buy": 29,
-     "n_sell": 28,
+     "n_buy": 27,
+     "n_sell": 26,
      "dropped_white": 7,
      "all_pages": true,
      "white": {
@@ -2305,7 +2544,7 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.55,
+     "buy": 48.54,
      "sell": 48.8,
      "count_buy": 43,
      "count_sell": 40,
@@ -2315,14 +2554,14 @@
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.55,
+     "buy": 45.54,
      "sell": 45.7,
      "count_buy": 47,
      "count_sell": 39,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.55,
+     "buy": 48.54,
      "sell": 48.8,
      "count_buy": 43,
      "count_sell": 40,
@@ -2332,14 +2571,21 @@
     "usd_new": {
      "buy": 45.5,
      "sell": 45.7,
-     "n": 29
+     "n": 27
     },
     "usd_old": {
      "buy": null,
      "sell": null,
      "n": 7
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.5,
+     "sell": 45.7,
+     "n": 27,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Дрогобич": {
@@ -2353,7 +2599,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2371,8 +2618,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2389,13 +2636,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2406,7 +2653,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Стрий": {
@@ -2420,7 +2675,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2438,8 +2694,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2456,13 +2712,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2473,7 +2729,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Шептицький": {
@@ -2487,7 +2751,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2505,8 +2770,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2523,13 +2788,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2540,7 +2805,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Миколаїв": {
@@ -2606,7 +2879,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.7,
+     "sell": 45.85,
+     "n": 3,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Одеса": {
@@ -2633,12 +2914,12 @@
       "sell": null
      },
      "buy": 45.45,
-     "sell": 45.7
+     "sell": 45.73
     }
    },
    "eur": {
     "minfin": {
-     "buy": 48.48,
+     "buy": 48.46,
      "sell": 48.85,
      "count_buy": 14,
      "count_sell": 12,
@@ -2655,7 +2936,7 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.48,
+     "buy": 48.46,
      "sell": 48.85,
      "count_buy": 14,
      "count_sell": 12,
@@ -2664,7 +2945,7 @@
     "own_offers": true,
     "usd_new": {
      "buy": 45.45,
-     "sell": 45.7,
+     "sell": 45.73,
      "n": 10
     },
     "usd_old": {
@@ -2672,7 +2953,14 @@
      "sell": null,
      "n": 1
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.73,
+     "n": 10,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Чорноморськ": {
@@ -2686,7 +2974,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2704,8 +2993,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2722,13 +3011,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2739,7 +3028,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Полтава": {
@@ -2753,7 +3050,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2771,8 +3069,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2789,13 +3087,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2806,7 +3104,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Кременчук": {
@@ -2816,8 +3122,8 @@
     "minfin": {
      "buy": 45.35,
      "sell": 46.05,
-     "count_buy": 1,
-     "count_sell": 1,
+     "count_buy": 2,
+     "count_sell": 2,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "own_offers": true,
@@ -2850,8 +3156,8 @@
     "minfin_usd": {
      "buy": 45.35,
      "sell": 46.05,
-     "count_buy": 1,
-     "count_sell": 1,
+     "count_buy": 2,
+     "count_sell": 2,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
@@ -2872,7 +3178,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 46.05,
+     "n": 2,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Горішні Плавні": {
@@ -2930,7 +3244,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -2948,8 +3263,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -2966,13 +3281,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -2983,7 +3298,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Миргород": {
@@ -2997,7 +3320,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3015,8 +3339,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3033,13 +3357,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3050,7 +3374,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Гадяч": {
@@ -3160,7 +3492,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 45.83,
+     "n": 2,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Вараш": {
@@ -3174,7 +3514,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3192,8 +3533,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3210,13 +3551,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3227,7 +3568,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Костопіль": {
@@ -3241,7 +3590,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3259,8 +3609,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3277,13 +3627,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3294,7 +3644,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Суми": {
@@ -3308,7 +3666,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3326,8 +3685,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3344,13 +3703,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3361,7 +3720,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Конотоп": {
@@ -3603,7 +3970,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "n": 1,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Харків": {
@@ -3637,8 +4012,8 @@
     "minfin": {
      "buy": 48.55,
      "sell": 48.91,
-     "count_buy": 22,
-     "count_sell": 20,
+     "count_buy": 23,
+     "count_sell": 21,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "own_offers": true
@@ -3654,8 +4029,8 @@
     "minfin_eur": {
      "buy": 48.55,
      "sell": 48.91,
-     "count_buy": 22,
-     "count_sell": 20,
+     "count_buy": 23,
+     "count_sell": 21,
      "time": "2026-12-31T14:00:00+00:00"
     },
     "own_offers": true,
@@ -3669,7 +4044,14 @@
      "sell": null,
      "n": 1
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.65,
+     "sell": 45.8,
+     "n": 19,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Чугуїв": {
@@ -3683,7 +4065,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3701,8 +4084,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3719,13 +4102,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3736,7 +4119,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Хмельницький": {
@@ -3802,7 +4193,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.5,
+     "sell": 45.9,
+     "n": 7,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Кам'янець-Подільський": {
@@ -3860,7 +4259,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3878,8 +4278,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3896,13 +4296,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3913,7 +4313,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Красилів": {
@@ -3927,7 +4335,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -3945,8 +4354,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -3963,13 +4372,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -3980,7 +4389,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Черкаси": {
@@ -4046,7 +4463,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Умань": {
@@ -4060,7 +4485,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -4078,8 +4504,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -4096,13 +4522,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -4113,7 +4539,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Сміла": {
@@ -4127,7 +4561,8 @@
      "count_sell": 228,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
     "own_new_usd": {
      "n_buy": 0,
      "n_sell": 0,
@@ -4145,8 +4580,8 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
@@ -4163,13 +4598,13 @@
      "time": "2026-12-31T14:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.5,
-     "sell": 48.82,
+     "buy": 48.49,
+     "sell": 48.81,
      "count_buy": 233,
      "count_sell": 223,
      "time": "2026-12-31T14:00:00+00:00"
     },
-    "own_offers": true,
+    "own_offers": false,
     "usd_new": {
      "buy": null,
      "sell": null,
@@ -4180,7 +4615,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.74,
+     "n": 242,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": false
+    }
    }
   },
   "Кам'янка": {
@@ -4290,7 +4733,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.2,
+     "sell": 45.9,
+     "n": 1,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   },
   "Чернігів": {
@@ -4356,7 +4807,15 @@
      "sell": null,
      "n": 0
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.67,
+     "sell": 45.85,
+     "n": 2,
+     "basis": "без поділу",
+     "note": null,
+     "own_offers": true
+    }
    }
   }
  }
