@@ -1,36 +1,43 @@
 {
- "time": "2026-12-31T15:53:53+02:00",
+ "time": "2026-12-31T16:39:53+02:00",
  "needs_check": false,
  "national": {
   "USD": {
-   "banks_buy": 45.098,
+   "banks_buy": 45.089,
    "banks_sell": 45.711,
-   "commercial": 45.537,
+   "commercial": 45.453,
    "nbu": 45.2258
   },
   "EUR": {
-   "banks_buy": 47.914,
+   "banks_buy": 47.899,
    "banks_sell": 48.671,
-   "commercial": 48.7118,
+   "commercial": 48.6632,
    "nbu": 47.9788
   }
  },
  "optimal": {
   "usd": {
-   "buy": 45.361,
-   "sell": 45.713,
-   "time": "2026-12-31 15:30"
+   "buy": 45.334,
+   "sell": 45.572,
+   "time": "2026-12-31 16:20"
   },
   "usdb": {
    "buy": 45.4,
    "sell": 45.827,
-   "time": "2026-12-31 15:40"
+   "time": "2026-12-31 16:20"
   },
   "eur": {
    "buy": 48.504,
-   "sell": 48.925,
-   "time": "2026-12-31 15:40"
+   "sell": 48.823,
+   "time": "2026-12-31 16:20"
   }
+ },
+ "optimal_usd_main": {
+  "buy": 45.4,
+  "sell": 45.827,
+  "time": "2026-12-31 16:20",
+  "basis": "синій",
+  "note": "за синім доларом"
  },
  "cities": {
   "Вінниця": {
@@ -121,7 +128,14 @@
      "sell": 49.0,
      "n": 11
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.175,
+     "sell": 45.875,
+     "n": 12,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Луцьк": {
@@ -130,26 +144,26 @@
    "url": "https://kurs.com.ua/gorod/1213-luck",
    "usd": {
     "rows_total": 39,
-    "n_buy": 39,
-    "n_sell": 39,
+    "n_buy": 30,
+    "n_sell": 30,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 9,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:48",
+    "last_update": "2026-12-31 16:30",
     "range": {
      "buy": [
-      45.0,
+      44.0,
       45.65
      ],
      "sell": [
-      45.7,
-      46.12
+      45.75,
+      47.0
      ]
     },
-    "buy": 45.55,
-    "sell": 45.9
+    "buy": 45.5,
+    "sell": 45.8
    },
    "usdb": null,
    "eur": {
@@ -161,38 +175,45 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:24",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
-      48.0,
+      47.0,
       48.65
      ],
      "sell": [
       48.75,
-      49.2
+      50.0
      ]
     },
-    "buy": 48.55,
-    "sell": 48.89
+    "buy": 48.5,
+    "sell": 48.9
    },
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.55,
-     "sell": 45.9,
-     "n": 39
+     "buy": 45.5,
+     "sell": 45.8,
+     "n": 30
     },
     "usd": {
-     "buy": 45.55,
-     "sell": 45.9,
-     "n": 39
+     "buy": 45.5,
+     "sell": 45.8,
+     "n": 30
     },
     "eur": {
-     "buy": 48.55,
-     "sell": 48.89,
+     "buy": 48.5,
+     "sell": 48.9,
      "n": 39
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.5,
+     "sell": 45.8,
+     "n": 30,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Ковель": {
@@ -333,7 +354,14 @@
      "sell": 49.15,
      "n": 93
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 45.95,
+     "n": 93,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Кривий Ріг": {
@@ -424,7 +452,14 @@
      "sell": 49.2,
      "n": 7
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.375,
+     "sell": 46.1,
+     "n": 6,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Кам'янське": {
@@ -533,18 +568,18 @@
    "url": "https://kurs.com.ua/gorod/703-jitomir",
    "usd": {
     "rows_total": 31,
-    "n_buy": 31,
-    "n_sell": 31,
+    "n_buy": 30,
+    "n_sell": 30,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 1,
      "amount_over_10k": 0
     },
     "last_update": "2026-12-31 14:58",
     "range": {
      "buy": [
       44.7,
-      45.5
+      45.4
      ],
      "sell": [
       45.75,
@@ -552,7 +587,7 @@
      ]
     },
     "buy": 44.9,
-    "sell": 46.1
+    "sell": 46.05
    },
    "usdb": null,
    "eur": {
@@ -582,20 +617,27 @@
     "usd_new": null,
     "usd_old": {
      "buy": 44.9,
-     "sell": 46.1,
-     "n": 31
+     "sell": 46.05,
+     "n": 30
     },
     "usd": {
      "buy": 44.9,
-     "sell": 46.1,
-     "n": 31
+     "sell": 46.05,
+     "n": 30
     },
     "eur": {
      "buy": 47.6,
      "sell": 48.95,
      "n": 31
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 44.9,
+     "sell": 46.05,
+     "n": 30,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Бердичів": {
@@ -751,7 +793,14 @@
      "sell": 49.0,
      "n": 20
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 45.95,
+     "n": 21,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Мукачеве": {
@@ -822,7 +871,14 @@
      "sell": 49.0,
      "n": 10
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 46.0,
+     "n": 10,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Іршава": {
@@ -893,7 +949,14 @@
      "sell": 49.0,
      "n": 7
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 46.0,
+     "n": 7,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Свалява": {
@@ -1067,26 +1130,26 @@
    "url": "https://kurs.com.ua/gorod/742-zaporozhe",
    "usd": {
     "rows_total": 8,
-    "n_buy": 8,
-    "n_sell": 8,
+    "n_buy": 6,
+    "n_sell": 6,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 2,
      "amount_over_10k": 0
     },
     "last_update": "2026-12-31 13:58",
     "range": {
      "buy": [
       45.0,
-      45.6
+      45.4
      ],
      "sell": [
       45.7,
       46.3
      ]
     },
-    "buy": 45.275,
-    "sell": 46.1
+    "buy": 45.175,
+    "sell": 45.925
    },
    "usdb": null,
    "eur": {
@@ -1115,21 +1178,28 @@
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.275,
-     "sell": 46.1,
-     "n": 8
+     "buy": 45.175,
+     "sell": 45.925,
+     "n": 6
     },
     "usd": {
-     "buy": 45.275,
-     "sell": 46.1,
-     "n": 8
+     "buy": 45.175,
+     "sell": 45.925,
+     "n": 6
     },
     "eur": {
      "buy": 48.525,
      "sell": 49.075,
      "n": 8
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.175,
+     "sell": 45.925,
+     "n": 6,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Івано-Франківськ": {
@@ -1145,11 +1215,11 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:54",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
       45.1,
-      45.4
+      45.5
      ],
      "sell": [
       45.8,
@@ -1157,7 +1227,7 @@
      ]
     },
     "buy": 45.35,
-    "sell": 45.9
+    "sell": 46.0
    },
    "usdb": {
     "rows_total": 4,
@@ -1189,7 +1259,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:30",
+    "last_update": "2026-12-31 15:54",
     "range": {
      "buy": [
       48.1,
@@ -1207,12 +1277,12 @@
     "usd_new": null,
     "usd_old": {
      "buy": 45.35,
-     "sell": 45.9,
+     "sell": 46.0,
      "n": 27
     },
     "usd": {
      "buy": 45.35,
-     "sell": 45.9,
+     "sell": 46.0,
      "n": 27
     },
     "eur": {
@@ -1220,7 +1290,14 @@
      "sell": 48.9,
      "n": 27
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 46.0,
+     "n": 27,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Калуш": {
@@ -1347,7 +1424,14 @@
      "sell": 48.95,
      "n": 11
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 8,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Софіївська Борщагівка": {
@@ -1523,7 +1607,14 @@
      "sell": 49.005,
      "n": 8
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.235,
+     "sell": 45.71,
+     "n": 8,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Ірпінь": {
@@ -1539,18 +1630,18 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 14:04",
+    "last_update": "2026-12-31 16:33",
     "range": {
      "buy": [
-      44.85,
-      45.32
+      44.75,
+      45.26
      ],
      "sell": [
       45.5,
       46.0
      ]
     },
-    "buy": 45.22,
+    "buy": 45.16,
     "sell": 45.67
    },
    "usdb": {
@@ -1600,12 +1691,12 @@
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.22,
+     "buy": 45.16,
      "sell": 45.67,
      "n": 5
     },
     "usd": {
-     "buy": 45.22,
+     "buy": 45.16,
      "sell": 45.67,
      "n": 5
     },
@@ -1614,7 +1705,14 @@
      "sell": 48.93,
      "n": 5
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.16,
+     "sell": 45.67,
+     "n": 5,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Крюківщина": {
@@ -1634,7 +1732,7 @@
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:45",
+    "last_update": "2026-12-31 16:33",
     "range": {
      "buy": [
       44.5,
@@ -1678,7 +1776,7 @@
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:33",
+    "last_update": "2026-12-31 15:57",
     "range": {
      "buy": [
       47.7,
@@ -1690,7 +1788,7 @@
      ]
     },
     "buy": 48.4,
-    "sell": 48.83
+    "sell": 48.8
    },
    "dashboard": {
     "usd_new": null,
@@ -1706,10 +1804,17 @@
     },
     "eur": {
      "buy": 48.4,
-     "sell": 48.83,
+     "sell": 48.8,
      "n": 200
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.32,
+     "sell": 45.65,
+     "n": 199,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Кропивницький": {
@@ -1718,26 +1823,24 @@
    "url": "https://kurs.com.ua/gorod/917-kirovograd",
    "usd": {
     "rows_total": 7,
-    "n_buy": 7,
-    "n_sell": 7,
+    "n_buy": 4,
+    "n_sell": 4,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 3,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 14:30",
+    "last_update": "2026-12-31 13:46",
     "range": {
      "buy": [
       45.1,
-      45.55
+      45.4
      ],
      "sell": [
       45.75,
       46.2
      ]
-    },
-    "buy": 45.4,
-    "sell": 46.1
+    }
    },
    "usdb": null,
    "eur": {
@@ -1765,16 +1868,8 @@
    },
    "dashboard": {
     "usd_new": null,
-    "usd_old": {
-     "buy": 45.4,
-     "sell": 46.1,
-     "n": 7
-    },
-    "usd": {
-     "buy": 45.4,
-     "sell": 46.1,
-     "n": 7
-    },
+    "usd_old": null,
+    "usd": null,
     "eur": {
      "buy": 48.5,
      "sell": 49.1,
@@ -1819,25 +1914,25 @@
    "url": "https://kurs.com.ua/gorod/1217-lvov",
    "usd": {
     "rows_total": 43,
-    "n_buy": 43,
-    "n_sell": 43,
+    "n_buy": 42,
+    "n_sell": 42,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 1,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:54",
+    "last_update": "2026-12-31 16:30",
     "range": {
      "buy": [
       45.0,
-      45.7
+      45.65
      ],
      "sell": [
       45.62,
       46.1
      ]
     },
-    "buy": 45.5,
+    "buy": 45.475,
     "sell": 45.8
    },
    "usdb": null,
@@ -1850,11 +1945,11 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:48",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
       48.0,
-      48.64
+      48.6
      ],
      "sell": [
       48.7,
@@ -1867,21 +1962,28 @@
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.5,
+     "buy": 45.475,
      "sell": 45.8,
-     "n": 43
+     "n": 42
     },
     "usd": {
-     "buy": 45.5,
+     "buy": 45.475,
      "sell": 45.8,
-     "n": 43
+     "n": 42
     },
     "eur": {
      "buy": 48.55,
      "sell": 48.8,
      "n": 43
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.475,
+     "sell": 45.8,
+     "n": 42,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Дрогобич": {
@@ -2001,7 +2103,14 @@
      "sell": 49.0,
      "n": 12
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 46.1,
+     "n": 12,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Одеса": {
@@ -2017,7 +2126,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:54",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
       44.8,
@@ -2040,7 +2149,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:48",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
       45.4,
@@ -2063,10 +2172,10 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:54",
+    "last_update": "2026-12-31 16:36",
     "range": {
      "buy": [
-      48.2,
+      48.0,
       48.55
      ],
      "sell": [
@@ -2094,7 +2203,14 @@
      "sell": 48.8,
      "n": 37
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "n": 13,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Чорноморськ": {
@@ -2180,7 +2296,14 @@
      "sell": 49.2,
      "n": 9
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 46.05,
+     "n": 9,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Кременчук": {
@@ -2251,7 +2374,14 @@
      "sell": 49.2,
      "n": 8
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 46.05,
+     "n": 8,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Горішні Плавні": {
@@ -2404,7 +2534,14 @@
      "sell": 49.2,
      "n": 41
     },
-    "split": true
+    "split": true,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "n": 8,
+     "basis": "синій",
+     "note": "за синім доларом"
+    }
    }
   },
   "Вараш": {
@@ -2505,7 +2642,14 @@
      "sell": 49.0,
      "n": 12
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.25,
+     "sell": 46.1,
+     "n": 12,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Конотоп": {
@@ -2676,7 +2820,14 @@
      "sell": 49.1,
      "n": 13
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.2,
+     "sell": 46.1,
+     "n": 13,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Харків": {
@@ -2685,18 +2836,18 @@
    "url": "https://kurs.com.ua/gorod/2249-harkov",
    "usd": {
     "rows_total": 79,
-    "n_buy": 79,
-    "n_sell": 79,
+    "n_buy": 75,
+    "n_sell": 75,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 4,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 14:36",
+    "last_update": "2026-12-31 16:22",
     "range": {
      "buy": [
       44.5,
-      45.75
+      45.7
      ],
      "sell": [
       45.6,
@@ -2704,7 +2855,7 @@
      ]
     },
     "buy": 45.3,
-    "sell": 46.0
+    "sell": 46.1
    },
    "usdb": null,
    "eur": {
@@ -2734,20 +2885,27 @@
     "usd_new": null,
     "usd_old": {
      "buy": 45.3,
-     "sell": 46.0,
-     "n": 79
+     "sell": 46.1,
+     "n": 75
     },
     "usd": {
      "buy": 45.3,
-     "sell": 46.0,
-     "n": 79
+     "sell": 46.1,
+     "n": 75
     },
     "eur": {
      "buy": 48.45,
      "sell": 49.0,
      "n": 78
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.3,
+     "sell": 46.1,
+     "n": 75,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Чугуїв": {
@@ -2771,18 +2929,18 @@
    "url": "https://kurs.com.ua/gorod/2260-hmelnickiy",
    "usd": {
     "rows_total": 29,
-    "n_buy": 29,
-    "n_sell": 29,
+    "n_buy": 28,
+    "n_sell": 28,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 1,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 15:06",
+    "last_update": "2026-12-31 13:46",
     "range": {
      "buy": [
       45.2,
-      45.56
+      45.5
      ],
      "sell": [
       45.65,
@@ -2821,19 +2979,26 @@
     "usd_old": {
      "buy": 45.3,
      "sell": 45.8,
-     "n": 29
+     "n": 28
     },
     "usd": {
      "buy": 45.3,
      "sell": 45.8,
-     "n": 29
+     "n": 28
     },
     "eur": {
      "buy": 48.4,
      "sell": 48.9,
      "n": 29
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.3,
+     "sell": 45.8,
+     "n": 28,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Кам'янець-Подільський": {
@@ -3089,7 +3254,14 @@
      "sell": 49.0,
      "n": 18
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.275,
+     "sell": 45.925,
+     "n": 18,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   },
   "Чернігів": {
@@ -3160,7 +3332,14 @@
      "sell": 49.0,
      "n": 5
     },
-    "split": false
+    "split": false,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 45.85,
+     "n": 5,
+     "basis": "без поділу",
+     "note": null
+    }
    }
   }
  }
