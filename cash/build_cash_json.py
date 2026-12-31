@@ -147,6 +147,10 @@ for name, c in (cash.get("cities") or {}).items():
             "n": (md.get("minfin_usd") or {}).get("count_buy"),
             "USD_NEW": pair(md.get("usd_new")),
         }
+        # заявок у місті немає: інформаційно показуємо середнє Мінфіну по Україні
+        if not minfin["own_offers"]:
+            minfin["USD"] = minfin["USD"] or pair(mn.get("usd"))
+            minfin["EUR"] = minfin["EUR"] or pair(mn.get("eur"))
 
     k = k_c.get(name) or {}
     kd = k.get("dashboard") or {}
