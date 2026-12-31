@@ -106,7 +106,7 @@ tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:ho
   <div class="card">
     <div class="thead"><h2 id="all-title">По областях</h2></div>
     <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
-    <p class="note">Натисніть на область, щоб розгорнути міста, а на місто, щоб відкрити його сторінку. Знайти місто можна й через пошук угорі. Для USD у колонках обмінників, Мінфіну й kurs.com.ua: якщо є синій долар, рахуємо по ньому, якщо поділу немає — по тому курсу, що є. Позначка <span style="color:var(--us)">с</span> означає, що пораховано за синім (для області — хоча б в одному місті; наведіть, щоб побачити скільки). Діапазон: для області від найдешевшого до найдорожчого міста (середнє банків), для міста від найвигіднішого до найгіршого банку; синя крапка — Акордбанк, вигідніше для клієнта праворуч. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
+    <p class="note">Натисніть на область, щоб розгорнути міста, а на місто, щоб відкрити його сторінку. Знайти місто можна й через пошук угорі. Для USD у колонках обмінників, Мінфіну й kurs.com.ua, комерційний: якщо є синій долар, рахуємо по ньому, якщо поділу немає — по тому курсу, що є. Позначка <span style="color:var(--us)">с</span> означає, що пораховано за синім (для області — хоча б в одному місті; наведіть, щоб побачити скільки). Діапазон: для області від найдешевшого до найдорожчого міста (середнє банків), для міста від найвигіднішого до найгіршого банку; синя крапка — Акордбанк, вигідніше для клієнта праворуч. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
   </div>
 
     <div class="card"><div class="thead"><h2>Як рахується</h2></div><div id="ua-how" class="note" style="font-size:13px;margin:0"></div></div>
@@ -190,7 +190,7 @@ function renderCity(){
     const m = main({USD:ku.USD, USD_NEW:ku.USD_NEW, EUR:ku.EUR, MAIN:ku.MAIN}, cur);
     const r = ku['range_' + cur];
     const sub = m.p ? `медіана, ${ku.n ?? '—'} обмінників` : (r ? `лише діапазон: ${fmt(r[S.mode][0])}–${fmt(r[S.mode][1])}` : '');
-    h += kpi('kurs.com.ua', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
+    h += kpi('kurs.com.ua, комерційний', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
   }
   $('kpis').innerHTML = h;
   const ours = val(c.accord[cur]);
@@ -279,7 +279,7 @@ const COLS = [
   {k:'diff', t:'Різниця'},
   {k:'exch', t:'Обмінники'},
   {k:'minfin', t:'Мінфін'},
-  {k:'kurs', t:'kurs.com.ua'},
+  {k:'kurs', t:'kurs.com.ua, комерційний'},
 ];
 const OPEN = new Set();
 const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; };
@@ -354,7 +354,7 @@ function renderUA(){
   h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR, MAIN:u.kurs.MAIN}, cur);
-    h += kpi('Комерційний, kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
+    h += kpi('kurs.com.ua, комерційний', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
   $('ua-kpis').innerHTML = h;
   $('ua-verdict').innerHTML = D.nbu ? `<span class="mut" style="font-size:13px">Довідково, офіційний курс НБУ: USD ${(+D.nbu.USD).toFixed(4).replace(".", ",")} · EUR ${(+D.nbu.EUR).toFixed(4).replace(".", ",")}</span>` : '';
   const how = Object.entries(u.banks_how || {}).map(([b, t]) => `${esc(b)}: ${esc(t)}`).join('; ');
@@ -414,7 +414,7 @@ function init(){
   $('all').addEventListener('click', e => { const ob = e.target.closest('tr.obl'); if (ob) { const o = ob.dataset.o; OPEN.has(o) ? OPEN.delete(o) : OPEN.add(o); renderAll(); return; }
     const tr = e.target.closest('tr.go'); if (tr) go(tr.dataset.c); });
   const t = D.times || {};
-  $('times').textContent = `Банки: ${dt(t.banks)} · обмінники: ${dt(t.exchangers)} · Мінфін: ${dt(t.minfin)} · kurs.com.ua: ${dt(t.kurs)}`;
+  $('times').textContent = `Банки: ${dt(t.banks)} · обмінники: ${dt(t.exchangers)} · Мінфін: ${dt(t.minfin)} · kurs.com.ua, комерційний: ${dt(t.kurs)}`;
   const h = fromHash(); if (h) { S.city = h; S.tab = 'city'; } else S.tab = 'ua';
   render();
 }
