@@ -1,0 +1,4287 @@
+{
+ "time": "2026-12-31T15:28:15+02:00",
+ "national": {
+  "usd": {
+   "buy": 45.45,
+   "sell": 45.75,
+   "count_buy": 237,
+   "count_sell": 224,
+   "time": "2026-12-31T13:00:00+00:00"
+  },
+  "eur": {
+   "buy": 48.49,
+   "sell": 48.85,
+   "count_buy": 227,
+   "count_sell": 216,
+   "time": "2026-12-31T13:00:00+00:00"
+  }
+ },
+ "finance_ua": {
+  "time": "31.12.2026 15:10",
+  "url": "https://finance.ua/ua/currency",
+  "USD": {
+   "buy": 45.03,
+   "sell": 45.67,
+   "buy_raw": 45.0265,
+   "sell_raw": 45.6702,
+   "count": 49
+  },
+  "EUR": {
+   "buy": 47.91,
+   "sell": 48.72,
+   "buy_raw": 47.9145,
+   "sell_raw": 48.7224,
+   "count": 49
+  }
+ },
+ "cities": {
+  "Вінниця": {
+   "slug": "vinnitsa",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/vinnitsa/",
+   "usd": {
+    "minfin": {
+     "buy": 45.33,
+     "sell": 45.9,
+     "count_buy": 7,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 3,
+     "n_sell": 3,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.33,
+     "sell": 48.8,
+     "count_buy": 4,
+     "count_sell": 6,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.33,
+     "sell": 45.9,
+     "count_buy": 7,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.33,
+     "sell": 48.8,
+     "count_buy": 4,
+     "count_sell": 6,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 3
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Луцьк": {
+   "slug": "lutsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lutsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Ковель": {
+   "slug": "kovel",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kovel/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Підгайці": {
+   "slug": "podgajcy",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/podgajcy/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Дніпро": {
+   "slug": "dnepropetrovsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/dnepropetrovsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.25,
+     "sell": 45.8,
+     "count_buy": 3,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 2,
+     "n_sell": 2,
+     "dropped_white": 1,
+     "all_pages": true,
+     "white": {
+      "n_buy": 1,
+      "n_sell": 1,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.55,
+     "sell": 48.95,
+     "count_buy": 5,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.25,
+     "sell": 45.8,
+     "count_buy": 3,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.55,
+     "sell": 48.95,
+     "count_buy": 5,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "split": false
+   }
+  },
+  "Кривий Ріг": {
+   "slug": "krivoyrog",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/krivoyrog/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Кам'янське": {
+   "slug": "dneprodzerzhinsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/dneprodzerzhinsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Нікополь": {
+   "slug": "nikopol",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/nikopol/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Павлоград": {
+   "slug": "pavlograd",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/pavlograd/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Жовті Води": {
+   "slug": "zhjoltyevody",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zhjoltyevody/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Житомир": {
+   "slug": "zhitomir",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zhitomir/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Бердичів": {
+   "slug": "berdichev",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/berdichev/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Звягель": {
+   "slug": "zvyagel",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zvyagel/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Коростень": {
+   "slug": "korosten",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/korosten/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Ужгород": {
+   "slug": "uzhgorod",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/uzhgorod/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 2,
+     "n_sell": 2,
+     "dropped_white": 1,
+     "all_pages": true,
+     "white": {
+      "n_buy": 1,
+      "n_sell": 1,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.5,
+     "sell": 49.0,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.5,
+     "sell": 49.0,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "split": false
+   }
+  },
+  "Мукачеве": {
+   "slug": "mukachevo",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/mukachevo/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Іршава": {
+   "slug": "irshava",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/irshava/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Свалява": {
+   "slug": "svaljava",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/svaljava/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Тячів": {
+   "slug": "tjachev",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/tjachev/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Хуст": {
+   "slug": "hust",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/hust/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Запоріжжя": {
+   "slug": "zaporozhye",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zaporozhye/",
+   "usd": {
+    "minfin": {
+     "buy": 45.7,
+     "sell": 45.8,
+     "count_buy": 9,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.6,
+     "sell": 48.99,
+     "count_buy": 5,
+     "count_sell": 4,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.7,
+     "sell": 45.8,
+     "count_buy": 9,
+     "count_sell": 5,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.6,
+     "sell": 48.99,
+     "count_buy": 5,
+     "count_sell": 4,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Івано-Франківськ": {
+   "slug": "ivano-frankovsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ivano-frankovsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 2,
+     "n_sell": 2,
+     "dropped_white": 1,
+     "all_pages": true,
+     "white": {
+      "n_buy": 1,
+      "n_sell": 1,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.45,
+     "sell": 49.15,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.45,
+     "sell": 49.15,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "split": false
+   }
+  },
+  "Калуш": {
+   "slug": "kalush",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kalush/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Коломия": {
+   "slug": "kolomyja",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kolomyja/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Біла Церква": {
+   "slug": "belajacerkov",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/belajacerkov/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Софіївська Борщагівка": {
+   "slug": "sofiyevskayaborshchagovka",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sofiyevskayaborshchagovka/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Бориспіль": {
+   "slug": "borispol",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/borispol/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Бровари": {
+   "slug": "brovary",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/brovary/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Буча": {
+   "slug": "bucha",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/bucha/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Ірпінь": {
+   "slug": "irpen",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/irpen/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Київ": {
+   "slug": "kiev",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kiev/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 45.65,
+     "count_buy": 109,
+     "count_sell": 111,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 103,
+     "n_sell": 104,
+     "dropped_white": 2,
+     "all_pages": true,
+     "white": {
+      "n_buy": 2,
+      "n_sell": 2,
+      "buy": null,
+      "sell": null
+     },
+     "buy": 45.4,
+     "sell": 45.65
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.4,
+     "sell": 48.77,
+     "count_buy": 103,
+     "count_sell": 103,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 45.65,
+     "count_buy": 109,
+     "count_sell": 111,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.4,
+     "sell": 48.77,
+     "count_buy": 103,
+     "count_sell": 103,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": 45.4,
+     "sell": 45.65,
+     "n": 103
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "split": true
+   }
+  },
+  "Кропивницький": {
+   "slug": "kirovograd",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kirovograd/",
+   "usd": {
+    "minfin": {
+     "buy": 45.52,
+     "sell": 45.94,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.6,
+     "sell": 48.94,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.52,
+     "sell": 45.94,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.6,
+     "sell": 48.94,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Олександрія": {
+   "slug": "aleksandrija",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/aleksandrija/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Знам'янка": {
+   "slug": "znamenka",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/znamenka/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Львів": {
+   "slug": "lvov",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lvov/",
+   "usd": {
+    "minfin": {
+     "buy": 45.55,
+     "sell": 45.73,
+     "count_buy": 46,
+     "count_sell": 39,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 29,
+     "n_sell": 28,
+     "dropped_white": 7,
+     "all_pages": true,
+     "white": {
+      "n_buy": 7,
+      "n_sell": 7,
+      "buy": null,
+      "sell": null
+     },
+     "buy": 45.5,
+     "sell": 45.7
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.55,
+     "sell": 48.8,
+     "count_buy": 43,
+     "count_sell": 39,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.55,
+     "sell": 45.73,
+     "count_buy": 46,
+     "count_sell": 39,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.55,
+     "sell": 48.8,
+     "count_buy": 43,
+     "count_sell": 39,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": 45.5,
+     "sell": 45.7,
+     "n": 29
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 7
+    },
+    "split": true
+   }
+  },
+  "Дрогобич": {
+   "slug": "drogobych",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/drogobych/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Стрий": {
+   "slug": "stryj",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/stryj/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Шептицький": {
+   "slug": "sheptytsky",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sheptytsky/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Миколаїв": {
+   "slug": "nikolaev",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/nikolaev/",
+   "usd": {
+    "minfin": {
+     "buy": 45.7,
+     "sell": 45.85,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.48,
+     "sell": 48.75,
+     "count_buy": 4,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.7,
+     "sell": 45.85,
+     "count_buy": 3,
+     "count_sell": 3,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.48,
+     "sell": 48.75,
+     "count_buy": 4,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Одеса": {
+   "slug": "odessa",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/odessa/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "count_buy": 16,
+     "count_sell": 13,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 10,
+     "n_sell": 10,
+     "dropped_white": 1,
+     "all_pages": true,
+     "white": {
+      "n_buy": 1,
+      "n_sell": 1,
+      "buy": null,
+      "sell": null
+     },
+     "buy": 45.45,
+     "sell": 45.7
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.46,
+     "sell": 48.85,
+     "count_buy": 15,
+     "count_sell": 13,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 45.7,
+     "count_buy": 16,
+     "count_sell": 13,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.46,
+     "sell": 48.85,
+     "count_buy": 15,
+     "count_sell": 13,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": 45.45,
+     "sell": 45.7,
+     "n": 10
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "split": true
+   }
+  },
+  "Чорноморськ": {
+   "slug": "ilichjovsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ilichjovsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Полтава": {
+   "slug": "poltava",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/poltava/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Кременчук": {
+   "slug": "kremenchug",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kremenchug/",
+   "usd": {
+    "minfin": {
+     "buy": 45.35,
+     "sell": 46.05,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 2,
+     "n_sell": 2,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.35,
+     "sell": 46.05,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Горішні Плавні": {
+   "slug": "komsomolsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/komsomolsk/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Лубни": {
+   "slug": "lubny",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lubny/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Миргород": {
+   "slug": "mirgorod",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/mirgorod/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Гадяч": {
+   "slug": "gadjach",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/gadjach/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Рівне": {
+   "slug": "rovno",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/rovno/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 45.83,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 2,
+     "n_sell": 2,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.4,
+     "sell": 48.88,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 45.83,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.4,
+     "sell": 48.88,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 2
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Вараш": {
+   "slug": "kuznecovsk",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kuznecovsk/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Костопіль": {
+   "slug": "kostopol",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kostopol/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Суми": {
+   "slug": "sumy",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sumy/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Конотоп": {
+   "slug": "konotop",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/konotop/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Охтирка": {
+   "slug": "ahtyrka",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ahtyrka/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Ромни": {
+   "slug": "romny",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/romny/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Шостка": {
+   "slug": "shostka",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/shostka/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Тернопіль": {
+   "slug": "ternopol",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ternopol/",
+   "usd": {
+    "minfin": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.3,
+     "sell": 48.9,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.3,
+     "sell": 48.9,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Харків": {
+   "slug": "kharkov",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kharkov/",
+   "usd": {
+    "minfin": {
+     "buy": 45.65,
+     "sell": 45.8,
+     "count_buy": 23,
+     "count_sell": 21,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 19,
+     "n_sell": 20,
+     "dropped_white": 1,
+     "all_pages": true,
+     "white": {
+      "n_buy": 1,
+      "n_sell": 1,
+      "buy": null,
+      "sell": null
+     },
+     "buy": 45.65,
+     "sell": 45.8
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.52,
+     "sell": 48.91,
+     "count_buy": 23,
+     "count_sell": 21,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.65,
+     "sell": 45.8,
+     "count_buy": 23,
+     "count_sell": 21,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.52,
+     "sell": 48.91,
+     "count_buy": 23,
+     "count_sell": 21,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": 45.65,
+     "sell": 45.8,
+     "n": 19
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "split": true
+   }
+  },
+  "Чугуїв": {
+   "slug": "chuguev",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/chuguev/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Хмельницький": {
+   "slug": "khmelnitskiy",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/khmelnitskiy/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.9,
+     "count_buy": 7,
+     "count_sell": 7,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 5,
+     "n_sell": 5,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.48,
+     "sell": 48.9,
+     "count_buy": 6,
+     "count_sell": 7,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.9,
+     "count_buy": 7,
+     "count_sell": 7,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.48,
+     "sell": 48.9,
+     "count_buy": 6,
+     "count_sell": 7,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 5
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Кам'янець-Подільський": {
+   "slug": "kamenec-podolskij",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kamenec-podolskij/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Нетішин": {
+   "slug": "neteshin",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/neteshin/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Красилів": {
+   "slug": "krasilov",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/krasilov/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Черкаси": {
+   "slug": "cherkassy",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/cherkassy/",
+   "usd": {
+    "minfin": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.5,
+     "sell": 49.2,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Умань": {
+   "slug": "uman",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/uman/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Сміла": {
+   "slug": "smela",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/smela/",
+   "usd": {
+    "minfin": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.45,
+     "sell": 45.75,
+     "count_buy": 237,
+     "count_sell": 224,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.49,
+     "sell": 48.85,
+     "count_buy": 227,
+     "count_sell": 216,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Кам'янка": {
+   "slug": "kamenka",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kamenka/",
+   "usd": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні",
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": false,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": null,
+    "own_offers": false,
+    "note": "заявок у місті немає — Мінфін показує середнє по Україні"
+   },
+   "dashboard": {
+    "minfin_usd": null,
+    "minfin_eur": null,
+    "own_offers": false,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Чернівці": {
+   "slug": "chernovtsy",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/chernovtsy/",
+   "usd": {
+    "minfin": {
+     "buy": 45.3,
+     "sell": 46.0,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 1,
+     "n_sell": 1,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.35,
+     "sell": 49.05,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.3,
+     "sell": 46.0,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.35,
+     "sell": 49.05,
+     "count_buy": 1,
+     "count_sell": 1,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  },
+  "Чернігів": {
+   "slug": "chernigov",
+   "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/chernigov/",
+   "usd": {
+    "minfin": {
+     "buy": 45.67,
+     "sell": 45.85,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "own_new_usd": {
+     "n_buy": 0,
+     "n_sell": 0,
+     "dropped_white": 0,
+     "all_pages": true,
+     "white": {
+      "n_buy": 0,
+      "n_sell": 0,
+      "buy": null,
+      "sell": null
+     },
+     "buy": null,
+     "sell": null
+    }
+   },
+   "eur": {
+    "minfin": {
+     "buy": 48.61,
+     "sell": 48.83,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true
+   },
+   "dashboard": {
+    "minfin_usd": {
+     "buy": 45.67,
+     "sell": 45.85,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "minfin_eur": {
+     "buy": 48.61,
+     "sell": 48.83,
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2026-12-31T13:00:00+00:00"
+    },
+    "own_offers": true,
+    "usd_new": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "usd_old": {
+     "buy": null,
+     "sell": null,
+     "n": 0
+    },
+    "split": false
+   }
+  }
+ }
+}
