@@ -1,0 +1,1461 @@
+{
+ "time": "2026-12-31T15:34:25+02:00",
+ "needs_check": true,
+ "national": {
+  "USD": {
+   "banks_buy": 45.098,
+   "banks_sell": 45.711,
+   "commercial": 45.5341,
+   "nbu": 45.2258
+  },
+  "EUR": {
+   "banks_buy": 47.914,
+   "banks_sell": 48.671,
+   "commercial": 48.7135,
+   "nbu": 47.9788
+  }
+ },
+ "optimal": {},
+ "cities": {
+  "Вінниця": {
+   "site_name": "Вінниця",
+   "id": 367,
+   "url": "https://kurs.com.ua/gorod/367-vinnica",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Луцьк": {
+   "site_name": "Луцьк",
+   "id": 1213,
+   "url": "https://kurs.com.ua/gorod/1213-luck",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Ковель": {
+   "site_name": "Ковель",
+   "id": 953,
+   "url": "https://kurs.com.ua/gorod/953-kovel",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Підгайці": {
+   "site_name": "Підгайці",
+   "id": 1723,
+   "url": "https://kurs.com.ua/gorod/1723-podgaycy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Дніпро": {
+   "site_name": "Дніпро",
+   "id": 616,
+   "url": "https://kurs.com.ua/gorod/616-dnepr",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кривий Ріг": {
+   "site_name": "Кривий Ріг",
+   "id": 1104,
+   "url": "https://kurs.com.ua/gorod/1104-krivoy_rog",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кам'янське": {
+   "site_name": "Кам'янське",
+   "id": 615,
+   "url": "https://kurs.com.ua/gorod/615-dneprodzerjinsk",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Нікополь": {
+   "site_name": "Нікополь",
+   "id": 1439,
+   "url": "https://kurs.com.ua/gorod/1439-nikopol",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Павлоград": {
+   "site_name": "Павлоград",
+   "id": 1621,
+   "url": "https://kurs.com.ua/gorod/1621-pavlograd",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Жовті Води": {
+   "site_name": "Жовті Води",
+   "id": 699,
+   "url": "https://kurs.com.ua/gorod/699-jeltye_vody",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Житомир": {
+   "site_name": "Житомир",
+   "id": 703,
+   "url": "https://kurs.com.ua/gorod/703-jitomir",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Бердичів": {
+   "site_name": "Бердичів",
+   "id": 128,
+   "url": "https://kurs.com.ua/gorod/128-berdichev",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Звягель": {
+   "site_name": "Звягель",
+   "id": 1472,
+   "url": "https://kurs.com.ua/gorod/1472-novograd-volynskiy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Коростень": {
+   "site_name": "Коростень",
+   "id": 1025,
+   "url": "https://kurs.com.ua/gorod/1025-korosten",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Ужгород": {
+   "site_name": "Ужгород",
+   "id": 2214,
+   "url": "https://kurs.com.ua/gorod/2214-ujgorod",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Мукачеве": {
+   "site_name": "Мукачево",
+   "id": 1372,
+   "url": "https://kurs.com.ua/gorod/1372-mukachevo",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Іршава": {
+   "site_name": "Іршава",
+   "id": 833,
+   "url": "https://kurs.com.ua/gorod/833-irshava",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Свалява": {
+   "site_name": "Свалява",
+   "id": 1932,
+   "url": "https://kurs.com.ua/gorod/1932-svalyava",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Тячів": {
+   "site_name": "Тячів",
+   "id": 2203,
+   "url": "https://kurs.com.ua/gorod/2203-tyachev",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Хуст": {
+   "site_name": "Хуст",
+   "id": 2280,
+   "url": "https://kurs.com.ua/gorod/2280-hust",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Запоріжжя": {
+   "site_name": "Запоріжжя",
+   "id": 742,
+   "url": "https://kurs.com.ua/gorod/742-zaporozhe",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Івано-Франківськ": {
+   "site_name": "Івано-Франківськ",
+   "id": 798,
+   "url": "https://kurs.com.ua/gorod/798-ivano-frankovsk",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Калуш": {
+   "site_name": "Калуш",
+   "id": 862,
+   "url": "https://kurs.com.ua/gorod/862-kalush",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Коломия": {
+   "site_name": "Коломия",
+   "id": 974,
+   "url": "https://kurs.com.ua/gorod/974-kolomyya",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Угринів": {
+   "site_name": "Угринів",
+   "error": "міста немає на kurs.com.ua"
+  },
+  "Біла Церква": {
+   "site_name": "Біла Церква",
+   "id": 101,
+   "url": "https://kurs.com.ua/gorod/101-belaya_cerkov",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Софіївська Борщагівка": {
+   "site_name": "Софіївська Борщагівка",
+   "id": 2044,
+   "url": "https://kurs.com.ua/gorod/2044-sofievskaya_borshchagovka",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Бориспіль": {
+   "site_name": "Бориспіль",
+   "id": 190,
+   "url": "https://kurs.com.ua/gorod/190-borispol",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Бровари": {
+   "site_name": "Бровари",
+   "id": 218,
+   "url": "https://kurs.com.ua/gorod/218-brovary",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Буча": {
+   "site_name": "Буча",
+   "id": 247,
+   "url": "https://kurs.com.ua/gorod/247-bucha",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Ірпінь": {
+   "site_name": "Ірпінь",
+   "id": 832,
+   "url": "https://kurs.com.ua/gorod/832-irpen",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Крюківщина": {
+   "site_name": "Крюківщина",
+   "error": "міста немає на kurs.com.ua"
+  },
+  "Київ": {
+   "site_name": "Київ",
+   "id": 908,
+   "url": "https://kurs.com.ua/gorod/908-kiev",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кропивницький": {
+   "site_name": "Кропивницький",
+   "id": 917,
+   "url": "https://kurs.com.ua/gorod/917-kirovograd",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Олександрія": {
+   "site_name": "Олександрія",
+   "id": 11,
+   "url": "https://kurs.com.ua/gorod/11-aleksandriya",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Знам'янка": {
+   "site_name": "Знам'янка",
+   "id": 777,
+   "url": "https://kurs.com.ua/gorod/777-znamenka",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Львів": {
+   "site_name": "Львів",
+   "id": 1217,
+   "url": "https://kurs.com.ua/gorod/1217-lvov",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Дрогобич": {
+   "site_name": "Дрогобич",
+   "id": 654,
+   "url": "https://kurs.com.ua/gorod/654-drogobych",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Стрий": {
+   "site_name": "Стрий",
+   "id": 2104,
+   "url": "https://kurs.com.ua/gorod/2104-stryy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Шептицький": {
+   "site_name": "Червоноград",
+   "id": 2311,
+   "url": "https://kurs.com.ua/gorod/2311-chervonograd",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Зимна Вода": {
+   "site_name": "Зимна Вода",
+   "error": "міста немає на kurs.com.ua"
+  },
+  "Миколаїв": {
+   "site_name": "Миколаїв",
+   "id": 1427,
+   "url": "https://kurs.com.ua/gorod/1427-nikolaev",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Одеса": {
+   "site_name": "Одеса",
+   "id": 1551,
+   "url": "https://kurs.com.ua/gorod/1551-odessa",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Чорноморськ": {
+   "site_name": "Чорноморськ",
+   "id": 824,
+   "url": "https://kurs.com.ua/gorod/824-ilichevsk",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Полтава": {
+   "site_name": "Полтава",
+   "id": 1752,
+   "url": "https://kurs.com.ua/gorod/1752-poltava",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кременчук": {
+   "site_name": "Кременчук",
+   "id": 1097,
+   "url": "https://kurs.com.ua/gorod/1097-kremenchug",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Горішні Плавні": {
+   "site_name": "Горішні Плавні",
+   "id": 988,
+   "url": "https://kurs.com.ua/gorod/988-komsomolsk",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Лубни": {
+   "site_name": "Лубни",
+   "id": 1199,
+   "url": "https://kurs.com.ua/gorod/1199-lubny",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Миргород": {
+   "site_name": "Миргород",
+   "id": 1322,
+   "url": "https://kurs.com.ua/gorod/1322-mirgorod",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Гадяч": {
+   "site_name": "Гадяч",
+   "id": 448,
+   "url": "https://kurs.com.ua/gorod/448-gadyach",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Рівне": {
+   "site_name": "Рівне",
+   "id": 1851,
+   "url": "https://kurs.com.ua/gorod/1851-rovno",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Вараш": {
+   "site_name": "Вараш",
+   "id": 1118,
+   "url": "https://kurs.com.ua/gorod/1118-kuznecovsk",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Костопіль": {
+   "site_name": "Костопіль",
+   "id": 1042,
+   "url": "https://kurs.com.ua/gorod/1042-kostopol",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Суми": {
+   "site_name": "Суми",
+   "id": 2113,
+   "url": "https://kurs.com.ua/gorod/2113-sumy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Конотоп": {
+   "site_name": "Конотоп",
+   "id": 996,
+   "url": "https://kurs.com.ua/gorod/996-konotop",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Охтирка": {
+   "site_name": "Охтирка",
+   "id": 56,
+   "url": "https://kurs.com.ua/gorod/56-ahtyrka",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Ромни": {
+   "site_name": "Ромни",
+   "id": 1880,
+   "url": "https://kurs.com.ua/gorod/1880-romny",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Шостка": {
+   "site_name": "Шостка",
+   "id": 2408,
+   "url": "https://kurs.com.ua/gorod/2408-shostka",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Тернопіль": {
+   "site_name": "Тернопіль",
+   "id": 2157,
+   "url": "https://kurs.com.ua/gorod/2157-ternopol",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Харків": {
+   "site_name": "Харків",
+   "id": 2249,
+   "url": "https://kurs.com.ua/gorod/2249-harkov",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Чугуїв": {
+   "site_name": "Чугуїв",
+   "id": 2363,
+   "url": "https://kurs.com.ua/gorod/2363-chuguev",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Хмельницький": {
+   "site_name": "Хмельницький",
+   "id": 2260,
+   "url": "https://kurs.com.ua/gorod/2260-hmelnickiy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кам'янець-Подільський": {
+   "site_name": "Кам'янець-Подільський",
+   "id": 864,
+   "url": "https://kurs.com.ua/gorod/864-kamenec-podolskiy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Нетішин": {
+   "site_name": "Нетішин",
+   "id": 1411,
+   "url": "https://kurs.com.ua/gorod/1411-netishin",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Красилів": {
+   "site_name": "Красилів",
+   "id": 1059,
+   "url": "https://kurs.com.ua/gorod/1059-krasilov",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Черкаси": {
+   "site_name": "Черкаси",
+   "id": 2324,
+   "url": "https://kurs.com.ua/gorod/2324-cherkassy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Умань": {
+   "site_name": "Умань",
+   "id": 2223,
+   "url": "https://kurs.com.ua/gorod/2223-uman",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Сміла": {
+   "site_name": "Сміла",
+   "id": 2001,
+   "url": "https://kurs.com.ua/gorod/2001-smela",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Кам'янка": {
+   "site_name": "Кам'янка",
+   "id": 868,
+   "url": "https://kurs.com.ua/gorod/868-kamenka",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Чернівці": {
+   "site_name": "Чернівці",
+   "id": 2331,
+   "url": "https://kurs.com.ua/gorod/2331-chernovcy",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  },
+  "Чернігів": {
+   "site_name": "Чернігів",
+   "id": 2327,
+   "url": "https://kurs.com.ua/gorod/2327-chernigov",
+   "usd": {
+    "error": "HTTP 404"
+   },
+   "usdb": {
+    "error": "HTTP 404"
+   },
+   "eur": {
+    "error": "HTTP 404"
+   },
+   "dashboard": {
+    "usd_new": null,
+    "usd_old": null,
+    "usd": null,
+    "eur": null,
+    "split": false
+   }
+  }
+ }
+}
