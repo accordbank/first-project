@@ -421,7 +421,7 @@ function init(){
 
 const onl = fetch('data.json?' + Date.now()).then(r => r.ok ? r.json() : null).then(a => { const x = (a || []).find(b => b.ours === 'так' || b.bank === 'Акордбанк'); if (x) ONL = {USD:[x.usd_buy, x.usd], EUR:[x.eur_buy, x.eur], at:x.checked}; }).catch(() => {});
 fetch('cash/cash.json?' + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => onl.then(() => { D = d; init(); }))
+  .then(d => onl.then(() => { D = d; if (d.accord_app && d.accord_app.USD[1] != null) ONL = d.accord_app; init(); }))
   .catch(e => { $('times').innerHTML = `<span class="err">Не вдалося завантажити дані (${esc(e.message)}).</span>`; });
 </script>
 </body>

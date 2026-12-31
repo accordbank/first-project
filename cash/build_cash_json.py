@@ -221,6 +221,11 @@ for name, c in (cash.get("cities") or {}).items():
 
 out["cities"].sort(key=lambda x: x["name"])
 
+try:
+    _a = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "raw", "accord_app_latest.json"), encoding="utf-8"))["rates"]
+    out["accord_app"] = {"USD": [_a.get("usd_buy"), _a.get("usd")], "EUR": [_a.get("eur_buy"), _a.get("eur")], "at": _a.get("src_time")}
+except Exception:
+    out["accord_app"] = None
 with open(OUT, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
 print("cash.json:", len(out["cities"]), "міст,", os.path.getsize(OUT), "байт")
