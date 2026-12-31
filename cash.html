@@ -47,7 +47,7 @@ tr.ours td{font-weight:700}tr.ours td:first-child{box-shadow:inset 3px 0 0 var(-
 tr.avg td{color:var(--muted);font-style:italic}
 td.best{color:var(--ok);font-weight:700}
 td.mut,span.mut{color:var(--muted)}
-tbody tr.go{cursor:pointer}tbody tr.go:hover td{background:var(--bg)}
+tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:hover td{background:var(--line)}.car{display:inline-block;width:18px;color:var(--muted)}tr.city td{font-size:14px}tbody tr.go:hover td{background:var(--bg)}
 .pos{color:var(--ok)}.neg{color:var(--bad)}
 .lvl{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin-left:6px;font-weight:500}
 .strip svg{display:block;width:100%;overflow:visible}
@@ -103,9 +103,9 @@ tbody tr.go{cursor:pointer}tbody tr.go:hover td{background:var(--bg)}
   <section id="tab-ua" hidden class="fx" style="padding:0;gap:16px">
     <div class="card"><div class="thead"><h2>Середні курси по Україні</h2></div><div class="kpis" id="ua-kpis"></div><div class="verdict" id="ua-verdict" style="margin-top:12px"></div></div>
   <div class="card">
-    <div class="thead"><h2 id="all-title">По містах</h2><input type="search" id="q" placeholder="Пошук міста чи області"></div>
+    <div class="thead"><h2 id="all-title">По областях</h2><input type="search" id="q" placeholder="Пошук міста чи області"></div>
     <div class="tbl"><table><thead id="all-head"></thead><tbody id="all"></tbody></table></div>
-    <p class="note">Натисніть на місто, щоб відкрити деталі. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
+    <p class="note">Натисніть на область, щоб розгорнути міста, а на місто, щоб відкрити його деталі. Діапазон: для області від найдешевшого до найдорожчого міста (середнє банків), для міста від найвигіднішого до найгіршого банку; синя крапка — Акордбанк, вигідніше для клієнта праворуч. «Різниця» — Акордбанк мінус середнє банків міста; зелений колір означає, що наш курс вигідніший для клієнта.</p>
   </div>
 
     <div class="card"><div class="thead"><h2>Як рахується</h2></div><div id="ua-how" class="note" style="font-size:13px;margin:0"></div></div>
@@ -244,30 +244,71 @@ function renderExch(c){
 }
 
 const COLS = [
-  {k:'name', t:'Місто', l:1},
+  {k:'name', t:'Область / місто', l:1},
   {k:'accord', t:'Акордбанк'},
   {k:'banks', t:'Банки, сер.'},
+  {k:'range', t:'Діапазон', nos:1},
   {k:'diff', t:'Різниця'},
   {k:'exch', t:'Обмінники'},
   {k:'minfin', t:'Мінфін'},
   {k:'kurs', t:'kurs.com.ua'},
 ];
+const OPEN = new Set();
+const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; };
 function allRow(c){
   const cur = S.cur;
   const a = val(c.accord[cur]), b = val(c.banks_avg[cur]);
   const mf = c.minfin && c.minfin.own_offers ? val(c.minfin[cur]) : null;
   const ku = c.kurs ? val(cur === 'USD' ? c.kurs.USD : c.kurs.EUR) : null;
-  return {name:c.name, oblast:c.oblast, accord:a, banks:b, diff:gain(a, b), exch:c.exchangers ? val(c.exchangers[cur]) : null, minfin:mf, kurs:ku};
+  const bv = c.banks.map(x => ({v:val(x[cur]), n:x.name})).filter(x => x.v != null);
+  const lo = bv.length ? bv.reduce((m, x) => x.v < m.v ? x : m) : null, hi = bv.length ? bv.reduce((m, x) => x.v > m.v ? x : m) : null;
+  return {name:c.name, oblast:c.oblast, accord:a, banks:b, diff:gain(a, b), exch:c.exchangers ? val(c.exchangers[cur]) : null, minfin:mf, kurs:ku,
+    lo:lo && lo.v, hi:hi && hi.v, loN:lo && lo.n, hiN:hi && hi.n};
+}
+function oblRow(name, cs){
+  const a = cs[0].accord, banks = mean(cs.map(c => c.banks));
+  const wb = cs.filter(c => c.banks != null);
+  const lo = wb.length ? wb.reduce((m, c) => c.banks < m.banks ? c : m) : null, hi = wb.length ? wb.reduce((m, c) => c.banks > m.banks ? c : m) : null;
+  return {name, n:cs.length, accord:a, banks, diff:gain(a, banks), exch:mean(cs.map(c => c.exch)), minfin:mean(cs.map(c => c.minfin)), kurs:mean(cs.map(c => c.kurs)),
+    lo:lo && lo.banks, hi:hi && hi.banks, loN:lo && lo.name, hiN:hi && hi.name, cities:cs};
+}
+function bar(r, sc){
+  if (r.lo == null) return '<td class="mut">—</td>';
+  const W = 120, X = v => { const t = (v - sc.lo) / (sc.hi - sc.lo || 1); return 4 + (S.mode === 'sell' ? 1 - t : t) * (W - 8); };
+  const x1 = X(r.lo), x2 = X(r.hi), xa = r.accord != null ? X(r.accord) : null;
+  const best = S.mode === 'sell' ? [r.lo, r.loN] : [r.hi, r.hiN], worst = S.mode === 'sell' ? [r.hi, r.hiN] : [r.lo, r.loN];
+  const svg = `<svg width="${W}" height="14" viewBox="0 0 ${W} 14" style="display:block;margin-left:auto"><line x1="4" x2="${W-4}" y1="7" y2="7" stroke="var(--grid)" stroke-width="2"/><line x1="${Math.min(x1,x2)}" x2="${Math.max(x1,x2)+0.01}" y1="7" y2="7" stroke="var(--muted)" stroke-width="6" stroke-linecap="round" opacity=".45"/>${xa != null ? `<circle cx="${xa}" cy="7" r="4.5" fill="var(--us)"/>` : ''}</svg>`;
+  const tip = `Найвигідніше: ${fmt(best[0])} (${best[1]}); найгірше: ${fmt(worst[0])} (${worst[1]})`;
+  return `<td title="${esc(tip)}">${svg}<div class="mut" style="font-size:11px;text-align:right">${fmt(Math.min(r.lo, r.hi))}–${fmt(Math.max(r.lo, r.hi))}</div>${best[1] !== worst[1] ? `<div class="mut" style="font-size:11px;text-align:right;max-width:170px;overflow:hidden;text-overflow:ellipsis">${esc(best[1])} … ${esc(worst[1])}</div>` : ''}</td>`;
+}
+function cells(r, sc){
+  const dc = r.diff == null ? '' : r.diff > 0.004 ? 'pos' : r.diff < -0.004 ? 'neg' : 'mut';
+  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td class="${dc}">${r.diff == null ? '—' : sgn(r.diff)}</td><td>${fmt(r.exch)}</td><td>${fmt(r.minfin)}</td><td>${fmt(r.kurs)}</td>`;
 }
 function renderAll(){
   const q = S.q.trim().toLowerCase();
-  let rows = D.cities.map(allRow).filter(r => !q || r.name.toLowerCase().includes(q) || (r.oblast || '').toLowerCase().includes(q));
   const k = S.allSort, d = S.allDir;
-  rows.sort((a, b) => { if (k === 'name') return a.name.localeCompare(b.name, 'uk') * d;
-    const av = a[k], bv = b[k]; if (av == null) return 1; if (bv == null) return -1; return (av - bv) * d; });
-  $('all-head').innerHTML = '<tr>' + COLS.map(c => `<th class="s ${k === c.k ? 'on' : ''}" data-k="${c.k}">${c.t}${k === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>';
-  $('all').innerHTML = rows.map(r => `<tr class="go" data-c="${esc(r.name)}"><td class="l">${esc(r.name)}<div class="mut" style="font-size:12px">${esc(r.oblast || '')}</div></td><td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td><td class="${r.diff == null ? '' : r.diff > 0.004 ? 'pos' : r.diff < -0.004 ? 'neg' : 'mut'}">${r.diff == null ? '—' : sgn(r.diff)}</td><td>${fmt(r.exch)}</td><td>${fmt(r.minfin)}</td><td>${fmt(r.kurs)}</td></tr>`).join('');
-  $('all-title').textContent = `По містах: ${S.cur}, ${modeWord()}`;
+  const cmp = (a, b) => { if (k === 'name') return a.name.localeCompare(b.name, 'uk') * d;
+    const av = a[k], bv = b[k]; if (av == null) return 1; if (bv == null) return -1; return (av - bv) * d; };
+  const by = {};
+  D.cities.map(allRow).forEach(r => (by[r.oblast || 'Інші'] = by[r.oblast || 'Інші'] || []).push(r));
+  let obls = Object.entries(by).map(([o, cs]) => oblRow(o, cs));
+  const all = obls.flatMap(o => [o.lo, o.hi, o.accord, ...o.cities.flatMap(c => [c.lo, c.hi])]).filter(v => v != null);
+  const sc = {lo:Math.min(...all), hi:Math.max(...all)};
+  obls.sort(cmp);
+  $('all-head').innerHTML = '<tr>' + COLS.map(c => c.nos ? `<th title="Для області: найнижчий і найвищий середній курс міст. Для міста: найнижчий і найвищий курс банків. Синя крапка: Акордбанк. Вигідніше для клієнта праворуч.">${c.t}</th>` : `<th class="s ${k === c.k ? 'on' : ''}" data-k="${c.k}">${c.t}${k === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>';
+  let h = '';
+  obls.forEach(o => {
+    const oblMatch = !q || o.name.toLowerCase().includes(q);
+    const cs = o.cities.filter(c => oblMatch || c.name.toLowerCase().includes(q)).sort(cmp);
+    if (!cs.length) return;
+    const open = OPEN.has(o.name) || (q && !oblMatch);
+    const title = o.name === 'м. Київ' ? 'м. Київ' : `${o.name} обл.`;
+    h += `<tr class="obl" data-o="${esc(o.name)}"><td class="l"><span class="car">${open ? '▾' : '▸'}</span><b>${esc(title)}</b><div class="mut" style="font-size:12px;margin-left:18px">${o.n} ${o.n === 1 ? 'місто' : o.n < 5 ? 'міста' : 'міст'}</div></td>${cells(o, sc)}</tr>`;
+    if (open) cs.forEach(c => { h += `<tr class="go city" data-c="${esc(c.name)}"><td class="l" style="padding-left:30px">${esc(c.name)}</td>${cells(c, sc)}</tr>`; });
+  });
+  $('all').innerHTML = h || '<tr><td class="l mut" colspan="8">Нічого не знайдено.</td></tr>';
+  $('all-title').textContent = `По областях: ${S.cur}, ${modeWord()}`;
 }
 
 function renderUA(){
@@ -302,7 +343,8 @@ function init(){
   document.querySelector('#tab-city thead').addEventListener('click', e => { const th = e.target.closest('th.s'); if (th) { S.sortK = th.dataset.k; renderBanks(D.cities.find(c => c.name === S.city)); } });
   $('all-head').addEventListener('click', e => { const th = e.target.closest('th.s'); if (!th) return; const k = th.dataset.k;
     if (S.allSort === k) S.allDir = -S.allDir; else { S.allSort = k; S.allDir = (k === 'diff') ? -1 : 1; } renderAll(); });
-  $('all').addEventListener('click', e => { const tr = e.target.closest('tr.go'); if (!tr) return; S.city = tr.dataset.c; S.tab = 'city'; history.replaceState(null, '', '#' + encodeURIComponent(S.city)); save(); render(); window.scrollTo(0, 0); });
+  $('all').addEventListener('click', e => { const ob = e.target.closest('tr.obl'); if (ob) { const o = ob.dataset.o; OPEN.has(o) ? OPEN.delete(o) : OPEN.add(o); renderAll(); return; }
+    const tr = e.target.closest('tr.go'); if (!tr) return; S.city = tr.dataset.c; S.tab = 'city'; history.replaceState(null, '', '#' + encodeURIComponent(S.city)); save(); render(); window.scrollTo(0, 0); });
   $('q').addEventListener('input', e => { S.q = e.target.value; renderAll(); });
   const t = D.times || {};
   $('times').textContent = `Банки: ${dt(t.banks)} · обмінники: ${dt(t.exchangers)} · Мінфін: ${dt(t.minfin)} · kurs.com.ua: ${dt(t.kurs)}`;
