@@ -1,41 +1,41 @@
 {
- "time": "2026-12-31T16:54:26+02:00",
+ "time": "2026-12-31T17:04:44+02:00",
  "needs_check": false,
  "national": {
   "USD": {
    "banks_buy": 45.089,
    "banks_sell": 45.711,
-   "commercial": 45.4429,
+   "commercial": 45.4463,
    "nbu": 45.2258
   },
   "EUR": {
    "banks_buy": 47.899,
    "banks_sell": 48.671,
-   "commercial": 48.6632,
+   "commercial": 48.6609,
    "nbu": 47.9788
   }
  },
  "optimal": {
   "usd": {
    "buy": 45.328,
-   "sell": 45.558,
-   "time": "2026-12-31 16:40"
+   "sell": 45.565,
+   "time": "2026-12-31 16:50"
   },
   "usdb": {
    "buy": 45.35,
    "sell": 45.75,
-   "time": "2026-12-31 16:40"
+   "time": "2026-12-31 16:50"
   },
   "eur": {
-   "buy": 48.504,
+   "buy": 48.499,
    "sell": 48.823,
-   "time": "2026-12-31 16:40"
+   "time": "2026-12-31 16:50"
   }
  },
  "optimal_usd_main": {
   "buy": 45.35,
   "sell": 45.75,
-  "time": "2026-12-31 16:40",
+  "time": "2026-12-31 16:50",
   "basis": "синій",
   "note": "за синім доларом"
  },
@@ -215,7 +215,7 @@
      "impossible": 10,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:48",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
       44.0,
@@ -1847,11 +1847,11 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 14:39",
+    "last_update": "2026-12-31 16:57",
     "range": {
      "buy": [
-      45.235,
-      45.235
+      45.21,
+      45.21
      ],
      "sell": [
       45.71,
@@ -2044,7 +2044,7 @@
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:45",
+    "last_update": "2026-12-31 16:57",
     "range": {
      "buy": [
       44.5,
@@ -2127,7 +2127,7 @@
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:51",
+    "last_update": "2026-12-31 16:57",
     "range": {
      "buy": [
       48.0,
@@ -2298,7 +2298,7 @@
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:54",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
       45.0,
@@ -2310,7 +2310,7 @@
      ]
     },
     "buy": 45.5,
-    "sell": 45.79
+    "sell": 45.75
    },
    "usdb": null,
    "eur": {
@@ -2346,7 +2346,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:54",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
       48.0,
@@ -2364,12 +2364,12 @@
     "usd_new": null,
     "usd_old": {
      "buy": 45.5,
-     "sell": 45.79,
+     "sell": 45.75,
      "n": 31
     },
     "usd": {
      "buy": 45.5,
-     "sell": 45.79,
+     "sell": 45.75,
      "n": 31
     },
     "eur": {
@@ -2380,7 +2380,7 @@
     "split": false,
     "usd_main": {
      "buy": 45.5,
-     "sell": 45.79,
+     "sell": 45.75,
      "n": 31,
      "basis": "без поділу",
      "note": null
@@ -2557,7 +2557,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:54",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
       45.0,
@@ -2596,18 +2596,18 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:54",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
-      45.25,
-      45.4
+      45.4,
+      45.45
      ],
      "sell": [
       45.6,
       45.75
      ]
     },
-    "buy": 45.25,
+    "buy": 45.45,
     "sell": 45.75
    },
    "eur": {
@@ -2643,7 +2643,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2026-12-31 16:54",
+    "last_update": "2026-12-31 17:00",
     "range": {
      "buy": [
       48.0,
@@ -2659,7 +2659,7 @@
    },
    "dashboard": {
     "usd_new": {
-     "buy": 45.25,
+     "buy": 45.45,
      "sell": 45.75,
      "n": 6
     },
@@ -2676,7 +2676,7 @@
     },
     "split": true,
     "usd_main": {
-     "buy": 45.25,
+     "buy": 45.45,
      "sell": 45.75,
      "n": 6,
      "basis": "синій",
@@ -3436,11 +3436,11 @@
    "url": "https://kurs.com.ua/gorod/2249-harkov",
    "usd": {
     "rows_total": 79,
-    "rows_today": 74,
-    "n_networks": 45,
+    "rows_today": 75,
+    "n_networks": 46,
     "networks_merged": [
      {
-      "name": "Таскомбанк",
+      "name": "Українська фінансова група",
       "points": 6
      },
      {
@@ -3456,11 +3456,11 @@
       "points": 2
      }
     ],
-    "n_buy": 45,
-    "n_sell": 45,
+    "n_buy": 46,
+    "n_sell": 46,
     "dropped": {
      "not_today": 0,
-     "impossible": 5,
+     "impossible": 4,
      "amount_over_10k": 0
     },
     "last_update": "2026-12-31 16:22",
@@ -3484,7 +3484,7 @@
     "n_networks": 49,
     "networks_merged": [
      {
-      "name": "Таскомбанк",
+      "name": "Українська фінансова група",
       "points": 6
      },
      {
@@ -3526,12 +3526,12 @@
     "usd_old": {
      "buy": 45.0,
      "sell": 46.0,
-     "n": 45
+     "n": 46
     },
     "usd": {
      "buy": 45.0,
      "sell": 46.0,
-     "n": 45
+     "n": 46
     },
     "eur": {
      "buy": 48.3,
@@ -3542,7 +3542,7 @@
     "usd_main": {
      "buy": 45.0,
      "sell": 46.0,
-     "n": 45,
+     "n": 46,
      "basis": "без поділу",
      "note": null
     }
