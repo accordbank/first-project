@@ -154,6 +154,8 @@ function chip(g, label){
 function main(o, cur){
   if (!o) return {p:null, k:''};
   if (cur !== 'USD') return {p:o.EUR || null, k:''};
+  if (o.MAIN && o.MAIN.p) { const b = o.MAIN.basis || ''; const blue = /син/.test(b);
+    return {p:o.MAIN.p, k:blue ? 'синій' : '', note:o.MAIN.note || (blue ? 'за синім доларом' : ''), other:blue ? (o.USD_OLD || (o.USD_NEW ? o.USD : null)) : null, ok:'білий'}; }
   const blue = o.USD_NEW || (o.split ? o.USD : null);
   if (blue) return {p:blue, k:'синій', other:o.split ? o.USD_OLD : (o.USD_NEW ? o.USD : null), ok:'білий'};
   return {p:o.USD || o.USD_OLD || null, k:o.split === false || o.USD ? 'білий / загальний' : 'білий'};
@@ -164,7 +166,7 @@ function appLine(cur){
   return `<span class="s2">у застосунку: <b>${fmt(p[i])}</b> <span class="mut">(${S.mode === 'sell' ? 'куп.' : 'прод.'} ${fmt(p[1 - i])})</span></span>`;
 }
 function second(m){ return m.other ? `<span class="s2">${m.ok}: ${fmt(m.other[0])} / ${fmt(m.other[1])}</span>` : ''; }
-function tag(m){ return m.k === 'синій' ? ` <span class="lvl" style="color:var(--us);border-color:var(--us)">за синім $</span>` : ''; }
+function tag(m){ return m.k === 'синій' ? ` <span class="lvl" style="color:var(--us);border-color:var(--us)">${esc(m.note && m.note !== 'за синім доларом' ? m.note : 'за синім $')}</span>` : ''; }
 
 function renderCity(){
   const c = D.cities.find(x => x.name === S.city) || D.cities[0]; S.city = c.name;
@@ -179,12 +181,13 @@ function renderCity(){
   } else h += kpi('Обмінники', null, 'джерел для міста поки немає');
   if (mf) {
     const own = mf.own_offers;
-    const blue = usdNew && own && mf.USD_NEW && mf.USD_NEW[0] != null ? mf.USD_NEW : null;
-    const m = blue ? {p:blue, k:'синій', other:mf.USD, ok:'усі заявки'} : {p:mf[cur], k:usdNew ? 'усі заявки' : ''};
+    const mb = usdNew && own && mf.MAIN && /син/.test(mf.MAIN.basis || '') ? mf.MAIN.p : (usdNew && own && mf.USD_NEW && mf.USD_NEW[0] != null ? mf.USD_NEW : null);
+    const blue = mb;
+    const m = blue ? {p:blue, k:'синій', other:mf.USD, ok:'усі заявки'} : {p:mf[cur], k:''};
     h += kpi('Мінфін, аукціон', m.p, (own ? `${blue ? 'медіана синього' : 'середнє'}, ${mf.n ?? '—'} заявок` : 'заявок у місті немає, це середнє по Україні') + tag(m), '', second(m));
   }
   if (ku) {
-    const m = main({USD:ku.USD, USD_NEW:ku.USD_NEW, EUR:ku.EUR}, cur);
+    const m = main({USD:ku.USD, USD_NEW:ku.USD_NEW, EUR:ku.EUR, MAIN:ku.MAIN}, cur);
     const r = ku['range_' + cur];
     const sub = m.p ? `медіана, ${ku.n ?? '—'} обмінників` : (r ? `лише діапазон: ${fmt(r[S.mode][0])}–${fmt(r[S.mode][1])}` : '');
     h += kpi('kurs.com.ua', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
@@ -283,8 +286,9 @@ const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((x,
 function allRow(c){
   const cur = S.cur;
   const a = val(c.accord[cur]), b = val(c.banks_avg[cur]);
-  const mfb = c.minfin && c.minfin.own_offers ? (cur === 'USD' && c.minfin.USD_NEW && c.minfin.USD_NEW[0] != null ? {p:c.minfin.USD_NEW, k:'синій'} : {p:c.minfin[cur], k:'білий'}) : {p:null};
-  const kum = c.kurs ? main({USD:c.kurs.USD, USD_NEW:c.kurs.USD_NEW, EUR:c.kurs.EUR}, cur) : {p:null};
+  const mfm = c.minfin; const mfBlue = cur === 'USD' && mfm && mfm.own_offers ? ((mfm.MAIN && /син/.test(mfm.MAIN.basis || '')) ? mfm.MAIN.p : (mfm.USD_NEW && mfm.USD_NEW[0] != null ? mfm.USD_NEW : null)) : null;
+  const mfb = mfm && mfm.own_offers ? (mfBlue ? {p:mfBlue, k:'синій'} : {p:mfm[cur], k:''}) : {p:null};
+  const kum = c.kurs ? main({USD:c.kurs.USD, USD_NEW:c.kurs.USD_NEW, EUR:c.kurs.EUR, MAIN:c.kurs.MAIN}, cur) : {p:null};
   const exm = c.exchangers ? main(c.exchangers, cur) : {p:null};
   const mf = val(mfb.p), ku = val(kum.p);
   const bv = c.banks.map(x => ({v:val(x[cur]), n:x.name})).filter(x => x.v != null);
@@ -349,7 +353,7 @@ function renderUA(){
   let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours', appLine(cur) + `<div style="margin-top:4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж банки')}</div>`);
   h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
-  { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR}, cur);
+  { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR, MAIN:u.kurs.MAIN}, cur);
     h += kpi('Комерційний, kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
   $('ua-kpis').innerHTML = h;
   $('ua-verdict').innerHTML = D.nbu ? `<span class="mut" style="font-size:13px">Довідково, офіційний курс НБУ: USD ${(+D.nbu.USD).toFixed(4).replace(".", ",")} · EUR ${(+D.nbu.EUR).toFixed(4).replace(".", ",")}</span>` : '';

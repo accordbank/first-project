@@ -83,6 +83,7 @@ out["ukraine"] = {
                    "time": fu.get("time")},
     "kurs": {"USD": pair(ko.get("usd")), "USD_NEW": pair(ko.get("usdb")),
              "EUR": pair(ko.get("eur")),
+             "MAIN": ({"p": [kurs["optimal_usd_main"].get("buy"), kurs["optimal_usd_main"].get("sell")], "basis": kurs["optimal_usd_main"].get("basis"), "note": kurs["optimal_usd_main"].get("note")} if kurs.get("optimal_usd_main") else None),
              "banks_USD": [kn.get("USD", {}).get("banks_buy"), kn.get("USD", {}).get("banks_sell")] if kn.get("USD") else None,
              "banks_EUR": [kn.get("EUR", {}).get("banks_buy"), kn.get("EUR", {}).get("banks_sell")] if kn.get("EUR") else None},
 }
@@ -188,6 +189,22 @@ for name, c in (cash.get("cities") or {}).items():
                "USD": pair(fu_c.get("usd")), "EUR": pair(fu_c.get("eur")),
                "range_USD": fu_c.get("range_usd"), "range_EUR": fu_c.get("range_eur"),
                "points": list(pts.values())}
+
+    def um(d):
+        u = (d or {}).get("usd_main")
+        if not u or u.get("buy") is None and u.get("sell") is None:
+            return None
+        return {"p": [u.get("buy"), u.get("sell")], "basis": u.get("basis"), "note": u.get("note")}
+    if exch:
+        exch["MAIN"] = um(td)
+        if (td.get("usd_main") or {}).get("n"):
+            exch["n"] = td["usd_main"]["n"]
+    if kursd:
+        kursd["MAIN"] = um(kd)
+    if minfin:
+        minfin["MAIN"] = um(md)
+        if (md.get("usd_main") or {}).get("own_offers") is False:
+            minfin["own_offers"] = False
 
     out["cities"].append({
         "name": name,
