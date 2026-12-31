@@ -170,6 +170,19 @@ for name, c in (cash.get("cities") or {}).items():
         if not any([kursd["USD"], kursd["USD_NEW"], kursd["EUR"], kursd["range_USD"]]):
             kursd = None
 
+    fu_c = (mf.get("finance_ua_cities") or {}).get(name)
+    fud = None
+    if fu_c and fu_c.get("points"):
+        pts = {}
+        for pnt in fu_c["points"]:
+            key = (pnt.get("name"), pnt.get("address"))
+            e = pts.setdefault(key, {"name": pnt.get("name"), "address": pnt.get("address"), "time": pnt.get("time")})
+            e[pnt.get("currency")] = [pnt.get("buy"), pnt.get("sell")]
+        fud = {"url": fu_c.get("url"), "n": fu_c.get("n"),
+               "USD": pair(fu_c.get("usd")), "EUR": pair(fu_c.get("eur")),
+               "range_USD": fu_c.get("range_usd"), "range_EUR": fu_c.get("range_eur"),
+               "points": list(pts.values())}
+
     out["cities"].append({
         "name": name,
         "oblast": c.get("oblast"),
@@ -180,6 +193,7 @@ for name, c in (cash.get("cities") or {}).items():
         "exchangers": exch,
         "minfin": minfin,
         "kurs": kursd,
+        "finance_ua": fud,
     })
 
 out["cities"].sort(key=lambda x: x["name"])

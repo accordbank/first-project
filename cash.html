@@ -238,9 +238,15 @@ function renderExch(c){
       return `<div class="r ${s.counted === false ? 'off' : ''}"><div><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><div class="meta">${esc(s.kind || '')}${s.time ? ' · ' + esc(s.time) : ''}</div>${why}</div><div class="num">${usd}${old}</div><div class="num">${eur}</div></div>`;
     }).join('') + '</div>';
   } else h += '<p class="empty">Telegram-каналів чи сайтів обмінників для цього міста поки немає.</p>';
+  const fu = c.finance_ua;
+  if (fu) {
+    h += `<div class="src" style="margin-top:10px"><div class="meta" style="padding:6px 0;font-weight:600">finance.ua, пункти обміну (${fu.n}):</div>` + fu.points.map(p =>
+      `<div class="r"><div>${esc(p.name)}<div class="meta">${esc(p.address || '')}${p.time ? ' · ' + esc(p.time) : ''}</div></div><div class="num">${p.USD ? `$ ${fmt(p.USD[0])} / ${fmt(p.USD[1])}` : ''}</div><div class="num">${p.EUR ? `€ ${fmt(p.EUR[0])} / ${fmt(p.EUR[1])}` : ''}</div></div>`).join('') + '</div>';
+  }
   const links = [];
   if (mf) links.push(`<a href="${esc(mf.url)}" target="_blank" rel="noopener">Мінфін, валютний аукціон</a>` + (mf.own_offers ? '' : ' <span class="mut">(заявок у місті немає)</span>'));
   if (ku) links.push(`<a href="${esc(ku.url)}" target="_blank" rel="noopener">kurs.com.ua</a>`);
+  if (fu) links.push(`<a href="${esc(fu.url)}" target="_blank" rel="noopener">finance.ua</a>`);
   if (links.length) h += `<p class="note">Агрегатори: ${links.join(' · ')}. Купівля / продаж, з точки зору обмінника.</p>`;
   $('exch').innerHTML = h;
 }
