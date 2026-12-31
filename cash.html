@@ -341,8 +341,8 @@ function renderAll(){
 function renderUA(){
   const u = D.ukraine, cur = S.cur;
   const bk = u.banks[cur];
-  let h = kpi('Акордбанк і банки-конкуренти', u.accord[cur], 'Акордбанк, курс каси на сайті', 'ours wide',
-    (bk ? `<span class="s2">Банки-конкуренти, середнє ${u.banks_n ?? '—'} банків: <b>${fmt(val(bk))}</b> <span class="mut">(${S.mode==='sell'?'куп.':'прод.'} ${fmt(bk[1-idx()])})</span></span>` : '') + `<div style="margin-top:4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж середнє банків')}</div>`);
+  let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours', `<div style="margin-top:4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж банки')}</div>`);
+  h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR}, cur);
     h += kpi('Комерційний, kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
