@@ -44,11 +44,12 @@ tr.rh td{white-space:normal;text-align:left;font-weight:400;color:var(--muted);f
 .err{color:var(--bad)}
 .hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .sw{display:inline-flex;align-self:flex-start;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--panel);gap:2px}.sw a{font-size:14px;font-weight:600;color:var(--muted);padding:6px 14px;border-radius:8px;text-decoration:none}.sw a:hover{color:var(--fg);text-decoration:none}.sw a[aria-current="page"]{background:var(--us);color:#fff}
+@media (max-width:600px){.sw{align-self:stretch}.sw a{flex:1;text-align:center;padding:8px 4px;white-space:nowrap;font-size:13px}}
 </style>
 </head>
 <body>
 <div class="fx">
-  <nav class="sw" aria-label="Дашборди"><a href="./">Готівкові курси</a><a href="online.html" aria-current="page">Інтернет-банкінг</a></nav>
+  <nav class="sw" aria-label="Дашборди"><a href="./">Готівковий курс</a><a href="online.html" aria-current="page">Онлайн курс</a></nav>
   <header class="hdr"><div><h1 id="title">Курси продажу валюти онлайн</h1><p class="sub">Перевірка: <span id="checked">—</span></p></div><div class="seg" id="mode" role="group" aria-label="Курс"><button type="button" data-mode="sell" aria-pressed="true">Продаж</button><button type="button" data-mode="buy" aria-pressed="false">Купівля</button></div></header>
   <section class="card"><div class="grid">
     <div class="cur"><span class="lbl">USD</span><div class="line"><span class="big" id="big-usd">—</span><button class="chip" id="chip-usd" type="button">—</button></div><p class="hint" id="hint-usd" hidden></p></div>
