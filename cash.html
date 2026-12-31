@@ -322,7 +322,8 @@ function renderUA(){
   let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours');
   h += kpi('Банки-конкуренти, середнє', u.banks[cur], `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
-  h += kpi('kurs.com.ua, обмінники', u.kurs[cur], 'оптимальний курс', '', cur === 'USD' && u.kurs.USD_NEW ? `<span class="s2">синій: ${fmt(u.kurs.USD_NEW[0])} / ${fmt(u.kurs.USD_NEW[1])}</span>` : '');
+  h += kpi('kurs.com.ua, обмінники', u.kurs[cur], u.kurs[cur] ? 'оптимальний курс' : 'сьогодні сайт не віддав курси обмінників', '', cur === 'USD' && u.kurs.USD_NEW ? `<span class="s2">синій: ${fmt(u.kurs.USD_NEW[0])} / ${fmt(u.kurs.USD_NEW[1])}</span>` : '');
+  if (u.kurs['banks_' + cur]) h += kpi('kurs.com.ua, банки', u.kurs['banks_' + cur], 'середнє банків на сайті');
   h += kpi('finance.ua, банки', u.finance_ua[cur], 'готівковий, довідково');
   if (D.nbu && D.nbu[cur]) h += `<div class="kpi"><span class="t">НБУ, офіційний</span><span class="v">${fmt3(D.nbu[cur])}</span></div>`;
   $('ua-kpis').innerHTML = h;
