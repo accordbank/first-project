@@ -26,6 +26,7 @@ h1{font-size:22px;margin:0}h2{font-size:16px;margin:0;font-weight:600}
 select,input[type=search]{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);min-width:220px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--panel);display:flex;flex-direction:column;gap:4px;min-width:0}
+.kpi.wide{grid-column:span 2}.lvl{white-space:nowrap}
 .kpi.ours{border-color:var(--us);box-shadow:inset 3px 0 0 var(--us)}
 .kpi .t{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.03em}
 .kpi .v{font-size:1.45rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
@@ -339,16 +340,15 @@ function renderAll(){
 
 function renderUA(){
   const u = D.ukraine, cur = S.cur;
-  let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours');
-  h += kpi('Банки-конкуренти, середнє', u.banks[cur], `${u.banks_n ?? '—'} банків, сайти банків`);
+  const bk = u.banks[cur];
+  let h = kpi('Акордбанк і банки-конкуренти', u.accord[cur], 'Акордбанк, курс каси на сайті', 'ours wide',
+    (bk ? `<span class="s2">Банки-конкуренти, середнє ${u.banks_n ?? '—'} банків: <b>${fmt(val(bk))}</b> <span class="mut">(${S.mode==='sell'?'куп.':'прод.'} ${fmt(bk[1-idx()])})</span></span>` : '') + `<div style="margin-top:4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж середнє банків')}</div>`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR}, cur);
-    h += kpi('kurs.com.ua, обмінники', m.p, (m.p ? 'оптимальний курс' : 'сьогодні сайт не віддав курси обмінників') + (m.p ? tag(m) : ''), '', second(m)); }
-  if (u.kurs['banks_' + cur]) h += kpi('kurs.com.ua, банки', u.kurs['banks_' + cur], 'середнє банків на сайті');
-  h += kpi('finance.ua, банки', u.finance_ua[cur], 'готівковий, довідково');
+    h += kpi('Комерційний, kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
   if (D.nbu && D.nbu[cur]) h += `<div class="kpi"><span class="t">НБУ, офіційний</span><span class="v">${fmt3(D.nbu[cur])}</span></div>`;
   $('ua-kpis').innerHTML = h;
-  $('ua-verdict').innerHTML = `<span>Акордбанк, ${modeWord()} ${cur}:</span>` + chip(gain(val(u.accord[cur]), val(u.banks[cur])), 'ніж середнє банків');
+  $('ua-verdict').innerHTML = '';
   const how = Object.entries(u.banks_how || {}).map(([b, t]) => `${esc(b)}: ${esc(t)}`).join('; ');
   $('ua-how').innerHTML = `<p style="margin:0 0 6px">Середнє банків рахується лише з курсів каси на сайтах банків, без Акордбанку. Банки з курсами по містах дають у середнє по Україні курс Києва.</p>${how ? `<p style="margin:0">${how}.</p>` : ''}`;
 }
