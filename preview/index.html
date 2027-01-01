@@ -32,7 +32,8 @@ select,input[type=search]{font:inherit;padding:7px 10px;border:1px solid var(--l
 .kpi .v{font-size:1.45rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
 .kpi .v small{font-size:.8rem;color:var(--muted);font-weight:500}
 .kpi .s{font-size:12px;color:var(--muted)}
-.kpi .s2{font-size:12px;font-variant-numeric:tabular-nums}
+.kpi .s2{font-size:12px;font-variant-numeric:tabular-nums}.kpi .row2{display:block;margin-top:6px;font-size:12px}.kpi .row2 b{font-size:15px}.kpi .row2 .pill{display:table;margin:0 0 3px}
+.pill{display:inline-block;font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;vertical-align:middle;margin-right:5px;letter-spacing:.02em}.pb{background:var(--us);color:#fff}.pw{background:#fff;color:#555;border:1px solid #bbb}.kpi .v .pill{display:table;margin:2px 0 4px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px;background:var(--bg)}
 .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
 .chip.good .dot{background:var(--ok)}.chip.mid .dot{background:var(--warn)}.chip.bad .dot{background:var(--bad)}
@@ -153,9 +154,9 @@ function restore(){ try{ Object.assign(S, JSON.parse(localStorage.getItem('cash-
   ['cur','mode'].forEach(k => [...$(k).children].forEach(b => b.setAttribute('aria-pressed', b.dataset.v === S[k])));
 }
 
-function kpi(title, pair, sub, cls='', extra=''){
+function kpi(title, pair, sub, cls='', extra='', pill=''){
   const i = idx();
-  const v = pair ? `${fmt(pair[i])} <small>${S.mode==='sell'?'куп.':'прод.'} ${fmt(pair[1-i])}</small>` : '—';
+  const v = pair ? `${pill}${fmt(pair[i])} <small>${S.mode==='sell'?'куп.':'прод.'} ${fmt(pair[1-i])}</small>` : '—';
   return `<div class="kpi ${cls}"><span class="t">${esc(title)}</span><span class="v">${v}</span>${sub?`<span class="s">${sub}</span>`:''}${extra}</div>`;
 }
 function chip(g, label){
@@ -186,8 +187,11 @@ function appLine(cur){
     rk = `, <b>${pl} місце з ${n}</b> серед онлайн-курсів банків`; }
   return `<span class="s2">у застосунку: <b>${fmt(our)}</b> <span class="mut">(${S.mode === 'sell' ? 'куп.' : 'прод.'} ${fmt(p[1 - i])})</span>${rk}</span>`;
 }
-function second(m){ return m.other ? `<span class="s2">${m.ok}: ${fmt(m.other[0])} / ${fmt(m.other[1])}</span>` : ''; }
-function tag(m){ return m.k === 'синій' ? ` <span class="lvl" style="color:var(--us);border-color:var(--us)">${esc(m.note && m.note !== 'за синім доларом' ? m.note : 'за синім $')}</span>` : ''; }
+function second(m){ if (!m.other) return ''; const i = idx();
+  const lab = m.ok === 'білий' ? '<span class="pill pw">білий $</span>' : `<span class="mut">${esc(m.ok)}:</span>`;
+  return `<span class="s2 row2">${lab} <b>${fmt(m.other[i])}</b> <small>${S.mode === 'sell' ? 'куп.' : 'прод.'} ${fmt(m.other[1-i])}</small></span>`; }
+function tag(m){ return m.k === 'синій' ? '<span class="pill pb">синій $</span>' : ''; }
+function pl(n, a, b, c){ const t = n % 10, h = n % 100; return n + ' ' + (t === 1 && h !== 11 ? a : t >= 2 && t <= 4 && (h < 12 || h > 14) ? b : c); }
 
 function renderCity(){
   const c = D.cities.find(x => x.name === S.city) || D.cities[0]; S.city = c.name;
@@ -198,20 +202,21 @@ function renderCity(){
   h += kpi(`Банки міста, середнє`, c.banks_avg[cur], `${c.banks_n || c.banks.length} банків`);
   if (ex) {
     const m = main(ex, cur);
-    h += kpi('Обмінники, медіана', m.p, `${ex.n || ex.sources.length} мереж · канали і сайти${tag(m)}`, '', second(m));
+    h += m.p ? kpi('Обмінники, медіана', m.p, `${pl(ex.n || 1, 'мережа', 'мережі', 'мереж')} · канали і сайти`, '', second(m), tag(m))
+             : kpi('Обмінники', null, 'сьогодні курсів ще не публікували');
   } else h += kpi('Обмінники', null, 'джерел для міста поки немає');
   if (mf) {
     const own = mf.own_offers;
     const mb = usdNew && own && mf.MAIN && /син/.test(mf.MAIN.basis || '') ? mf.MAIN.p : (usdNew && own && mf.USD_NEW && mf.USD_NEW[0] != null ? mf.USD_NEW : null);
     const blue = mb;
     const m = blue ? {p:blue, k:'синій', other:mf.USD, ok:'усі заявки'} : {p:mf[cur], k:''};
-    h += kpi('Мінфін, аукціон', m.p, (own ? `${blue ? 'медіана синього' : 'середнє'}, ${mf.n ?? '—'} заявок` : 'заявок у місті немає, це середнє по Україні') + tag(m), '', second(m));
+    h += kpi('Мінфін, аукціон', m.p, (own ? `${blue ? 'медіана синього' : 'середнє'}, ${mf.n != null ? pl(mf.n, 'заявка', 'заявки', 'заявок') : '— заявок'}` : 'заявок у місті немає, це середнє по Україні'), '', second(m), tag(m));
   }
   if (ku) {
     const m = main({USD:ku.USD, USD_NEW:ku.USD_NEW, EUR:ku.EUR, MAIN:ku.MAIN}, cur);
     const r = ku['range_' + cur];
     const sub = m.p ? `медіана, ${ku.n ?? '—'} обмінників` : (r ? `лише діапазон: ${fmt(r[S.mode][0])}–${fmt(r[S.mode][1])}` : '');
-    h += kpi('kurs.com.ua', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
+    h += kpi('kurs.com.ua', m.p, sub || 'сьогодні курсів немає', '', second(m), tag(m));
   }
   $('kpis').innerHTML = h;
   renderBanks(c); renderExch(c);
@@ -239,8 +244,8 @@ function renderExch(c){
   const exOk = ex ? ex.sources.filter(s => s.counted !== false && (s.USD || s.EUR || s.USD_OLD)) : [];
   if (exOk.length) {
     h += '<div class="src">' + exOk.map(s => {
-      const usd = s.USD ? `$ ${fmt(s.USD[0])} / ${fmt(s.USD[1])}` : '';
-      const old = s.USD_OLD ? `<div class="meta">білий $ ${fmt(s.USD_OLD[0])} / ${fmt(s.USD_OLD[1])}</div>` : '';
+      const usd = s.USD ? `${s.USD_OLD ? '<span class="pill pb">синій</span> ' : ''}$ ${fmt(s.USD[0])} / ${fmt(s.USD[1])}` : '';
+      const old = s.USD_OLD ? `<div class="meta"><span class="pill pw">білий</span> $ ${fmt(s.USD_OLD[0])} / ${fmt(s.USD_OLD[1])}</div>` : '';
       const eur = s.EUR ? `€ ${fmt(s.EUR[0])} / ${fmt(s.EUR[1])}` : '';
       const det = [s.kind, s.time].filter(Boolean).map(esc).join(' · ');
       return `<div class="r"><div><span class="nm">${esc(s.name)}</span><button type="button" class="more" aria-label="Деталі">ⓘ</button><div class="det meta">${det ? det + ' · ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">відкрити джерело ↗</a></div></div><div class="num">${usd}${old}</div><div class="num">${eur}</div></div>`;
@@ -344,7 +349,7 @@ function renderUA(){
   h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR, MAIN:u.kurs.MAIN}, cur);
-    h += kpi('kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
+    h += kpi('kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс'), '', second(m), tag(m)); }
   $('ua-kpis').innerHTML = h;
   $('ua-verdict').innerHTML = D.nbu ? `<span class="mut" style="font-size:13px">Довідково, офіційний курс НБУ: USD ${(+D.nbu.USD).toFixed(4).replace(".", ",")} · EUR ${(+D.nbu.EUR).toFixed(4).replace(".", ",")}</span>` : '';
   const how = Object.entries(u.banks_how || {}).map(([b, t]) => `${esc(b)}: ${esc(t)}`).join('; ');
