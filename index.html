@@ -236,15 +236,16 @@ function renderBanks(c){
 function renderExch(c){
   const ex = c.exchangers, mf = c.minfin, ku = c.kurs;
   let h = '';
-  if (ex && ex.sources.length) {
-    h += '<div class="src">' + ex.sources.filter(s => s.counted !== false && (s.USD || s.EUR || s.USD_OLD)).map(s => {
+  const exOk = ex ? ex.sources.filter(s => s.counted !== false && (s.USD || s.EUR || s.USD_OLD)) : [];
+  if (exOk.length) {
+    h += '<div class="src">' + exOk.map(s => {
       const usd = s.USD ? `$ ${fmt(s.USD[0])} / ${fmt(s.USD[1])}` : '';
       const old = s.USD_OLD ? `<div class="meta">білий $ ${fmt(s.USD_OLD[0])} / ${fmt(s.USD_OLD[1])}</div>` : '';
       const eur = s.EUR ? `€ ${fmt(s.EUR[0])} / ${fmt(s.EUR[1])}` : '';
       const det = [s.kind, s.time].filter(Boolean).map(esc).join(' · ');
       return `<div class="r"><div><span class="nm">${esc(s.name)}</span><button type="button" class="more" aria-label="Деталі">ⓘ</button><div class="det meta">${det ? det + ' · ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">відкрити джерело ↗</a></div></div><div class="num">${usd}${old}</div><div class="num">${eur}</div></div>`;
     }).join('') + '</div>';
-  } else h += '<p class="empty">Telegram-каналів чи сайтів обмінників для цього міста поки немає.</p>';
+  } else h += `<p class="empty">${ex ? 'Свіжих курсів обмінників сьогодні немає.' : 'Telegram-каналів чи сайтів обмінників для цього міста поки немає.'}</p>`;
   const fu = c.finance_ua;
   if (fu) {
     h += `<div class="src" style="margin-top:10px"><div class="meta" style="padding:6px 0;font-weight:600">finance.ua, пункти обміну (${fu.n}):</div>` + fu.points.map(p =>
