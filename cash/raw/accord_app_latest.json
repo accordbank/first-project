@@ -1,13 +1,13 @@
 {
- "time": "2026-12-31T16:48:06+02:00",
+ "time": "2027-01-01T16:18:25+02:00",
  "bank": "Акордбанк",
- "channel": "застосунок (блок «online» на accordbank.com.ua)",
+ "channel": "застосунок (онлайн-курс, data.json)",
  "rates": {
   "usd": 45.68,
   "eur": 48.74,
-  "usd_buy": 45.08,
-  "eur_buy": 47.74,
-  "src_time": "31.12.2026 16:40",
+  "usd_buy": 45.1,
+  "eur_buy": 47.56,
+  "src_time": "01.01.2027 15:03",
   "src": "accordbank.com.ua, блок «online»"
  }
 }
