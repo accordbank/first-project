@@ -79,12 +79,12 @@ tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:ho
 td,th{padding:7px 5px}td{font-size:14px}
 .nav{gap:8px}.nav .cb{margin-left:0;flex:1;min-width:0}.cb input{width:100%;max-width:none;box-sizing:border-box}.cb ul{left:0;right:auto;width:100%;box-sizing:border-box}
 .lg{display:none}.sh{display:inline}
-#all tr>td:nth-child(4) svg{width:84px!important;height:12px}#all tr>td:nth-child(4) .mut+.mut{display:none}#all-head th:nth-child(4){font-size:0}#all-head th:nth-child(4)::after{content:'Діапазон';font-size:12px}#all tr>td:nth-child(4) .mut{font-size:12px!important;white-space:nowrap}
+#all tr>td:nth-child(3) svg{width:84px!important;height:12px}#all tr>td:nth-child(3) .mut+.mut{display:none}#all-head th:nth-child(3){font-size:0}#all-head th:nth-child(3)::after{content:'Діапазон';font-size:12px}#all tr>td:nth-child(3) .mut{font-size:12px!important;white-space:nowrap}
 .tbl{margin:0 -12px;padding:0 12px}
 .tbl td:first-child,.tbl th:first-child{position:sticky;left:0;background:var(--panel);z-index:1}tr.obl td:first-child{background:var(--bg)}
 body[data-cur=USD] .cE,body[data-cur=EUR] .cU{display:none}
 .sw{align-self:stretch}.sw a{flex:1;text-align:center;padding:8px 4px;white-space:nowrap;font-size:13px}
-#all-head th:nth-child(2),#all tr>td:nth-child(2){display:none}
+
 .tbl td:first-child{white-space:normal;min-width:96px;max-width:140px}#all .car{width:12px}#all tr.obl .mut{margin-left:12px!important}.tbl td:first-child .lvl{display:inline-block;margin:2px 0 0;font-size:10px}
 #all td,#banks td{font-size:13px}
 .pbar{font-size:12px}.pfacts{grid-template-columns:1fr 1fr}
@@ -198,8 +198,7 @@ function renderCity(){
   $('city-title').textContent = `${c.name}` + (c.oblast ? `, ${c.oblast} обл.` : '');
   const cur = S.cur, ex = c.exchangers, mf = c.minfin, ku = c.kurs;
   const usdNew = cur === 'USD';
-  let h = kpi('Акордбанк, каса', c.accord[cur], 'курс сайту', 'ours', appLine(cur));
-  h += kpi(`Банки міста, середнє`, c.banks_avg[cur], `${c.banks_n || c.banks.length} банків`);
+  let h = kpi(`Банки міста, середнє`, c.banks_avg[cur], `${c.banks_n || c.banks.length} банків`);
   if (ex) {
     const m = main(ex, cur);
     h += m.p ? kpi('Обмінники, медіана', m.p, `${pl(ex.n || 1, 'мережа', 'мережі', 'мереж')} · канали і сайти`, '', second(m), tag(m))
@@ -223,7 +222,7 @@ function renderCity(){
 }
 
 function renderBanks(c){
-  const rows = [Object.assign({ours:true}, c.accord), ...c.banks];
+  const rows = c.banks.slice();
   const k = S.sortK || (S.cur + idx());
   const cur = k.slice(0, 3), i = +k[3];
   const bestBy = (cu, j) => { const v = rows.map(r => r[cu] && r[cu][j]).filter(v => v != null); return v.length ? (j === 1 ? Math.min(...v) : Math.max(...v)) : null; };
@@ -266,7 +265,6 @@ function renderExch(c){
 
 const COLS = [
   {k:'name', t:'Область / місто', l:1, sh:'Область'},
-  {k:'accord', t:'Акордбанк'},
   {k:'banks', t:'Банки, сер.', sh:'Банки'},
   {k:'range', t:'Діапазон', nos:1},
   {k:'exch', t:'Обмінники'},
@@ -314,7 +312,7 @@ function bar(r, sc){
 const BL = '<sup style="color:var(--us);font-size:10px;margin-left:2px">с</sup>';
 const wv = (v, k) => fmt(v) + (S.cur === 'USD' && v != null && k ? BL : '');
 function cells(r, sc){
-  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td title="${esc(r.exT || '')}">${wv(r.exch, r.exB)}</td><td title="${esc(r.mfT || '')}">${wv(r.minfin, r.mfB)}</td><td title="${esc(r.kuT || '')}">${wv(r.kurs, r.kuB)}</td>`;
+  return `<td>${fmt(r.banks)}</td>${bar(r, sc)}<td title="${esc(r.exT || '')}">${wv(r.exch, r.exB)}</td><td title="${esc(r.mfT || '')}">${wv(r.minfin, r.mfB)}</td><td title="${esc(r.kuT || '')}">${wv(r.kurs, r.kuB)}</td>`;
 }
 function renderAll(){
   const q = S.q.trim().toLowerCase();
@@ -338,7 +336,7 @@ function renderAll(){
     h += `<tr class="obl" data-o="${esc(o.name)}"><td class="l"><span class="car">${open ? '▾' : '▸'}</span><b>${esc(title).replace(/ обл\.$/, '<span class="lg"> обл.</span>')}</b><div class="mut" style="font-size:12px;margin-left:18px">${o.n} ${o.n === 1 ? 'місто' : o.n < 5 ? 'міста' : 'міст'}</div></td>${cells(o, sc)}</tr>`;
     if (open) cs.forEach(c => { h += `<tr class="go city" data-c="${esc(c.name)}"><td class="l" style="padding-left:30px">${esc(c.name)}</td>${cells(c, sc)}</tr>`; });
   });
-  $('all').innerHTML = h || '<tr><td class="l mut" colspan="8">Нічого не знайдено.</td></tr>';
+  $('all').innerHTML = h || '<tr><td class="l mut" colspan="7">Нічого не знайдено.</td></tr>';
   $('all-title').textContent = `По областях: ${S.cur}, ${modeWord()}`;
 }
 
