@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T11:40:23+02:00",
+ "time": "2027-01-01T13:26:14+02:00",
  "cities": {
   "Кропивницький": {
    "sources": [
@@ -90,12 +90,38 @@
     {
      "name": "Менора (від 1000 у.о.)",
      "url": "https://t.me/s/MenorahObmen",
-     "quotes": [],
+     "quotes": [
+      {
+       "kind": "гурт від 1000",
+       "time": "11:58",
+       "rates": {
+        "USD": [
+         45.3,
+         45.9
+        ],
+        "EUR": [
+         48.5,
+         49.15
+        ]
+       },
+       "note": ""
+      }
+     ],
      "network": null,
      "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
+     "city_quote": {
+      "kind": "гурт від 1000",
+      "rates": {
+       "USD": [
+        45.3,
+        45.9
+       ],
+       "EUR": [
+        48.5,
+        49.15
+       ]
+      }
+     }
     },
     {
      "name": "V_A_L_U_T_A (Челюскіна 8а)",
@@ -118,9 +144,38 @@
      "city_quote": null
     }
    ],
-   "rates": {},
+   "rates": {
+    "USD": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "n": 1
+    },
+    "EUR": {
+     "buy": 48.5,
+     "sell": 49.15,
+     "n": 1
+    }
+   },
    "dashboard": {
-    "split": false
+    "usd": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "n": 1
+    },
+    "eur": {
+     "buy": 48.5,
+     "sell": 49.15,
+     "n": 1
+    },
+    "split": false,
+    "usd_main": {
+     "buy": 45.3,
+     "sell": 45.9,
+     "n": 1,
+     "basis": "без поділу",
+     "n_blue": 0,
+     "note": null
+    }
    }
   },
   "Жовті Води": {
@@ -342,11 +397,96 @@
      "error": "сьогодні курсів не публікували",
      "needs_check": "немає курсу за сьогодні",
      "city_quote": null
+    },
+    {
+     "name": "OBMINKA",
+     "url": "https://t.me/s/obmenkasumy",
+     "quotes": [],
+     "network": "obmenkasumy",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "Обмін валют Суми (valuta_sumy)",
+     "url": "https://t.me/s/valuta_sumy",
+     "quotes": [
+      {
+       "kind": "роздріб",
+       "time": "08:50",
+       "rates": {
+        "USD": [
+         45.3,
+         46.1
+        ],
+        "EUR": [
+         48.45,
+         49.25
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "valuta_sumy",
+     "prefer": null,
+     "city_quote": {
+      "kind": "роздріб",
+      "rates": {
+       "USD": [
+        45.3,
+        46.1
+       ],
+       "EUR": [
+        48.45,
+        49.25
+       ]
+      }
+     }
+    },
+    {
+     "name": "OBMENNIK.SUMY",
+     "url": "https://t.me/s/obmennk_sumy",
+     "quotes": [],
+     "network": "obmennk_sumy",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
     }
    ],
-   "rates": {},
+   "rates": {
+    "USD": {
+     "buy": 45.3,
+     "sell": 46.1,
+     "n": 1
+    },
+    "EUR": {
+     "buy": 48.45,
+     "sell": 49.25,
+     "n": 1
+    }
+   },
    "dashboard": {
-    "split": false
+    "usd": {
+     "buy": 45.3,
+     "sell": 46.1,
+     "n": 1
+    },
+    "eur": {
+     "buy": 48.45,
+     "sell": 49.25,
+     "n": 1
+    },
+    "split": false,
+    "usd_main": {
+     "buy": 45.3,
+     "sell": 46.1,
+     "n": 1,
+     "basis": "без поділу",
+     "n_blue": 0,
+     "note": null
+    }
    }
   },
   "Харків": {
@@ -367,7 +507,7 @@
      "quotes": [
       {
        "kind": "роздріб",
-       "time": "09:39",
+       "time": "11:25",
        "rates": {
         "USD": [
          45.0,
@@ -505,17 +645,90 @@
     {
      "name": "Обмін валют Конотоп",
      "url": "https://t.me/s/obmen_valiut_konotop",
-     "quotes": [],
+     "quotes": [
+      {
+       "kind": "роздріб",
+       "time": "13:11",
+       "rates": {
+        "USD": [
+         45.4,
+         46.0
+        ],
+        "USD_WHITE": [
+         45.2,
+         45.8
+        ],
+        "EUR": [
+         48.35,
+         48.85
+        ]
+       },
+       "note": "USD: окремі курси для нового (синього) і білого долара за підписом"
+      }
+     ],
      "network": null,
      "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
+     "city_quote": {
+      "kind": "роздріб",
+      "rates": {
+       "USD": [
+        45.4,
+        46.0
+       ],
+       "USD_WHITE": [
+        45.2,
+        45.8
+       ],
+       "EUR": [
+        48.35,
+        48.85
+       ]
+      }
+     }
     }
    ],
-   "rates": {},
+   "rates": {
+    "USD": {
+     "buy": 45.4,
+     "sell": 46.0,
+     "n": 1
+    },
+    "USD_WHITE": {
+     "buy": 45.2,
+     "sell": 45.8,
+     "n": 1
+    },
+    "EUR": {
+     "buy": 48.35,
+     "sell": 48.85,
+     "n": 1
+    }
+   },
    "dashboard": {
-    "split": false
+    "usd_new": {
+     "buy": 45.4,
+     "sell": 46.0,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": 45.2,
+     "sell": 45.8,
+     "n": 1
+    },
+    "eur": {
+     "buy": 48.35,
+     "sell": 48.85,
+     "n": 1
+    },
+    "split": true,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.0,
+     "n": 1,
+     "basis": "синій",
+     "n_blue": 1,
+     "note": "за синім доларом"
+    }
    }
   },
   "Лубни": {
@@ -544,7 +757,7 @@
      "quotes": [
       {
        "kind": "роздріб",
-       "time": "11:39",
+       "time": "13:25",
        "rates": {
         "USD": [
          44.0,
@@ -658,11 +871,142 @@
      "error": "сьогодні курсів не публікували",
      "needs_check": "немає курсу за сьогодні",
      "city_quote": null
+    },
+    {
+     "name": "Партнер (оптові курси)",
+     "url": "https://t.me/s/partner_obmin",
+     "quotes": [],
+     "network": "partner_obmin",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "RIM",
+     "url": "https://t.me/s/Obmen_Kyiv_RIM",
+     "quotes": [
+      {
+       "kind": "роздріб",
+       "time": "10:00",
+       "rates": {
+        "USD": [
+         45.25,
+         45.65
+        ],
+        "EUR": [
+         48.25,
+         48.85
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "Obmen_Kyiv_RIM",
+     "prefer": null,
+     "city_quote": {
+      "kind": "роздріб",
+      "rates": {
+       "USD": [
+        45.25,
+        45.65
+       ],
+       "EUR": [
+        48.25,
+        48.85
+       ]
+      }
+     }
+    },
+    {
+     "name": "IFS — Цивілізований обмін",
+     "url": "https://t.me/s/IFS_Kyiv",
+     "quotes": [],
+     "network": "IFS_Kyiv",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "MONOLIT Софія-Київ",
+     "url": "https://t.me/s/obmen_kiev_sophia",
+     "quotes": [],
+     "network": "obmen_kiev_sophia",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "Обмін валют №1",
+     "url": "https://t.me/s/obmin1",
+     "quotes": [
+      {
+       "kind": "роздріб",
+       "time": "08:47",
+       "rates": {
+        "USD": [
+         45.3,
+         46.7
+        ],
+        "EUR": [
+         48.3,
+         48.8
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "obmin1",
+     "prefer": null,
+     "city_quote": {
+      "kind": "роздріб",
+      "rates": {
+       "USD": [
+        45.3,
+        46.7
+       ],
+       "EUR": [
+        48.3,
+        48.8
+       ]
+      }
+     }
     }
    ],
-   "rates": {},
+   "rates": {
+    "USD": {
+     "buy": 45.275,
+     "sell": 46.175,
+     "n": 2
+    },
+    "EUR": {
+     "buy": 48.275,
+     "sell": 48.825,
+     "n": 2
+    }
+   },
    "dashboard": {
-    "split": false
+    "usd": {
+     "buy": 45.275,
+     "sell": 46.175,
+     "n": 2
+    },
+    "eur": {
+     "buy": 48.275,
+     "sell": 48.825,
+     "n": 2
+    },
+    "split": false,
+    "usd_main": {
+     "buy": 45.275,
+     "sell": 46.175,
+     "n": 2,
+     "basis": "без поділу",
+     "n_blue": 0,
+     "note": null
+    }
    }
   },
   "Звягель": {
@@ -748,6 +1092,16 @@
      "error": "сьогодні курсів не публікували",
      "needs_check": "немає курсу за сьогодні",
      "city_quote": null
+    },
+    {
+     "name": "Обмен валют Николаев (nikollas35)",
+     "url": "https://t.me/s/nikollas35",
+     "quotes": [],
+     "network": "nikollas35",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
     }
    ],
    "rates": {},
@@ -791,6 +1145,458 @@
     "split": false
    }
   },
+  "Біла Церква": {
+   "sources": [
+    {
+     "name": "The Bitok",
+     "url": "https://t.me/s/thebitokopt",
+     "quotes": [
+      {
+       "kind": "гурт від 1000",
+       "time": "12:40",
+       "rates": {
+        "USD": [
+         45.35,
+         45.95
+        ],
+        "USD_WHITE": [
+         45.05,
+         45.6
+        ],
+        "EUR": [
+         48.35,
+         48.95
+        ]
+       },
+       "note": "USD: кілька курсів, дорожчий — новий (синій), дешевший — білий"
+      }
+     ],
+     "network": "thebitok",
+     "prefer": null,
+     "city_quote": {
+      "kind": "гурт від 1000",
+      "rates": {
+       "USD": [
+        45.35,
+        45.95
+       ],
+       "USD_WHITE": [
+        45.05,
+        45.6
+       ],
+       "EUR": [
+        48.35,
+        48.95
+       ]
+      }
+     }
+    },
+    {
+     "name": "Гроші",
+     "url": "https://t.me/s/groshibc",
+     "quotes": [],
+     "network": "groshibc",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "Біла Церква КИТ Group (закритий канал)",
+     "url": "https://t.me/obminka_bila_tserkva",
+     "quotes": [],
+     "network": "kyt",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {
+    "USD": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1
+    },
+    "USD_WHITE": {
+     "buy": 45.05,
+     "sell": 45.6,
+     "n": 1
+    },
+    "EUR": {
+     "buy": 48.35,
+     "sell": 48.95,
+     "n": 1
+    }
+   },
+   "dashboard": {
+    "usd_new": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": 45.05,
+     "sell": 45.6,
+     "n": 1
+    },
+    "eur": {
+     "buy": 48.35,
+     "sell": 48.95,
+     "n": 1
+    },
+    "split": true,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1,
+     "basis": "синій",
+     "n_blue": 1,
+     "note": "за синім доларом"
+    }
+   }
+  },
+  "Вінниця": {
+   "sources": [
+    {
+     "name": "The Bitok",
+     "url": "https://t.me/s/thebitokvinn",
+     "quotes": [
+      {
+       "kind": "гурт від 1000",
+       "time": "12:40",
+       "rates": {
+        "USD": [
+         45.35,
+         45.95
+        ],
+        "USD_WHITE": [
+         45.0,
+         45.6
+        ],
+        "EUR": [
+         48.3,
+         48.9
+        ]
+       },
+       "note": "USD: кілька курсів, дорожчий — новий (синій), дешевший — білий"
+      }
+     ],
+     "network": "thebitok",
+     "prefer": null,
+     "city_quote": {
+      "kind": "гурт від 1000",
+      "rates": {
+       "USD": [
+        45.35,
+        45.95
+       ],
+       "USD_WHITE": [
+        45.0,
+        45.6
+       ],
+       "EUR": [
+        48.3,
+        48.9
+       ]
+      }
+     }
+    },
+    {
+     "name": "Вінниця КИТ Group (закритий канал)",
+     "url": "https://t.me/obmenka_vinnitsa",
+     "quotes": [],
+     "network": "kyt",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {
+    "USD": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1
+    },
+    "USD_WHITE": {
+     "buy": 45.0,
+     "sell": 45.6,
+     "n": 1
+    },
+    "EUR": {
+     "buy": 48.3,
+     "sell": 48.9,
+     "n": 1
+    }
+   },
+   "dashboard": {
+    "usd_new": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1
+    },
+    "usd_old": {
+     "buy": 45.0,
+     "sell": 45.6,
+     "n": 1
+    },
+    "eur": {
+     "buy": 48.3,
+     "sell": 48.9,
+     "n": 1
+    },
+    "split": true,
+    "usd_main": {
+     "buy": 45.35,
+     "sell": 45.95,
+     "n": 1,
+     "basis": "синій",
+     "n_blue": 1,
+     "note": "за синім доларом"
+    }
+   }
+  },
+  "Черкаси": {
+   "sources": [
+    {
+     "name": "Сейф обмін валют",
+     "url": "https://t.me/s/oVc7hxN_HSRiN2Ni",
+     "quotes": [
+      {
+       "kind": "гурт від 500",
+       "time": "11:52",
+       "rates": {
+        "USD": [
+         45.55,
+         46.15
+        ],
+        "EUR": [
+         48.3,
+         48.9
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "oVc7hxN_HSRiN2Ni",
+     "prefer": null,
+     "city_quote": {
+      "kind": "гурт від 500",
+      "rates": {
+       "USD": [
+        45.55,
+        46.15
+       ],
+       "EUR": [
+        48.3,
+        48.9
+       ]
+      }
+     }
+    },
+    {
+     "name": "Оптовий обмін валют Черкаси",
+     "url": "https://t.me/s/obmenka_cherrkasy",
+     "quotes": [
+      {
+       "kind": "гурт від 500",
+       "time": "09:00",
+       "rates": {
+        "USD": [
+         45.55,
+         46.15
+        ],
+        "EUR": [
+         48.4,
+         49.0
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "obmenka_cherrkasy",
+     "prefer": null,
+     "city_quote": {
+      "kind": "гурт від 500",
+      "rates": {
+       "USD": [
+        45.55,
+        46.15
+       ],
+       "EUR": [
+        48.4,
+        49.0
+       ]
+      }
+     }
+    },
+    {
+     "name": "Черкаси КИТ Group (закритий канал)",
+     "url": "https://t.me/obmenka_cherkasy",
+     "quotes": [],
+     "network": "kyt",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {
+    "USD": {
+     "buy": 45.55,
+     "sell": 46.15,
+     "n": 2
+    },
+    "EUR": {
+     "buy": 48.35,
+     "sell": 48.95,
+     "n": 2
+    }
+   },
+   "dashboard": {
+    "usd": {
+     "buy": 45.55,
+     "sell": 46.15,
+     "n": 2
+    },
+    "eur": {
+     "buy": 48.35,
+     "sell": 48.95,
+     "n": 2
+    },
+    "split": false,
+    "usd_main": {
+     "buy": 45.55,
+     "sell": 46.15,
+     "n": 2,
+     "basis": "без поділу",
+     "n_blue": 0,
+     "note": null
+    }
+   }
+  },
+  "Чернівці": {
+   "sources": [
+    {
+     "name": "Обмін валют Чернівці (currency_cv)",
+     "url": "https://t.me/s/currency_cv",
+     "quotes": [],
+     "network": "currency_cv",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "PARTNER Чернівці",
+     "url": "https://t.me/s/goodcoursechernivtsi",
+     "quotes": [],
+     "network": "goodcoursechernivtsi",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    },
+    {
+     "name": "Чернівці КИТ Group (закритий канал)",
+     "url": "https://t.me/obmenka_chernivtsi",
+     "quotes": [],
+     "network": "kyt",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {},
+   "dashboard": {
+    "split": false
+   }
+  },
+  "Полтава": {
+   "sources": [
+    {
+     "name": "Обмін валют Полтава (obminvalyutplt)",
+     "url": "https://t.me/s/obminvalyutplt",
+     "quotes": [
+      {
+       "kind": "роздріб",
+       "time": "11:08",
+       "rates": {
+        "USD": [
+         45.4,
+         46.1
+        ]
+       },
+       "note": ""
+      }
+     ],
+     "network": "obminvalyutplt",
+     "prefer": null,
+     "city_quote": {
+      "kind": "роздріб",
+      "rates": {
+       "USD": [
+        45.4,
+        46.1
+       ]
+      }
+     }
+    },
+    {
+     "name": "Полтава КИТ Group (закритий канал)",
+     "url": "https://t.me/obmenka_poltava",
+     "quotes": [],
+     "network": "kyt",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {
+    "USD": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1
+    }
+   },
+   "dashboard": {
+    "usd": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1
+    },
+    "split": false,
+    "usd_main": {
+     "buy": 45.4,
+     "sell": 46.1,
+     "n": 1,
+     "basis": "без поділу",
+     "n_blue": 0,
+     "note": null
+    }
+   }
+  },
+  "Бориспіль": {
+   "sources": [
+    {
+     "name": "Обмін валют Бориспіль (Київський шлях)",
+     "url": "https://t.me/s/valutaborispil",
+     "quotes": [],
+     "network": "valutaborispil",
+     "prefer": null,
+     "error": "сьогодні курсів не публікували",
+     "needs_check": "немає курсу за сьогодні",
+     "city_quote": null
+    }
+   ],
+   "rates": {},
+   "dashboard": {
+    "split": false
+   }
+  },
   "Житомир": {
    "sources": [
     {
@@ -799,7 +1605,7 @@
      "quotes": [
       {
        "kind": "роздріб",
-       "time": "11:40",
+       "time": "13:26",
        "rates": {
         "USD": [
          44.9,
@@ -872,7 +1678,7 @@
      "quotes": [
       {
        "kind": "роздріб",
-       "time": "11:40",
+       "time": "13:26",
        "rates": {
         "USD": [
          45.3,
@@ -937,65 +1743,11 @@
     }
    }
   },
-  "Вінниця": {
-   "sources": [
-    {
-     "name": "Вінниця КИТ Group (закритий канал)",
-     "url": "https://t.me/obmenka_vinnitsa",
-     "quotes": [],
-     "network": "kyt",
-     "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
-    }
-   ],
-   "rates": {},
-   "dashboard": {
-    "split": false
-   }
-  },
   "Луцьк": {
    "sources": [
     {
      "name": "Луцьк КИТ Group (закритий канал)",
      "url": "https://t.me/obmenka_lutsk",
-     "quotes": [],
-     "network": "kyt",
-     "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
-    }
-   ],
-   "rates": {},
-   "dashboard": {
-    "split": false
-   }
-  },
-  "Біла Церква": {
-   "sources": [
-    {
-     "name": "Біла Церква КИТ Group (закритий канал)",
-     "url": "https://t.me/obminka_bila_tserkva",
-     "quotes": [],
-     "network": "kyt",
-     "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
-    }
-   ],
-   "rates": {},
-   "dashboard": {
-    "split": false
-   }
-  },
-  "Полтава": {
-   "sources": [
-    {
-     "name": "Полтава КИТ Group (закритий канал)",
-     "url": "https://t.me/obmenka_poltava",
      "quotes": [],
      "network": "kyt",
      "prefer": null,
@@ -1032,42 +1784,6 @@
     {
      "name": "Тернопіль КИТ Group (закритий канал)",
      "url": "https://t.me/obmenka_ternopil",
-     "quotes": [],
-     "network": "kyt",
-     "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
-    }
-   ],
-   "rates": {},
-   "dashboard": {
-    "split": false
-   }
-  },
-  "Черкаси": {
-   "sources": [
-    {
-     "name": "Черкаси КИТ Group (закритий канал)",
-     "url": "https://t.me/obmenka_cherkasy",
-     "quotes": [],
-     "network": "kyt",
-     "prefer": null,
-     "error": "сьогодні курсів не публікували",
-     "needs_check": "немає курсу за сьогодні",
-     "city_quote": null
-    }
-   ],
-   "rates": {},
-   "dashboard": {
-    "split": false
-   }
-  },
-  "Чернівці": {
-   "sources": [
-    {
-     "name": "Чернівці КИТ Group (закритий канал)",
-     "url": "https://t.me/obmenka_chernivtsi",
      "quotes": [],
      "network": "kyt",
      "prefer": null,
