@@ -184,8 +184,8 @@ function appLine(cur){
   let rk = '';
   if (our != null && comp.length) { const better = comp.filter(r => i ? r[key] < our : r[key] > our).length, n = comp.length + 1, pl = better + 1;
     const cls = pl === 1 ? 'good' : pl <= Math.ceil(n / 3) ? 'mid' : 'bad';
-    rk = `<span class="chip ${cls} rk" title="Серед онлайн-курсів ${n} банків у застосунках"><span class="dot"></span>${pl} місце з ${n} онлайн</span>`; }
-  return `<span class="s2">у застосунку: <b>${fmt(our)}</b> <span class="mut">(${S.mode === 'sell' ? 'куп.' : 'прод.'} ${fmt(p[1 - i])})</span></span>${rk}`;
+    rk = `, <b>${pl} місце з ${n}</b> серед онлайн-курсів банків`; }
+  return `<span class="s2">у застосунку: <b>${fmt(our)}</b> <span class="mut">(${S.mode === 'sell' ? 'куп.' : 'прод.'} ${fmt(p[1 - i])})</span>${rk}</span>`;
 }
 function second(m){ return m.other ? `<span class="s2">${m.ok}: ${fmt(m.other[0])} / ${fmt(m.other[1])}</span>` : ''; }
 function tag(m){ return m.k === 'синій' ? ` <span class="lvl" style="color:var(--us);border-color:var(--us)">${esc(m.note && m.note !== 'за синім доларом' ? m.note : 'за синім $')}</span>` : ''; }
@@ -372,7 +372,7 @@ function renderAll(){
 function renderUA(){
   const u = D.ukraine, cur = S.cur;
   const bk = u.banks[cur];
-  let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours', appLine(cur) + `<div style="margin-top:4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж банки')}</div>`);
+  let h = kpi('Акордбанк, каса', u.accord[cur], 'курс сайту', 'ours', `<div style="margin:2px 0 4px">${chip(gain(val(u.accord[cur]), val(bk)), 'ніж банки-конкуренти')}</div>` + appLine(cur));
   h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR, MAIN:u.kurs.MAIN}, cur);
