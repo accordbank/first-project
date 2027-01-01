@@ -1,23 +1,23 @@
 {
- "time": "2027-01-01T16:12:06+02:00",
+ "time": "2027-01-01T17:30:01+02:00",
  "national": {
   "usd": {
    "buy": 45.4,
    "sell": 45.75,
-   "count_buy": 151,
-   "count_sell": 148,
-   "time": "2027-01-01T14:00:00+00:00"
+   "count_buy": 176,
+   "count_sell": 171,
+   "time": "2027-01-01T15:00:00+00:00"
   },
   "eur": {
    "buy": 48.4,
    "sell": 48.8,
-   "count_buy": 133,
-   "count_sell": 131,
-   "time": "2027-01-01T14:00:00+00:00"
+   "count_buy": 172,
+   "count_sell": 170,
+   "time": "2027-01-01T15:00:00+00:00"
   }
  },
  "finance_ua": {
-  "time": "01.01.2027 15:55",
+  "time": "01.01.2027 17:15",
   "url": "https://finance.ua/ua/currency",
   "USD": {
    "buy": 45.02,
@@ -48,7 +48,7 @@
      "sell": 45.78,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -72,7 +72,7 @@
      "sell": 48.67,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -82,14 +82,14 @@
      "sell": 45.78,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.2,
      "sell": 48.67,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -120,9 +120,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -145,9 +145,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -156,16 +156,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -183,7 +183,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -197,9 +197,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -222,9 +222,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -233,16 +233,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -260,7 +260,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -320,7 +320,7 @@
      "sell": 45.85,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -341,10 +341,10 @@
    "eur": {
     "minfin": {
      "buy": 48.55,
-     "sell": 48.94,
+     "sell": 48.95,
      "count_buy": 4,
      "count_sell": 3,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -354,14 +354,14 @@
      "sell": 45.85,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.55,
-     "sell": 48.94,
+     "sell": 48.95,
      "count_buy": 4,
      "count_sell": 3,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -392,9 +392,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -417,9 +417,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -428,16 +428,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -455,7 +455,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -469,9 +469,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -494,9 +494,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -505,16 +505,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -532,7 +532,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -546,9 +546,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -571,9 +571,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -582,16 +582,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -609,7 +609,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -623,9 +623,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -648,9 +648,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -659,16 +659,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -686,7 +686,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -744,9 +744,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -769,9 +769,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -780,16 +780,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -807,7 +807,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -865,9 +865,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -890,9 +890,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -901,16 +901,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -928,7 +928,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -942,9 +942,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -967,9 +967,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -978,16 +978,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1005,7 +1005,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1021,7 +1021,7 @@
      "sell": 45.6,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1045,7 +1045,7 @@
      "sell": 48.45,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -1055,14 +1055,14 @@
      "sell": 45.6,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.15,
      "sell": 48.45,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1093,9 +1093,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1118,9 +1118,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1129,16 +1129,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1156,7 +1156,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1170,9 +1170,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1195,9 +1195,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1206,16 +1206,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1233,7 +1233,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1247,9 +1247,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1272,9 +1272,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1283,16 +1283,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1310,7 +1310,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1324,9 +1324,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1349,9 +1349,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1360,16 +1360,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1387,7 +1387,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1401,9 +1401,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1426,9 +1426,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1437,16 +1437,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1464,7 +1464,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1480,7 +1480,7 @@
      "sell": 46.1,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1504,7 +1504,7 @@
      "sell": 49.0,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -1514,14 +1514,14 @@
      "sell": 46.1,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.3,
      "sell": 49.0,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1554,7 +1554,7 @@
      "sell": 45.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1578,7 +1578,7 @@
      "sell": 48.5,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -1588,14 +1588,14 @@
      "sell": 45.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.25,
      "sell": 48.5,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1626,9 +1626,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1651,9 +1651,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1662,16 +1662,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1689,7 +1689,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1703,9 +1703,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1728,9 +1728,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1739,16 +1739,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1766,7 +1766,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1780,9 +1780,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1805,9 +1805,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1816,16 +1816,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1843,7 +1843,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1857,9 +1857,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1882,9 +1882,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1893,16 +1893,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1920,7 +1920,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1934,9 +1934,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1959,9 +1959,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -1970,16 +1970,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1997,7 +1997,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2011,9 +2011,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2036,9 +2036,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2047,16 +2047,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2074,7 +2074,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2132,9 +2132,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2157,9 +2157,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2168,16 +2168,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2195,7 +2195,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2209,9 +2209,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 87,
-     "count_sell": 87,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 99,
+     "count_sell": 99,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2233,9 +2233,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 98,
-     "count_sell": 98,
-     "time": "2027-01-01T13:00:00+00:00"
+     "count_buy": 99,
+     "count_sell": 99,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -2243,16 +2243,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 87,
-     "count_sell": 87,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 99,
+     "count_sell": 99,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 98,
-     "count_sell": 98,
-     "time": "2027-01-01T13:00:00+00:00"
+     "count_buy": 99,
+     "count_sell": 99,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2282,9 +2282,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2307,9 +2307,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2318,16 +2318,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2345,7 +2345,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2445,16 +2445,16 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lvov/",
    "usd": {
     "minfin": {
-     "buy": 45.45,
+     "buy": 45.42,
      "sell": 45.7,
-     "count_buy": 29,
-     "count_sell": 25,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 36,
+     "count_sell": 30,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
-     "n_buy": 22,
-     "n_sell": 21,
+     "n_buy": 21,
+     "n_sell": 20,
      "dropped_white": 7,
      "all_pages": true,
      "white": {
@@ -2469,34 +2469,34 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.39,
-     "sell": 48.8,
-     "count_buy": 21,
-     "count_sell": 21,
-     "time": "2027-01-01T14:00:00+00:00"
+     "buy": 48.38,
+     "sell": 48.79,
+     "count_buy": 30,
+     "count_sell": 30,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.45,
+     "buy": 45.42,
      "sell": 45.7,
-     "count_buy": 29,
-     "count_sell": 25,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 36,
+     "count_sell": 30,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.39,
-     "sell": 48.8,
-     "count_buy": 21,
-     "count_sell": 21,
-     "time": "2027-01-01T14:00:00+00:00"
+     "buy": 48.38,
+     "sell": 48.79,
+     "count_buy": 30,
+     "count_sell": 30,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
      "buy": 45.4,
      "sell": 45.7,
-     "n": 22
+     "n": 21
     },
     "usd_old": {
      "buy": null,
@@ -2507,7 +2507,7 @@
     "usd_main": {
      "buy": 45.4,
      "sell": 45.7,
-     "n": 22,
+     "n": 21,
      "basis": "синій",
      "note": "за синім доларом"
     }
@@ -2520,9 +2520,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2545,9 +2545,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2556,16 +2556,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2583,7 +2583,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2597,9 +2597,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2622,9 +2622,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2633,16 +2633,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2660,7 +2660,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2674,9 +2674,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2699,9 +2699,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2710,16 +2710,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2737,7 +2737,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2751,9 +2751,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2778,7 +2778,7 @@
      "sell": 48.75,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -2786,16 +2786,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 48.75,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2813,7 +2813,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2829,7 +2829,7 @@
      "sell": 45.77,
      "count_buy": 9,
      "count_sell": 8,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2850,10 +2850,10 @@
    "eur": {
     "minfin": {
      "buy": 48.45,
-     "sell": 48.88,
-     "count_buy": 7,
-     "count_sell": 6,
-     "time": "2027-01-01T14:00:00+00:00"
+     "sell": 48.84,
+     "count_buy": 9,
+     "count_sell": 8,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -2863,14 +2863,14 @@
      "sell": 45.77,
      "count_buy": 9,
      "count_sell": 8,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
-     "sell": 48.88,
-     "count_buy": 7,
-     "count_sell": 6,
-     "time": "2027-01-01T14:00:00+00:00"
+     "sell": 48.84,
+     "count_buy": 9,
+     "count_sell": 8,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2901,9 +2901,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2926,9 +2926,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -2937,16 +2937,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2964,7 +2964,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2978,9 +2978,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3003,9 +3003,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3014,16 +3014,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3041,7 +3041,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3055,9 +3055,9 @@
     "minfin": {
      "buy": 45.35,
      "sell": 46.05,
-     "count_buy": 1,
-     "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3079,9 +3079,9 @@
     "minfin": {
      "buy": 48.5,
      "sell": 49.2,
-     "count_buy": 1,
-     "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3089,16 +3089,16 @@
     "minfin_usd": {
      "buy": 45.35,
      "sell": 46.05,
-     "count_buy": 1,
-     "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
-     "count_buy": 1,
-     "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 2,
+     "count_sell": 2,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3115,7 +3115,7 @@
     "usd_main": {
      "buy": 45.35,
      "sell": 46.05,
-     "n": 1,
+     "n": 2,
      "basis": "без поділу",
      "note": null,
      "own_offers": true
@@ -3173,9 +3173,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3198,9 +3198,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3209,16 +3209,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3236,7 +3236,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3250,9 +3250,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3275,9 +3275,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3286,16 +3286,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3313,7 +3313,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3373,7 +3373,7 @@
      "sell": 45.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3397,7 +3397,7 @@
      "sell": 48.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3407,14 +3407,14 @@
      "sell": 45.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.3,
      "sell": 48.55,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3445,9 +3445,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3470,9 +3470,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3481,16 +3481,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3508,7 +3508,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3522,9 +3522,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3547,9 +3547,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3558,16 +3558,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3585,7 +3585,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3599,9 +3599,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3624,9 +3624,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -3635,16 +3635,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3662,7 +3662,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3854,7 +3854,7 @@
      "sell": 45.9,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3878,7 +3878,7 @@
      "sell": 48.9,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3888,14 +3888,14 @@
      "sell": 45.9,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.3,
      "sell": 48.9,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T13:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3926,9 +3926,9 @@
     "minfin": {
      "buy": 45.65,
      "sell": 45.8,
-     "count_buy": 14,
-     "count_sell": 14,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 18,
+     "count_sell": 18,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3949,10 +3949,10 @@
    "eur": {
     "minfin": {
      "buy": 48.5,
-     "sell": 48.95,
-     "count_buy": 15,
-     "count_sell": 15,
-     "time": "2027-01-01T14:00:00+00:00"
+     "sell": 48.92,
+     "count_buy": 18,
+     "count_sell": 18,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3960,16 +3960,16 @@
     "minfin_usd": {
      "buy": 45.65,
      "sell": 45.8,
-     "count_buy": 14,
-     "count_sell": 14,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 18,
+     "count_sell": 18,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
-     "sell": 48.95,
-     "count_buy": 15,
-     "count_sell": 15,
-     "time": "2027-01-01T14:00:00+00:00"
+     "sell": 48.92,
+     "count_buy": 18,
+     "count_sell": 18,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3999,9 +3999,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4024,9 +4024,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4035,16 +4035,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4062,7 +4062,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4078,7 +4078,7 @@
      "sell": 45.7,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4102,7 +4102,7 @@
      "sell": 48.6,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4112,14 +4112,14 @@
      "sell": 45.7,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.35,
      "sell": 48.6,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4194,9 +4194,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4219,9 +4219,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4230,16 +4230,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4257,7 +4257,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4271,9 +4271,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4296,9 +4296,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4307,16 +4307,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4334,7 +4334,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4350,7 +4350,7 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4374,7 +4374,7 @@
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4384,14 +4384,14 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-01T14:00:00+00:00"
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4422,9 +4422,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4447,9 +4447,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4458,16 +4458,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4485,7 +4485,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4499,9 +4499,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4524,9 +4524,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4535,16 +4535,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4562,7 +4562,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4620,9 +4620,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4645,9 +4645,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4656,16 +4656,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4683,7 +4683,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4697,9 +4697,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4722,9 +4722,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
@@ -4733,16 +4733,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.75,
-     "count_buy": 151,
-     "count_sell": 148,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 176,
+     "count_sell": 171,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 133,
-     "count_sell": 131,
-     "time": "2027-01-01T14:00:00+00:00"
+     "count_buy": 172,
+     "count_sell": 170,
+     "time": "2027-01-01T15:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4760,7 +4760,7 @@
      "buy": 45.4,
      "sell": 45.75,
      "n": 0,
-     "n_ukraine": 151,
+     "n_ukraine": 176,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
