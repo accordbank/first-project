@@ -58,7 +58,8 @@ tbody tr.go,tbody tr.obl{cursor:pointer}tr.obl td{background:var(--bg)}tr.obl:ho
 .src{display:flex;flex-direction:column;gap:0}
 .src .r{display:grid;grid-template-columns:1fr auto auto;gap:4px 14px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .src .r:last-child{border-bottom:0}
-.src .r.off{opacity:.55}
+.src .more{border:0;background:none;color:var(--muted);cursor:pointer;font-size:13px;padding:0 4px;margin-left:2px}.src .det{display:none}.src .r.open .det{display:block}
+.tip{position:relative;cursor:pointer;color:var(--us);font-size:9px;margin-left:5px;vertical-align:middle}.tip.on::after{content:attr(data-tip);display:block;margin:2px 0 0 -5px;color:var(--muted);font-size:11px;white-space:normal;line-height:1.3}
 .src .meta{font-size:12px;color:var(--muted)}
 .src .num{font-variant-numeric:tabular-nums;text-align:right;font-size:14px}
 .empty{color:var(--muted);font-size:14px;margin:0}
@@ -110,9 +111,7 @@ body[data-cur=USD] .cE,body[data-cur=EUR] .cU{display:none}
     <div class="card">
       <div class="thead"><h2 id="city-title" style="font-size:20px">Місто</h2></div>
       <div class="kpis" id="kpis"></div>
-      <div class="verdict" id="verdict" style="margin-top:12px"></div>
     </div>
-    <div class="card pos-card"><div class="thead" style="margin:0"><h2 id="pos-title">Акордбанк серед банків міста</h2></div><div id="pos"></div></div>
     <div class="card"><div class="thead"><h2>Курси банків у касі</h2><span class="sub" id="banks-sub"></span></div>
       <div class="tbl"><table><thead><tr><th>Банк</th><th class="s cU" data-k="USD0">USD купівля</th><th class="s cU" data-k="USD1">USD продаж</th><th class="s cE" data-k="EUR0">EUR купівля</th><th class="s cE" data-k="EUR1">EUR продаж</th></tr></thead><tbody id="banks"></tbody></table></div>
     </div>
@@ -212,45 +211,11 @@ function renderCity(){
     const m = main({USD:ku.USD, USD_NEW:ku.USD_NEW, EUR:ku.EUR, MAIN:ku.MAIN}, cur);
     const r = ku['range_' + cur];
     const sub = m.p ? `медіана, ${ku.n ?? '—'} обмінників` : (r ? `лише діапазон: ${fmt(r[S.mode][0])}–${fmt(r[S.mode][1])}` : '');
-    h += kpi('kurs.com.ua, комерційний', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
+    h += kpi('kurs.com.ua', m.p, sub + (m.p ? tag(m) : ''), '', second(m));
   }
   $('kpis').innerHTML = h;
-  const ours = val(c.accord[cur]);
-  $('verdict').innerHTML = `<span>Акордбанк, ${modeWord()} ${cur}:</span>` + chip(gain(ours, val(c.banks_avg[cur])), 'ніж банки') + (ex ? chip(gain(ours, val(main(ex, cur).p)), 'ніж обмінники') : '') + rankText(c);
-  renderStrip(c); renderBanks(c); renderExch(c);
+  renderBanks(c); renderExch(c);
 }
-
-function rankText(c){
-  const cur = S.cur, ours = val(c.accord[cur]);
-  const vals = c.banks.map(b => val(b[cur])).filter(v => v != null);
-  if (ours == null || !vals.length) return '';
-  const place = 1 + vals.filter(v => better(v, ours)).length;
-  return `<span class="mut">· ${place}-е місце з ${vals.length + 1}</span>`;
-}
-
-function renderStrip(c){
-  const cur = S.cur, ours = val(c.accord[cur]);
-  const bs = c.banks.map(b => ({n:b.name, v:val(b[cur])})).filter(b => b.v != null);
-  $('pos-title').textContent = `Акордбанк серед банків міста: ${cur}, ${modeWord()}`;
-  if (ours == null || !bs.length) { $('pos').innerHTML = '<p class="empty">Немає даних для порівняння.</p>'; return; }
-  const eq = v => Math.abs(v - ours) < 0.005;
-  const btr = bs.filter(b => !eq(b.v) && better(b.v, ours)), same = bs.filter(b => eq(b.v)), wrs = bs.filter(b => !eq(b.v) && !better(b.v, ours));
-  const N = bs.length, pct = x => (x / N * 100) + '%';
-  const seg = (arr, col, t) => arr.length ? `<div style="width:${pct(arr.length)};background:${col}" title="${esc(arr.map(b => b.n + ' ' + fmt(b.v)).join(', '))}">${arr.length >= 2 ? t + ' ' + arr.length : arr.length}</div>` : '';
-  const sorted = bs.slice().sort((a, b) => better(a.v, b.v) ? -1 : better(b.v, a.v) ? 1 : 0);
-  const best = sorted[0], worst = sorted[sorted.length - 1], avg = val(c.banks_avg[cur]);
-  const d = (v) => { const g = gain(ours, v); return g == null ? '' : Math.abs(g) < 0.005 ? 'як у нас' : g > 0 ? `ми вигідніші на ${fmt(g)}` : `вигідніше за нас на ${fmt(-g)}`; };
-  $('pos').innerHTML = `<p style="margin:0 0 8px;font-size:15px">Вигідніший курс, ніж у нас, мають <b>${btr.length}</b> з ${N} банків, такий самий <b>${same.length}</b>, гірший <b>${wrs.length}</b>.</p>
-    <div class="pbar">${seg(btr, 'var(--bad)', 'вигідніші за нас')}${seg(same, 'var(--warn)', 'як ми')}${seg(wrs, 'var(--ok)', 'гірші за нас')}</div>
-    <div class="pfacts" style="margin-top:12px">
-      <div><span>Найвигідніший: ${esc(best.n)}</span><b>${fmt(best.v)}</b><span>${d(best.v)}</span></div>
-      <div><span>Акордбанк</span><b style="color:var(--us)">${fmt(ours)}</b><span>${rankPlace(c)}</span></div>
-      <div><span>Середнє банків</span><b>${fmt(avg)}</b><span>${d(avg)}</span></div>
-      <div><span>Найгірший: ${esc(worst.n)}</span><b>${fmt(worst.v)}</b><span>${d(worst.v)}</span></div>
-    </div>`;
-}
-function rankPlace(c){ const cur = S.cur, ours = val(c.accord[cur]); const vals = c.banks.map(b => val(b[cur])).filter(v => v != null);
-  return `${1 + vals.filter(v => Math.abs(v - ours) >= 0.005 && better(v, ours)).length}-е місце з ${vals.length + 1}`; }
 
 function renderBanks(c){
   const rows = [Object.assign({ours:true}, c.accord), ...c.banks];
@@ -262,8 +227,8 @@ function renderBanks(c){
     if (av == null) return 1; if (bv == null) return -1; return i === 1 ? av - bv : bv - av; });
   const cell = (r, cu, j) => { const v = r[cu] && r[cu][j]; return `<td class="c${cu[0]} ${v != null && v === best[cu+j] ? 'best' : ''}">${fmt(v)}</td>`; };
   const avg = c.banks_avg;
-  $('banks').innerHTML = rows.map(r => `<tr class="${r.ours ? 'ours' : ''}"><td>${esc(r.name)}${r.level ? `<span class="lvl">${esc(r.level)}</span>` : ''}</td>${cell(r,'USD',0)}${cell(r,'USD',1)}${cell(r,'EUR',0)}${cell(r,'EUR',1)}</tr>`).join('')
-    + `<tr class="avg"><td>Середнє банків-конкурентів</td><td class="cU">${fmt(avg.USD&&avg.USD[0])}</td><td class="cU">${fmt(avg.USD&&avg.USD[1])}</td><td class="cE">${fmt(avg.EUR&&avg.EUR[0])}</td><td class="cE">${fmt(avg.EUR&&avg.EUR[1])}</td></tr>`;
+  $('banks').innerHTML = rows.map(r => `<tr class="${r.ours ? 'ours' : ''}"><td>${esc(r.name)}${r.level && r.level !== 'сайт' ? `<span class="tip rg" tabindex="0" data-tip="${r.level === 'місто' ? 'Окремий курс банку для цього міста' : 'Окремий курс банку для цієї області'}">●</span>` : ''}</td>${cell(r,'USD',0)}${cell(r,'USD',1)}${cell(r,'EUR',0)}${cell(r,'EUR',1)}</tr>`).join('')
+;
   document.querySelectorAll('#tab-city th.s').forEach(th => th.classList.toggle('on', th.dataset.k === k));
   $('banks-sub').textContent = `сортування: ${cur} ${i ? 'продаж' : 'купівля'}, найвигідніше зверху`;
 }
@@ -272,18 +237,18 @@ function renderExch(c){
   const ex = c.exchangers, mf = c.minfin, ku = c.kurs;
   let h = '';
   if (ex && ex.sources.length) {
-    h += '<div class="src">' + ex.sources.map(s => {
+    h += '<div class="src">' + ex.sources.filter(s => s.counted !== false && (s.USD || s.EUR || s.USD_OLD)).map(s => {
       const usd = s.USD ? `$ ${fmt(s.USD[0])} / ${fmt(s.USD[1])}` : '';
       const old = s.USD_OLD ? `<div class="meta">білий $ ${fmt(s.USD_OLD[0])} / ${fmt(s.USD_OLD[1])}</div>` : '';
       const eur = s.EUR ? `€ ${fmt(s.EUR[0])} / ${fmt(s.EUR[1])}` : '';
-      const why = s.counted === false ? `<div class="meta">не враховано: ${esc(s.why || 'дубль мережі')}</div>` : '';
-      return `<div class="r ${s.counted === false ? 'off' : ''}"><div><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><div class="meta">${esc(s.kind || '')}${s.time ? ' · ' + esc(s.time) : ''}</div>${why}</div><div class="num">${usd}${old}</div><div class="num">${eur}</div></div>`;
+      const det = [s.kind, s.time].filter(Boolean).map(esc).join(' · ');
+      return `<div class="r"><div><span class="nm">${esc(s.name)}</span><button type="button" class="more" aria-label="Деталі">ⓘ</button><div class="det meta">${det ? det + ' · ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">відкрити джерело ↗</a></div></div><div class="num">${usd}${old}</div><div class="num">${eur}</div></div>`;
     }).join('') + '</div>';
   } else h += '<p class="empty">Telegram-каналів чи сайтів обмінників для цього міста поки немає.</p>';
   const fu = c.finance_ua;
   if (fu) {
     h += `<div class="src" style="margin-top:10px"><div class="meta" style="padding:6px 0;font-weight:600">finance.ua, пункти обміну (${fu.n}):</div>` + fu.points.map(p =>
-      `<div class="r"><div>${esc(p.name)}<div class="meta">${esc(p.address || '')}${p.time ? ' · ' + esc(p.time) : ''}</div></div><div class="num">${p.USD ? `$ ${fmt(p.USD[0])} / ${fmt(p.USD[1])}` : ''}</div><div class="num">${p.EUR ? `€ ${fmt(p.EUR[0])} / ${fmt(p.EUR[1])}` : ''}</div></div>`).join('') + '</div>';
+      `<div class="r"><div><span class="nm">${esc(p.name)}</span><button type="button" class="more" aria-label="Деталі">ⓘ</button><div class="det meta">${esc(p.address || '')}${p.time ? ' · ' + esc(p.time) : ''}</div></div><div class="num">${p.USD ? `$ ${fmt(p.USD[0])} / ${fmt(p.USD[1])}` : ''}</div><div class="num">${p.EUR ? `€ ${fmt(p.EUR[0])} / ${fmt(p.EUR[1])}` : ''}</div></div>`).join('') + '</div>';
   }
   const links = [];
   if (mf) links.push(`<a href="${esc(mf.url)}" target="_blank" rel="noopener">Мінфін, валютний аукціон</a>` + (mf.own_offers ? '' : ' <span class="mut">(заявок у місті немає)</span>'));
@@ -298,12 +263,15 @@ const COLS = [
   {k:'accord', t:'Акордбанк'},
   {k:'banks', t:'Банки, сер.', sh:'Банки'},
   {k:'range', t:'Діапазон', nos:1},
-  {k:'diff', t:'Різниця'},
   {k:'exch', t:'Обмінники'},
   {k:'minfin', t:'Мінфін'},
   {k:'kurs', t:'kurs.ua'},
 ];
 const OPEN = new Set();
+document.addEventListener('click', e => {
+  const m = e.target.closest('.src .more'); if (m) { m.closest('.r').classList.toggle('open'); return; }
+  const t = e.target.closest('.tip'); document.querySelectorAll('.tip.on').forEach(x => { if (x !== t) x.classList.remove('on'); }); if (t) t.classList.toggle('on');
+});
 const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; };
 function allRow(c){
   const cur = S.cur;
@@ -331,17 +299,16 @@ function oblRow(name, cs){
 function bar(r, sc){
   if (r.lo == null) return '<td class="mut">—</td>';
   const W = 120, X = v => { const t = (v - sc.lo) / (sc.hi - sc.lo || 1); return 4 + (S.mode === 'sell' ? 1 - t : t) * (W - 8); };
-  const x1 = X(r.lo), x2 = X(r.hi), xa = r.accord != null ? X(r.accord) : null;
+  const x1 = X(r.lo), x2 = X(r.hi);
   const best = S.mode === 'sell' ? [r.lo, r.loN] : [r.hi, r.hiN], worst = S.mode === 'sell' ? [r.hi, r.hiN] : [r.lo, r.loN];
-  const svg = `<svg width="${W}" height="14" viewBox="0 0 ${W} 14" style="display:block;margin-left:auto"><line x1="4" x2="${W-4}" y1="7" y2="7" stroke="var(--grid)" stroke-width="2"/><line x1="${Math.min(x1,x2)}" x2="${Math.max(x1,x2)+0.01}" y1="7" y2="7" stroke="var(--muted)" stroke-width="6" stroke-linecap="round" opacity=".45"/>${xa != null ? `<circle cx="${xa}" cy="7" r="4.5" fill="var(--us)"/>` : ''}</svg>`;
+  const svg = `<svg width="${W}" height="14" viewBox="0 0 ${W} 14" style="display:block;margin-left:auto"><line x1="4" x2="${W-4}" y1="7" y2="7" stroke="var(--grid)" stroke-width="2"/><line x1="${Math.min(x1,x2)}" x2="${Math.max(x1,x2)+0.01}" y1="7" y2="7" stroke="var(--muted)" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg>`;
   const tip = `Найвигідніше: ${fmt(best[0])} (${best[1]}); найгірше: ${fmt(worst[0])} (${worst[1]})`;
   return `<td title="${esc(tip)}">${svg}<div class="mut" style="font-size:11px;text-align:right">${fmt(Math.min(r.lo, r.hi))}–${fmt(Math.max(r.lo, r.hi))}</div>${best[1] !== worst[1] ? `<div class="mut" style="font-size:11px;text-align:right;max-width:170px;overflow:hidden;text-overflow:ellipsis">${esc(best[1])} … ${esc(worst[1])}</div>` : ''}</td>`;
 }
 const BL = '<sup style="color:var(--us);font-size:10px;margin-left:2px">с</sup>';
 const wv = (v, k) => fmt(v) + (S.cur === 'USD' && v != null && k ? BL : '');
 function cells(r, sc){
-  const dc = r.diff == null ? '' : r.diff > 0.004 ? 'pos' : r.diff < -0.004 ? 'neg' : 'mut';
-  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td class="${dc}">${r.diff == null ? '—' : sgn(r.diff)}</td><td title="${esc(r.exT || '')}">${wv(r.exch, r.exB)}</td><td title="${esc(r.mfT || '')}">${wv(r.minfin, r.mfB)}</td><td title="${esc(r.kuT || '')}">${wv(r.kurs, r.kuB)}</td>`;
+  return `<td>${fmt(r.accord)}</td><td>${fmt(r.banks)}</td>${bar(r, sc)}<td title="${esc(r.exT || '')}">${wv(r.exch, r.exB)}</td><td title="${esc(r.mfT || '')}">${wv(r.minfin, r.mfB)}</td><td title="${esc(r.kuT || '')}">${wv(r.kurs, r.kuB)}</td>`;
 }
 function renderAll(){
   const q = S.q.trim().toLowerCase();
@@ -351,10 +318,10 @@ function renderAll(){
   const by = {};
   D.cities.map(allRow).forEach(r => (by[r.oblast || 'Інші'] = by[r.oblast || 'Інші'] || []).push(r));
   let obls = Object.entries(by).map(([o, cs]) => oblRow(o, cs));
-  const all = obls.flatMap(o => [o.lo, o.hi, o.accord, ...o.cities.flatMap(c => [c.lo, c.hi])]).filter(v => v != null);
+  const all = obls.flatMap(o => [o.lo, o.hi, ...o.cities.flatMap(c => [c.lo, c.hi])]).filter(v => v != null);
   const sc = {lo:Math.min(...all), hi:Math.max(...all)};
   obls.sort(cmp);
-  $('all-head').innerHTML = '<tr>' + COLS.map(c => c.nos ? `<th title="Для області: найнижчий і найвищий середній курс міст. Для міста: найнижчий і найвищий курс банків. Синя крапка: Акордбанк. Вигідніше для клієнта праворуч.">${c.t}</th>` : `<th class="s ${k === c.k ? 'on' : ''}" data-k="${c.k}">${c.sh ? `<span class="lg">${c.t}</span><span class="sh">${c.sh}</span>` : c.t}${k === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>';
+  $('all-head').innerHTML = '<tr>' + COLS.map(c => c.nos ? `<th title="Для області: найнижчий і найвищий середній курс міст. Для міста: найнижчий і найвищий курс банків. Вигідніше для клієнта праворуч.">${c.t}</th>` : `<th class="s ${k === c.k ? 'on' : ''}" data-k="${c.k}">${c.sh ? `<span class="lg">${c.t}</span><span class="sh">${c.sh}</span>` : c.t}${k === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>';
   let h = '';
   obls.forEach(o => {
     const oblMatch = !q || o.name.toLowerCase().includes(q);
@@ -376,7 +343,7 @@ function renderUA(){
   h += kpi('Банки-конкуренти, середнє', bk, `${u.banks_n ?? '—'} банків, сайти банків`);
   h += kpi('Мінфін, аукціон', u.minfin[cur], `середнє, ${u.minfin.n ?? '—'} заявок`);
   { const m = main({USD:u.kurs.USD, USD_NEW:u.kurs.USD_NEW, EUR:u.kurs.EUR, MAIN:u.kurs.MAIN}, cur);
-    h += kpi('kurs.com.ua, комерційний', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
+    h += kpi('kurs.com.ua', m.p, (m.p ? 'обмінники по Україні' : 'сьогодні сайт не віддав курс') + (m.p ? tag(m) : ''), '', second(m)); }
   $('ua-kpis').innerHTML = h;
   $('ua-verdict').innerHTML = D.nbu ? `<span class="mut" style="font-size:13px">Довідково, офіційний курс НБУ: USD ${(+D.nbu.USD).toFixed(4).replace(".", ",")} · EUR ${(+D.nbu.EUR).toFixed(4).replace(".", ",")}</span>` : '';
   const how = Object.entries(u.banks_how || {}).map(([b, t]) => `${esc(b)}: ${esc(t)}`).join('; ');
@@ -433,11 +400,11 @@ function init(){
   window.addEventListener('popstate', () => { const h = fromHash(); if (h) { S.city = h; S.tab = 'city'; } else S.tab = 'ua'; render(); });
   document.querySelector('#tab-city thead').addEventListener('click', e => { const th = e.target.closest('th.s'); if (th) { S.sortK = th.dataset.k; renderBanks(D.cities.find(c => c.name === S.city)); } });
   $('all-head').addEventListener('click', e => { const th = e.target.closest('th.s'); if (!th) return; const k = th.dataset.k;
-    if (S.allSort === k) S.allDir = -S.allDir; else { S.allSort = k; S.allDir = (k === 'diff') ? -1 : 1; } renderAll(); });
+    if (S.allSort === k) S.allDir = -S.allDir; else { S.allSort = k; S.allDir = 1; } renderAll(); });
   $('all').addEventListener('click', e => { const ob = e.target.closest('tr.obl'); if (ob) { const o = ob.dataset.o; OPEN.has(o) ? OPEN.delete(o) : OPEN.add(o); renderAll(); return; }
     const tr = e.target.closest('tr.go'); if (tr) go(tr.dataset.c); });
   const t = D.times || {};
-  $('times').textContent = `Банки: ${dt(t.banks)} · обмінники: ${dt(t.exchangers)} · Мінфін: ${dt(t.minfin)} · kurs.com.ua, комерційний: ${dt(t.kurs)}`;
+  $('times').textContent = `Банки: ${dt(t.banks)} · обмінники: ${dt(t.exchangers)} · Мінфін: ${dt(t.minfin)} · kurs.com.ua: ${dt(t.kurs)}`;
   const h = fromHash(); if (h) { S.city = h; S.tab = 'city'; } else S.tab = 'ua';
   render();
 }
