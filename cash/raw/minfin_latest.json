@@ -1,23 +1,23 @@
 {
- "time": "2027-01-02T13:45:03+02:00",
+ "time": "2027-01-02T15:00:03+02:00",
  "national": {
   "usd": {
-   "buy": 45.41,
+   "buy": 45.4,
    "sell": 45.7,
-   "count_buy": 219,
-   "count_sell": 213,
-   "time": "2027-01-02T11:00:00+00:00"
+   "count_buy": 220,
+   "count_sell": 212,
+   "time": "2027-01-02T12:00:00+00:00"
   },
   "eur": {
    "buy": 48.45,
    "sell": 48.8,
-   "count_buy": 218,
-   "count_sell": 209,
-   "time": "2027-01-02T11:00:00+00:00"
+   "count_buy": 217,
+   "count_sell": 207,
+   "time": "2027-01-02T12:00:00+00:00"
   }
  },
  "finance_ua": {
-  "time": "02.01.2027 13:20",
+  "time": "02.01.2027 14:42",
   "url": "https://finance.ua/ua/currency",
   "USD": {
    "buy": 44.96,
@@ -147,11 +147,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/vinnitsa/",
    "usd": {
     "minfin": {
-     "buy": 45.67,
-     "sell": 45.84,
+     "buy": 45.7,
+     "sell": 45.8,
      "count_buy": 9,
      "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -171,28 +171,28 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.51,
-     "sell": 48.81,
-     "count_buy": 6,
+     "buy": 48.53,
+     "sell": 48.85,
+     "count_buy": 7,
      "count_sell": 7,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.67,
-     "sell": 45.84,
+     "buy": 45.7,
+     "sell": 45.8,
      "count_buy": 9,
      "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.51,
-     "sell": 48.81,
-     "count_buy": 6,
+     "buy": 48.53,
+     "sell": 48.85,
+     "count_buy": 7,
      "count_sell": 7,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -207,8 +207,8 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.67,
-     "sell": 45.84,
+     "buy": 45.7,
+     "sell": 45.8,
      "n": 9,
      "basis": "без поділу",
      "note": null,
@@ -225,7 +225,7 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -249,7 +249,7 @@
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -259,14 +259,14 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -295,11 +295,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kovel/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -322,27 +322,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -357,10 +357,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -418,9 +418,9 @@
     "minfin": {
      "buy": 45.3,
      "sell": 45.9,
-     "count_buy": 5,
-     "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 6,
+     "count_sell": 7,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -442,9 +442,9 @@
     "minfin": {
      "buy": 48.5,
      "sell": 49.2,
-     "count_buy": 6,
-     "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 7,
+     "count_sell": 6,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -452,16 +452,16 @@
     "minfin_usd": {
      "buy": 45.3,
      "sell": 45.9,
-     "count_buy": 5,
-     "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 6,
+     "count_sell": 7,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
-     "count_buy": 6,
-     "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 7,
+     "count_sell": 6,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -478,7 +478,7 @@
     "usd_main": {
      "buy": 45.3,
      "sell": 45.9,
-     "n": 5,
+     "n": 6,
      "basis": "без поділу",
      "note": null,
      "own_offers": true
@@ -490,11 +490,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/krivoyrog/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -517,27 +517,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -552,10 +552,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -567,11 +567,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/dneprodzerzhinsk/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -594,27 +594,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -629,10 +629,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -644,11 +644,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/nikopol/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -671,27 +671,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -706,10 +706,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -721,11 +721,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/pavlograd/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -748,27 +748,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -783,10 +783,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -842,11 +842,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zhitomir/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -869,27 +869,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -904,10 +904,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -963,11 +963,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/zvyagel/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -990,27 +990,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1025,10 +1025,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1040,11 +1040,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/korosten/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1067,27 +1067,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1102,10 +1102,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1121,7 +1121,7 @@
      "sell": 45.8,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1145,7 +1145,7 @@
      "sell": 48.8,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -1155,14 +1155,14 @@
      "sell": 45.8,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1191,11 +1191,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/mukachevo/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1218,27 +1218,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1253,10 +1253,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1268,11 +1268,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/irshava/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1295,27 +1295,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1330,10 +1330,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1345,11 +1345,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/svaljava/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1372,27 +1372,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1407,10 +1407,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1422,11 +1422,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/tjachev/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1449,27 +1449,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1484,10 +1484,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1499,11 +1499,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/hust/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1526,27 +1526,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1561,10 +1561,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1577,10 +1577,10 @@
    "usd": {
     "minfin": {
      "buy": 45.75,
-     "sell": 46.03,
+     "sell": 45.89,
      "count_buy": 6,
-     "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 7,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1601,27 +1601,27 @@
    "eur": {
     "minfin": {
      "buy": 48.7,
-     "sell": 48.93,
+     "sell": 48.92,
      "count_buy": 6,
      "count_sell": 4,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
      "buy": 45.75,
-     "sell": 46.03,
+     "sell": 45.89,
      "count_buy": 6,
-     "count_sell": 6,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 7,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.7,
-     "sell": 48.93,
+     "sell": 48.92,
      "count_buy": 6,
      "count_sell": 4,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1637,7 +1637,7 @@
     "split": false,
     "usd_main": {
      "buy": 45.75,
-     "sell": 46.03,
+     "sell": 45.89,
      "n": 6,
      "basis": "без поділу",
      "note": null,
@@ -1650,11 +1650,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ivano-frankovsk/",
    "usd": {
     "minfin": {
-     "buy": 45.35,
-     "sell": 46.05,
+     "buy": 45.3,
+     "sell": 46.0,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1678,24 +1678,24 @@
      "sell": 49.1,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.35,
-     "sell": 46.05,
+     "buy": 45.3,
+     "sell": 46.0,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 49.1,
      "count_buy": 3,
      "count_sell": 3,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1710,8 +1710,8 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.35,
-     "sell": 46.05,
+     "buy": 45.3,
+     "sell": 46.0,
      "n": 3,
      "basis": "без поділу",
      "note": null,
@@ -1724,11 +1724,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kalush/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1751,27 +1751,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1786,10 +1786,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1801,11 +1801,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kolomyja/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1828,27 +1828,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -1863,10 +1863,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -1882,7 +1882,7 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -1906,7 +1906,7 @@
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true
    },
@@ -1916,14 +1916,14 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -1952,11 +1952,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sofiyevskayaborshchagovka/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -1979,27 +1979,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2014,10 +2014,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2029,11 +2029,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/borispol/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2056,27 +2056,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2091,10 +2091,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2106,11 +2106,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/brovary/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2133,27 +2133,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2168,10 +2168,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2227,11 +2227,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/irpen/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2254,27 +2254,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2289,10 +2289,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2306,9 +2306,9 @@
     "minfin": {
      "buy": 45.4,
      "sell": 45.65,
-     "count_buy": 103,
-     "count_sell": 103,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 100,
+     "count_sell": 100,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2330,9 +2330,9 @@
     "minfin": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 103,
-     "count_sell": 103,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 101,
+     "count_sell": 101,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -2340,16 +2340,16 @@
     "minfin_usd": {
      "buy": 45.4,
      "sell": 45.65,
-     "count_buy": 103,
-     "count_sell": 103,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 100,
+     "count_sell": 100,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.8,
-     "count_buy": 103,
-     "count_sell": 103,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 101,
+     "count_sell": 101,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2381,7 +2381,7 @@
      "sell": 45.94,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2405,7 +2405,7 @@
      "sell": 48.88,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -2415,14 +2415,14 @@
      "sell": 45.94,
      "count_buy": 1,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.6,
      "sell": 48.88,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2539,16 +2539,16 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lvov/",
    "usd": {
     "minfin": {
-     "buy": 45.54,
+     "buy": 45.55,
      "sell": 45.67,
      "count_buy": 44,
-     "count_sell": 37,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 38,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
-     "n_buy": 28,
-     "n_sell": 27,
+     "n_buy": 27,
+     "n_sell": 26,
      "dropped_white": 7,
      "all_pages": true,
      "white": {
@@ -2557,40 +2557,40 @@
       "buy": null,
       "sell": null
      },
-     "buy": 45.52,
-     "sell": 45.69
+     "buy": 45.55,
+     "sell": 45.67
     }
    },
    "eur": {
     "minfin": {
-     "buy": 48.45,
+     "buy": 48.46,
      "sell": 48.7,
      "count_buy": 43,
-     "count_sell": 37,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 36,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.54,
+     "buy": 45.55,
      "sell": 45.67,
      "count_buy": 44,
-     "count_sell": 37,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 38,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.45,
+     "buy": 48.46,
      "sell": 48.7,
      "count_buy": 43,
-     "count_sell": 37,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 36,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
-     "buy": 45.52,
-     "sell": 45.69,
-     "n": 28
+     "buy": 45.55,
+     "sell": 45.67,
+     "n": 27
     },
     "usd_old": {
      "buy": null,
@@ -2599,9 +2599,9 @@
     },
     "split": true,
     "usd_main": {
-     "buy": 45.52,
-     "sell": 45.69,
-     "n": 28,
+     "buy": 45.55,
+     "sell": 45.67,
+     "n": 27,
      "basis": "синій",
      "note": "за синім доларом"
     }
@@ -2612,11 +2612,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/drogobych/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2639,27 +2639,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2674,10 +2674,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2689,11 +2689,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/stryj/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2716,27 +2716,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2751,10 +2751,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2766,11 +2766,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sheptytsky/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -2793,27 +2793,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -2828,10 +2828,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -2843,11 +2843,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/nikolaev/",
    "usd": {
     "minfin": {
-     "buy": 45.53,
-     "sell": 45.77,
+     "buy": 45.55,
+     "sell": 45.87,
      "count_buy": 2,
-     "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 3,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2869,26 +2869,26 @@
     "minfin": {
      "buy": 48.5,
      "sell": 48.8,
-     "count_buy": 1,
+     "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.53,
-     "sell": 45.77,
+     "buy": 45.55,
+     "sell": 45.87,
      "count_buy": 2,
-     "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_sell": 3,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 48.8,
-     "count_buy": 1,
+     "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2903,8 +2903,8 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.53,
-     "sell": 45.77,
+     "buy": 45.55,
+     "sell": 45.87,
      "n": 2,
      "basis": "без поділу",
      "note": null,
@@ -2917,11 +2917,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/odessa/",
    "usd": {
     "minfin": {
-     "buy": 45.28,
-     "sell": 45.58,
+     "buy": 45.35,
+     "sell": 45.55,
      "count_buy": 11,
      "count_sell": 11,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -2942,27 +2942,27 @@
    "eur": {
     "minfin": {
      "buy": 48.4,
-     "sell": 48.75,
+     "sell": 48.7,
      "count_buy": 11,
      "count_sell": 11,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.28,
-     "sell": 45.58,
+     "buy": 45.35,
+     "sell": 45.55,
      "count_buy": 11,
      "count_sell": 11,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
-     "sell": 48.75,
+     "sell": 48.7,
      "count_buy": 11,
      "count_sell": 11,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -2977,8 +2977,8 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.28,
-     "sell": 45.58,
+     "buy": 45.35,
+     "sell": 45.55,
      "n": 11,
      "basis": "без поділу",
      "note": null,
@@ -2991,11 +2991,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/ilichjovsk/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3018,27 +3018,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3053,10 +3053,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3068,11 +3068,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/poltava/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3095,27 +3095,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3130,10 +3130,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3149,7 +3149,7 @@
      "sell": 46.05,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3173,7 +3173,7 @@
      "sell": 49.2,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3183,14 +3183,14 @@
      "sell": 46.05,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3263,11 +3263,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lubny/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3290,27 +3290,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3325,10 +3325,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3340,11 +3340,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/mirgorod/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3367,27 +3367,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3402,10 +3402,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3465,7 +3465,7 @@
      "sell": 45.83,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3489,7 +3489,7 @@
      "sell": 48.88,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3499,14 +3499,14 @@
      "sell": 45.83,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 48.88,
      "count_buy": 2,
      "count_sell": 2,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -3535,11 +3535,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kuznecovsk/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3562,27 +3562,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3597,10 +3597,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3612,11 +3612,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kostopol/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3639,27 +3639,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3674,10 +3674,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3689,11 +3689,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/sumy/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -3716,27 +3716,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 217,
+     "count_sell": 207,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -3751,10 +3751,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -3946,7 +3946,7 @@
      "sell": 46.05,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -3970,7 +3970,7 @@
      "sell": 49.0,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true
    },
@@ -3980,14 +3980,14 @@
      "sell": 46.05,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.4,
      "sell": 49.0,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4016,11 +4016,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/kharkov/",
    "usd": {
     "minfin": {
-     "buy": 45.7,
+     "buy": 45.66,
      "sell": 45.8,
      "count_buy": 19,
      "count_sell": 19,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4040,28 +4040,28 @@
    },
    "eur": {
     "minfin": {
-     "buy": 48.51,
+     "buy": 48.5,
      "sell": 48.95,
      "count_buy": 19,
      "count_sell": 19,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.7,
+     "buy": 45.66,
      "sell": 45.8,
      "count_buy": 19,
      "count_sell": 19,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
-     "buy": 48.51,
+     "buy": 48.5,
      "sell": 48.95,
      "count_buy": 19,
      "count_sell": 19,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4089,11 +4089,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/chuguev/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4116,27 +4116,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4151,10 +4151,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4170,7 +4170,7 @@
      "sell": 45.8,
      "count_buy": 5,
      "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4194,7 +4194,7 @@
      "sell": 48.94,
      "count_buy": 4,
      "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4204,14 +4204,14 @@
      "sell": 45.8,
      "count_buy": 5,
      "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.48,
      "sell": 48.94,
      "count_buy": 4,
      "count_sell": 5,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4284,11 +4284,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/neteshin/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4311,27 +4311,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4346,10 +4346,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4361,11 +4361,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/krasilov/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4388,27 +4388,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4423,10 +4423,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4442,7 +4442,7 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4466,7 +4466,7 @@
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4476,14 +4476,14 @@
      "sell": 46.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.5,
      "sell": 49.2,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4512,11 +4512,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/uman/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4539,27 +4539,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4574,10 +4574,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4589,11 +4589,11 @@
    "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/smela/",
    "usd": {
     "minfin": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні",
@@ -4616,27 +4616,27 @@
     "minfin": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "note": "заявок у місті немає — Мінфін показує середнє по Україні"
    },
    "dashboard": {
     "minfin_usd": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
-     "count_buy": 219,
-     "count_sell": 213,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 220,
+     "count_sell": 212,
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.45,
      "sell": 48.8,
-     "count_buy": 218,
-     "count_sell": 209,
-     "time": "2027-01-02T11:00:00+00:00"
+     "count_buy": 216,
+     "count_sell": 207,
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": false,
     "usd_new": {
@@ -4651,10 +4651,10 @@
     },
     "split": false,
     "usd_main": {
-     "buy": 45.41,
+     "buy": 45.4,
      "sell": 45.7,
      "n": 0,
-     "n_ukraine": 219,
+     "n_ukraine": 220,
      "basis": "середнє по Україні",
      "own_offers": false,
      "note": "заявок у місті немає — показано середнє Мінфіну по Україні"
@@ -4714,7 +4714,7 @@
      "sell": 46.0,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4738,7 +4738,7 @@
      "sell": 49.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4748,14 +4748,14 @@
      "sell": 46.0,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.3,
      "sell": 49.1,
      "count_buy": 1,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
@@ -4788,7 +4788,7 @@
      "sell": 45.9,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "own_offers": true,
     "own_new_usd": {
@@ -4812,7 +4812,7 @@
      "sell": 49.0,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true
    },
@@ -4822,14 +4822,14 @@
      "sell": 45.9,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T12:00:00+00:00"
     },
     "minfin_eur": {
      "buy": 48.61,
      "sell": 49.0,
      "count_buy": 2,
      "count_sell": 1,
-     "time": "2027-01-02T11:00:00+00:00"
+     "time": "2027-01-02T13:00:00+00:00"
     },
     "own_offers": true,
     "usd_new": {
