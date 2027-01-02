@@ -1,41 +1,41 @@
 {
- "time": "2027-01-02T11:20:00+02:00",
+ "time": "2027-01-02T12:34:59+02:00",
  "needs_check": false,
  "national": {
   "USD": {
    "banks_buy": 45.083,
    "banks_sell": 45.695,
-   "commercial": 45.4262,
+   "commercial": 45.4212,
    "nbu": 45.363
   },
   "EUR": {
    "banks_buy": 47.817,
    "banks_sell": 48.628,
-   "commercial": 48.6248,
+   "commercial": 48.6223,
    "nbu": 48.0397
   }
  },
  "optimal": {
   "usd": {
-   "buy": 45.322,
-   "sell": 45.53,
-   "time": "2027-01-02 11:00"
+   "buy": 45.317,
+   "sell": 45.526,
+   "time": "2027-01-02 12:20"
   },
   "usdb": {
-   "buy": 45.35,
-   "sell": 45.9,
-   "time": "2027-01-02 11:00"
+   "buy": 45.336,
+   "sell": 45.879,
+   "time": "2027-01-02 12:20"
   },
   "eur": {
-   "buy": 48.481,
-   "sell": 48.768,
-   "time": "2027-01-02 11:00"
+   "buy": 48.479,
+   "sell": 48.766,
+   "time": "2027-01-02 12:20"
   }
  },
  "optimal_usd_main": {
-  "buy": 45.35,
-  "sell": 45.9,
-  "time": "2027-01-02 11:00",
+  "buy": 45.336,
+  "sell": 45.879,
+  "time": "2027-01-02 12:20",
   "basis": "синій",
   "note": "за синім доларом"
  },
@@ -45,7 +45,7 @@
    "id": 367,
    "url": "https://kurs.com.ua/gorod/367-vinnica",
    "usd": {
-    "rows_total": 9,
+    "rows_total": 10,
     "rows_today": 6,
     "n_networks": 3,
     "networks_merged": [
@@ -58,7 +58,7 @@
     "n_sell": 3,
     "dropped": {
      "not_today": 3,
-     "impossible": 0,
+     "impossible": 1,
      "amount_over_10k": 0
     },
     "last_update": "2027-01-02 08:58",
@@ -103,30 +103,30 @@
     }
    },
    "eur": {
-    "rows_total": 9,
-    "rows_today": 6,
-    "n_networks": 3,
+    "rows_total": 10,
+    "rows_today": 7,
+    "n_networks": 4,
     "networks_merged": [
      {
       "name": "TheBitok",
       "points": 2
      }
     ],
-    "n_buy": 3,
-    "n_sell": 3,
+    "n_buy": 4,
+    "n_sell": 4,
     "dropped": {
      "not_today": 3,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 08:58",
+    "last_update": "2027-01-02 11:42",
     "range": {
      "buy": [
       48.175,
-      48.3
+      48.4
      ],
      "sell": [
-      49.1,
+      48.8,
       49.375
      ]
     }
@@ -144,27 +144,27 @@
    "id": 1213,
    "url": "https://kurs.com.ua/gorod/1213-luck",
    "usd": {
-    "rows_total": 32,
-    "rows_today": 12,
-    "n_networks": 11,
+    "rows_total": 35,
+    "rows_today": 10,
+    "n_networks": 9,
     "networks_merged": [
      {
-      "name": "Центрофінанс",
+      "name": "Магнат",
       "points": 2
      }
     ],
-    "n_buy": 11,
-    "n_sell": 11,
+    "n_buy": 9,
+    "n_sell": 9,
     "dropped": {
-     "not_today": 5,
-     "impossible": 15,
+     "not_today": 2,
+     "impossible": 23,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:12",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
-      45.0,
-      45.6
+      45.2,
+      45.55
      ],
      "sell": [
       45.77,
@@ -176,13 +176,17 @@
    },
    "usdb": null,
    "eur": {
-    "rows_total": 32,
-    "rows_today": 27,
-    "n_networks": 19,
+    "rows_total": 35,
+    "rows_today": 33,
+    "n_networks": 23,
     "networks_merged": [
      {
       "name": "Salut, Луцьк",
       "points": 5
+     },
+     {
+      "name": "Центрофінанс",
+      "points": 2
      },
      {
       "name": "Центрофінанс",
@@ -199,23 +203,27 @@
      {
       "name": "Октава Фінанс",
       "points": 2
+     },
+     {
+      "name": "Магнат",
+      "points": 2
      }
     ],
-    "n_buy": 19,
-    "n_sell": 19,
+    "n_buy": 23,
+    "n_sell": 23,
     "dropped": {
-     "not_today": 5,
+     "not_today": 2,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:12",
+    "last_update": "2027-01-02 12:24",
     "range": {
      "buy": [
       48.2,
       48.6
      ],
      "sell": [
-      48.75,
+      48.74,
       49.2
      ]
     },
@@ -227,23 +235,23 @@
     "usd_old": {
      "buy": 45.4,
      "sell": 45.8,
-     "n": 11
+     "n": 9
     },
     "usd": {
      "buy": 45.4,
      "sell": 45.8,
-     "n": 11
+     "n": 9
     },
     "eur": {
      "buy": 48.5,
      "sell": 48.9,
-     "n": 19
+     "n": 23
     },
     "split": false,
     "usd_main": {
      "buy": 45.4,
      "sell": 45.8,
-     "n": 11,
+     "n": 9,
      "basis": "без поділу",
      "note": null
     }
@@ -254,33 +262,53 @@
    "id": 953,
    "url": "https://kurs.com.ua/gorod/953-kovel",
    "usd": {
-    "rows_total": 0,
-    "rows_today": 0,
-    "n_networks": 0,
+    "rows_total": 1,
+    "rows_today": 1,
+    "n_networks": 1,
     "networks_merged": [],
-    "n_buy": 0,
-    "n_sell": 0,
+    "n_buy": 1,
+    "n_sell": 1,
     "dropped": {
      "not_today": 0,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": null
+    "last_update": "2027-01-02 12:24",
+    "range": {
+     "buy": [
+      45.5,
+      45.5
+     ],
+     "sell": [
+      45.8,
+      45.8
+     ]
+    }
    },
    "usdb": null,
    "eur": {
-    "rows_total": 0,
-    "rows_today": 0,
-    "n_networks": 0,
+    "rows_total": 1,
+    "rows_today": 1,
+    "n_networks": 1,
     "networks_merged": [],
-    "n_buy": 0,
-    "n_sell": 0,
+    "n_buy": 1,
+    "n_sell": 1,
     "dropped": {
      "not_today": 0,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": null
+    "last_update": "2027-01-02 12:24",
+    "range": {
+     "buy": [
+      48.4,
+      48.4
+     ],
+     "sell": [
+      48.8,
+      48.8
+     ]
+    }
    },
    "dashboard": {
     "usd_new": null,
@@ -662,14 +690,14 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 09:34",
+    "last_update": "2027-01-02 11:36",
     "range": {
      "buy": [
       47.55,
-      48.7
+      48.65
      ],
      "sell": [
-      49.0,
+      48.9,
       49.05
      ]
     },
@@ -799,31 +827,31 @@
    "id": 2214,
    "url": "https://kurs.com.ua/gorod/2214-ujgorod",
    "usd": {
-    "rows_total": 18,
-    "rows_today": 18,
-    "n_networks": 7,
+    "rows_total": 19,
+    "rows_today": 19,
+    "n_networks": 8,
     "networks_merged": [
      {
       "name": "Альфа-Інвест Груп",
       "points": 10
      }
     ],
-    "n_buy": 7,
-    "n_sell": 7,
+    "n_buy": 8,
+    "n_sell": 8,
     "dropped": {
      "not_today": 0,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:30",
+    "last_update": "2027-01-02 11:52",
     "range": {
      "buy": [
-      45.25,
+      45.15,
       45.4
      ],
      "sell": [
       45.8,
-      46.175
+      46.125
      ]
     },
     "buy": 45.3,
@@ -831,58 +859,58 @@
    },
    "usdb": null,
    "eur": {
-    "rows_total": 18,
-    "rows_today": 18,
-    "n_networks": 7,
+    "rows_total": 19,
+    "rows_today": 19,
+    "n_networks": 8,
     "networks_merged": [
      {
       "name": "Альфа-Інвест Груп",
       "points": 10
      }
     ],
-    "n_buy": 7,
-    "n_sell": 7,
+    "n_buy": 8,
+    "n_sell": 8,
     "dropped": {
      "not_today": 0,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:30",
+    "last_update": "2027-01-02 11:30",
     "range": {
      "buy": [
       48.3,
       48.5
      ],
      "sell": [
-      49.0,
+      48.9,
       49.2
      ]
     },
     "buy": 48.4,
-    "sell": 49.2
+    "sell": 49.163
    },
    "dashboard": {
     "usd_new": null,
     "usd_old": {
      "buy": 45.3,
      "sell": 46.0,
-     "n": 7
+     "n": 8
     },
     "usd": {
      "buy": 45.3,
      "sell": 46.0,
-     "n": 7
+     "n": 8
     },
     "eur": {
      "buy": 48.4,
-     "sell": 49.2,
-     "n": 7
+     "sell": 49.163,
+     "n": 8
     },
     "split": false,
     "usd_main": {
      "buy": 45.3,
      "sell": 46.0,
-     "n": 7,
+     "n": 8,
      "basis": "без поділу",
      "note": null
     }
@@ -1264,47 +1292,47 @@
    "id": 742,
    "url": "https://kurs.com.ua/gorod/742-zaporozhe",
    "usd": {
-    "rows_total": 2,
-    "rows_today": 2,
-    "n_networks": 1,
+    "rows_total": 6,
+    "rows_today": 4,
+    "n_networks": 3,
     "networks_merged": [],
-    "n_buy": 1,
-    "n_sell": 1,
+    "n_buy": 3,
+    "n_sell": 3,
     "dropped": {
      "not_today": 0,
-     "impossible": 0,
+     "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:46",
+    "last_update": "2027-01-02 12:14",
     "range": {
      "buy": [
-      45.25,
+      45.0,
       45.25
      ],
      "sell": [
-      46.1,
-      46.1
+      45.75,
+      46.05
      ]
     }
    },
    "usdb": null,
    "eur": {
-    "rows_total": 2,
-    "rows_today": 2,
-    "n_networks": 1,
+    "rows_total": 6,
+    "rows_today": 6,
+    "n_networks": 3,
     "networks_merged": [],
-    "n_buy": 1,
-    "n_sell": 1,
+    "n_buy": 3,
+    "n_sell": 3,
     "dropped": {
      "not_today": 0,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 08:16",
+    "last_update": "2027-01-02 12:14",
     "range": {
      "buy": [
       48.375,
-      48.375
+      48.625
      ],
      "sell": [
       49.15,
@@ -1341,7 +1369,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:12",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
       45.15,
@@ -1396,7 +1424,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:24",
+    "last_update": "2027-01-02 11:54",
     "range": {
      "buy": [
       48.175,
@@ -1407,7 +1435,7 @@
       49.15
      ]
     },
-    "buy": 48.2,
+    "buy": 48.225,
     "sell": 48.925
    },
    "dashboard": {
@@ -1423,7 +1451,7 @@
      "n": 16
     },
     "eur": {
-     "buy": 48.2,
+     "buy": 48.225,
      "sell": 48.925,
      "n": 16
     },
@@ -1610,15 +1638,15 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 09:54",
+    "last_update": "2027-01-02 12:06",
     "range": {
      "buy": [
       45.35,
       45.35
      ],
      "sell": [
-      45.9,
-      45.9
+      45.85,
+      45.85
      ]
     }
    },
@@ -1634,15 +1662,15 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:24",
+    "last_update": "2027-01-02 12:06",
     "range": {
      "buy": [
       48.3,
       48.3
      ],
      "sell": [
-      48.8,
-      48.8
+      48.75,
+      48.75
      ]
     }
    },
@@ -1859,8 +1887,8 @@
    "url": "https://kurs.com.ua/gorod/908-kiev",
    "usd": {
     "rows_total": 192,
-    "rows_today": 125,
-    "n_networks": 14,
+    "rows_today": 188,
+    "n_networks": 45,
     "networks_merged": [
      {
       "name": "Garant",
@@ -1879,30 +1907,34 @@
       "points": 4
      },
      {
+      "name": "Обмін валют 1, Київ",
+      "points": 3
+     },
+     {
       "name": "Профінеф",
       "points": 2
      }
     ],
-    "n_buy": 14,
-    "n_sell": 14,
+    "n_buy": 45,
+    "n_sell": 45,
     "dropped": {
-     "not_today": 67,
+     "not_today": 4,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:12",
+    "last_update": "2027-01-02 12:27",
     "range": {
      "buy": [
       43.5,
-      45.52
+      45.5
      ],
      "sell": [
       45.55,
       46.175
      ]
     },
-    "buy": 45.258,
-    "sell": 45.735
+    "buy": 45.375,
+    "sell": 45.675
    },
    "usdb": {
     "rows_total": 1,
@@ -1930,8 +1962,8 @@
    },
    "eur": {
     "rows_total": 193,
-    "rows_today": 125,
-    "n_networks": 14,
+    "rows_today": 187,
+    "n_networks": 44,
     "networks_merged": [
      {
       "name": "Garant",
@@ -1948,51 +1980,55 @@
      {
       "name": "NAMOMENTE",
       "points": 4
+     },
+     {
+      "name": "Обмін валют 1, Київ",
+      "points": 3
      }
     ],
-    "n_buy": 14,
-    "n_sell": 14,
+    "n_buy": 44,
+    "n_sell": 44,
     "dropped": {
-     "not_today": 66,
+     "not_today": 4,
      "impossible": 2,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:16",
+    "last_update": "2027-01-02 12:27",
     "range": {
      "buy": [
       48.0,
-      48.55
+      48.5
      ],
      "sell": [
       48.75,
       49.35
      ]
     },
-    "buy": 48.315,
-    "sell": 48.9
+    "buy": 48.4,
+    "sell": 48.8
    },
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.258,
-     "sell": 45.735,
-     "n": 14
+     "buy": 45.375,
+     "sell": 45.675,
+     "n": 45
     },
     "usd": {
-     "buy": 45.258,
-     "sell": 45.735,
-     "n": 14
+     "buy": 45.375,
+     "sell": 45.675,
+     "n": 45
     },
     "eur": {
-     "buy": 48.315,
-     "sell": 48.9,
-     "n": 14
+     "buy": 48.4,
+     "sell": 48.8,
+     "n": 44
     },
     "split": false,
     "usd_main": {
-     "buy": 45.258,
-     "sell": 45.735,
-     "n": 14,
+     "buy": 45.375,
+     "sell": 45.675,
+     "n": 45,
      "basis": "без поділу",
      "note": null
     }
@@ -2095,8 +2131,8 @@
    "url": "https://kurs.com.ua/gorod/1217-lvov",
    "usd": {
     "rows_total": 39,
-    "rows_today": 27,
-    "n_networks": 18,
+    "rows_today": 30,
+    "n_networks": 21,
     "networks_merged": [
      {
       "name": "NAMOMENTE",
@@ -2111,32 +2147,32 @@
       "points": 2
      }
     ],
-    "n_buy": 18,
-    "n_sell": 18,
+    "n_buy": 21,
+    "n_sell": 21,
     "dropped": {
-     "not_today": 7,
+     "not_today": 4,
      "impossible": 6,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:00",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
       45.0,
-      45.55
+      45.65
      ],
      "sell": [
       45.55,
       46.1
      ]
     },
-    "buy": 45.375,
-    "sell": 45.675
+    "buy": 45.42,
+    "sell": 45.67
    },
    "usdb": null,
    "eur": {
     "rows_total": 39,
-    "rows_today": 29,
-    "n_networks": 21,
+    "rows_today": 32,
+    "n_networks": 24,
     "networks_merged": [
      {
       "name": "NAMOMENTE",
@@ -2147,49 +2183,49 @@
       "points": 2
      }
     ],
-    "n_buy": 21,
-    "n_sell": 21,
+    "n_buy": 24,
+    "n_sell": 24,
     "dropped": {
-     "not_today": 7,
+     "not_today": 4,
      "impossible": 3,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:06",
+    "last_update": "2027-01-02 12:24",
     "range": {
      "buy": [
       48.0,
       48.5
      ],
      "sell": [
-      48.57,
+      48.56,
       49.2
      ]
     },
-    "buy": 48.4,
-    "sell": 48.7
+    "buy": 48.45,
+    "sell": 48.75
    },
    "dashboard": {
     "usd_new": null,
     "usd_old": {
-     "buy": 45.375,
-     "sell": 45.675,
-     "n": 18
+     "buy": 45.42,
+     "sell": 45.67,
+     "n": 21
     },
     "usd": {
-     "buy": 45.375,
-     "sell": 45.675,
-     "n": 18
+     "buy": 45.42,
+     "sell": 45.67,
+     "n": 21
     },
     "eur": {
-     "buy": 48.4,
-     "sell": 48.7,
-     "n": 21
+     "buy": 48.45,
+     "sell": 48.75,
+     "n": 24
     },
     "split": false,
     "usd_main": {
-     "buy": 45.375,
-     "sell": 45.675,
-     "n": 18,
+     "buy": 45.42,
+     "sell": 45.67,
+     "n": 21,
      "basis": "без поділу",
      "note": null
     }
@@ -2361,7 +2397,7 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:12",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
       45.0,
@@ -2373,7 +2409,7 @@
      ]
     },
     "buy": 45.25,
-    "sell": 45.575
+    "sell": 45.55
    },
    "usdb": {
     "rows_total": 13,
@@ -2396,19 +2432,19 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:18",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
       45.2,
       45.4
      ],
      "sell": [
-      45.58,
+      45.55,
       45.6
      ]
     },
     "buy": 45.2,
-    "sell": 45.58
+    "sell": 45.55
    },
    "eur": {
     "rows_total": 32,
@@ -2439,14 +2475,14 @@
      "impossible": 1,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:18",
+    "last_update": "2027-01-02 12:30",
     "range": {
      "buy": [
-      48.2,
+      48.3,
       48.5
      ],
      "sell": [
-      48.7,
+      48.65,
       49.2
      ]
     },
@@ -2456,12 +2492,12 @@
    "dashboard": {
     "usd_new": {
      "buy": 45.2,
-     "sell": 45.58,
+     "sell": 45.55,
      "n": 5
     },
     "usd_old": {
      "buy": 45.25,
-     "sell": 45.575,
+     "sell": 45.55,
      "n": 14
     },
     "usd": null,
@@ -2473,7 +2509,7 @@
     "split": true,
     "usd_main": {
      "buy": 45.2,
-     "sell": 45.58,
+     "sell": 45.55,
      "n": 5,
      "basis": "синій",
      "note": "за синім доларом"
@@ -3033,25 +3069,30 @@
    "url": "https://kurs.com.ua/gorod/2157-ternopol",
    "usd": {
     "rows_total": 7,
-    "rows_today": 4,
-    "n_networks": 2,
-    "networks_merged": [],
-    "n_buy": 2,
-    "n_sell": 2,
+    "rows_today": 6,
+    "n_networks": 3,
+    "networks_merged": [
+     {
+      "name": "Обмін валют «Жовтий», Тернопіль",
+      "points": 2
+     }
+    ],
+    "n_buy": 3,
+    "n_sell": 3,
     "dropped": {
      "not_today": 1,
-     "impossible": 2,
+     "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 08:52",
+    "last_update": "2027-01-02 11:24",
     "range": {
      "buy": [
       45.05,
-      45.05
+      45.4
      ],
      "sell": [
       46.15,
-      46.15
+      46.2
      ]
     }
    },
@@ -3073,14 +3114,14 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 09:36",
+    "last_update": "2027-01-02 12:06",
     "range": {
      "buy": [
       48.175,
-      48.3
+      48.45
      ],
      "sell": [
-      49.1,
+      49.14,
       49.35
      ]
     }
@@ -3098,7 +3139,7 @@
    "id": 2249,
    "url": "https://kurs.com.ua/gorod/2249-harkov",
    "usd": {
-    "rows_total": 65,
+    "rows_total": 68,
     "rows_today": 59,
     "n_networks": 32,
     "networks_merged": [
@@ -3119,10 +3160,10 @@
     "n_sell": 32,
     "dropped": {
      "not_today": 1,
-     "impossible": 5,
+     "impossible": 8,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 10:09",
+    "last_update": "2027-01-02 11:54",
     "range": {
      "buy": [
       44.95,
@@ -3138,9 +3179,9 @@
    },
    "usdb": null,
    "eur": {
-    "rows_total": 66,
-    "rows_today": 65,
-    "n_networks": 37,
+    "rows_total": 68,
+    "rows_today": 67,
+    "n_networks": 39,
     "networks_merged": [
      {
       "name": "Таскомбанк",
@@ -3155,26 +3196,26 @@
       "points": 2
      }
     ],
-    "n_buy": 37,
-    "n_sell": 37,
+    "n_buy": 39,
+    "n_sell": 39,
     "dropped": {
      "not_today": 1,
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 11:18",
+    "last_update": "2027-01-02 12:00",
     "range": {
      "buy": [
       48.05,
       48.6
      ],
      "sell": [
-      48.9,
+      48.8,
       49.15
      ]
     },
-    "buy": 48.05,
-    "sell": 49.15
+    "buy": 48.2,
+    "sell": 49.1
    },
    "dashboard": {
     "usd_new": null,
@@ -3189,9 +3230,9 @@
      "n": 32
     },
     "eur": {
-     "buy": 48.05,
-     "sell": 49.15,
-     "n": 37
+     "buy": 48.2,
+     "sell": 49.1,
+     "n": 39
     },
     "split": false,
     "usd_main": {
@@ -3259,14 +3300,14 @@
      "impossible": 0,
      "amount_over_10k": 0
     },
-    "last_update": "2027-01-02 09:42",
+    "last_update": "2027-01-02 11:36",
     "range": {
      "buy": [
       48.35,
-      48.5
+      48.51
      ],
      "sell": [
-      48.84,
+      48.94,
       49.2
      ]
     },
